@@ -1,8 +1,8 @@
 {
- "fetched_at": 1795865990,
+ "fetched_at": 1795907942,
  "id": "snap/etf_flows",
  "payload": {
-  "as_of": "2026-11-28T11:39:50Z",
+  "as_of": "2026-11-28T23:19:02Z",
   "assets": {
    "AVAX": {
     "days": [
