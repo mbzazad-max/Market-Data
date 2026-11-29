@@ -1,24 +1,29 @@
 {
- "fetched_at": 1795922973,
- "time_utc": "2026-11-29 03:29",
+ "fetched_at": 1795994607,
+ "time_utc": "2026-11-29 23:23",
  "fomc": {
   "ok": true,
-  "ranges": 6,
+  "ranges": 11,
   "meetings": 8,
   "current_range": "375-400",
   "next": {
    "meeting_date": "2026-12-09",
    "probabilities": [
-    1.6,
-    98.4,
     0.0,
     0.0,
     0.0,
-    0.0
+    0.0,
+    1.1,
+    98.9,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    null
    ],
-   "p_cut": 0,
-   "p_hold": 1.6,
-   "p_hike": 98.4
+   "p_cut": 0.0,
+   "p_hold": 1.1,
+   "p_hike": 98.9
   }
  },
  "staged": [
