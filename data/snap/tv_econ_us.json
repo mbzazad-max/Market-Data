@@ -1,5 +1,5 @@
 {
- "fetched_at": 1795994013,
+ "fetched_at": 1796032716,
  "id": "snap/tv_econ_us",
  "payload": {
   "result": [
@@ -272,6 +272,29 @@
     "source_url": "http://www.bls.gov/",
     "ticker": "ECONOMICS:USIRYY",
     "title": "Inflation Rate YoY",
+    "unit": "%"
+   },
+   {
+    "actual": null,
+    "actualRaw": null,
+    "category": "prce",
+    "country": "US",
+    "currency": "USD",
+    "date": "2026-12-15T13:30:00.000Z",
+    "forecast": null,
+    "forecastRaw": null,
+    "id": "1001653880603",
+    "importance": 1,
+    "indicator": "PPI Final Demand MM",
+    "period": "Nov. 2026",
+    "previous": 0.3,
+    "previousRaw": 0.3,
+    "referenceDate": "2026-11-30T00:00:00Z",
+    "referencePeriod": "Nov 2026",
+    "source": "Bureau of Labour Statistics",
+    "source_url": "https://www.bls.gov",
+    "ticker": "ECONOMICS:USPPIMM",
+    "title": "PPI MoM",
     "unit": "%"
    }
   ],
