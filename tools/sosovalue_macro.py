@@ -119,7 +119,8 @@ def main():
         f = fomc(key, status)
         if f:
             readings["fomc_odds"] = f
-        if "--treasuries" in sys.argv or time.gmtime(fetched_at).tm_hour == 2 or os.environ.get("TREASURIES") == "1":
+        # (1 Dec 2026) the 02:40 UTC run, even when GitHub starts it late (30 Nov it started 03:41, so hour == 2 skipped it)
+        if "--treasuries" in sys.argv or 1 <= time.gmtime(fetched_at).tm_hour < 12 or os.environ.get("TREASURIES") == "1":
             time.sleep(3.2)
             t = treasuries(key, status)
             if t:
