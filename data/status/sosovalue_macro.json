@@ -1,27 +1,32 @@
 {
- "fetched_at": 1796010115,
- "time_utc": "2026-11-30 03:41",
+ "fetched_at": 1796077246,
+ "time_utc": "2026-11-30 22:20",
  "fomc": {
   "ok": true,
-  "ranges": 6,
+  "ranges": 7,
   "meetings": 8,
   "current_range": "375-400",
   "next": {
    "meeting_date": "2026-12-09",
    "probabilities": [
-    0.4,
-    99.6,
     0.0,
+    92.6,
+    7.4,
     0.0,
     0.0,
     0.0
-   ],
-   "p_cut": 0,
-   "p_hold": 0.4,
-   "p_hike": 99.6
+   ]
   }
  },
+ "treasuries": {
+  "ok": true,
+  "companies_listed": 54,
+  "loaded": 54,
+  "purchases": 538,
+  "failed": {}
+ },
+ "fomc_odds_rejected": "meeting 2026-12-09: probabilities must be numbers or null, one per rate range",
  "staged": [
-  "fomc_odds"
+  "btc_treasuries"
  ]
 }
