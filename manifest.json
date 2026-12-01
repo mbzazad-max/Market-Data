@@ -1,6 +1,6 @@
 {
  "errors_last_import": [],
- "generated_at": 1796167077,
+ "generated_at": 1796167829,
  "series": {
   "binance/AAVEUSDT/1D": {
    "added_last_import": 1,
@@ -2400,13 +2400,13 @@
    "tf": "4H"
   },
   "tv/TVC_GOLD/1D": {
-   "added_last_import": 1,
-   "checked_at": 1796085061,
+   "added_last_import": 0,
+   "checked_at": 1796167797,
    "fetched_at": 1796085061,
    "first_open": 1199232000,
-   "forming_dropped_last_import": 0,
+   "forming_dropped_last_import": 1,
    "gaps": null,
-   "imported_at": 1796085129,
+   "imported_at": 1796167829,
    "last_close": 1796083200,
    "last_open": 1795996800,
    "period_s": 86400,
@@ -2417,13 +2417,13 @@
    "tf": "1D"
   },
   "tv/TVC_SILVER/1D": {
-   "added_last_import": 1,
-   "checked_at": 1796085073,
+   "added_last_import": 0,
+   "checked_at": 1796167800,
    "fetched_at": 1796085073,
    "first_open": 1199232000,
-   "forming_dropped_last_import": 0,
+   "forming_dropped_last_import": 1,
    "gaps": null,
-   "imported_at": 1796085129,
+   "imported_at": 1796167829,
    "last_close": 1796083200,
    "last_open": 1795996800,
    "period_s": 86400,
