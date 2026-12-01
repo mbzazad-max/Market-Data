@@ -1,8 +1,8 @@
 {
- "fetched_at": 1796032615,
+ "fetched_at": 1796090063,
  "id": "snap/coinglass_bnb",
  "payload": {
-  "as_of": "2026-11-30T20:56:00+11:00",
+  "as_of": "2026-12-01T12:54:00+11:00",
   "rows": [
    {
     "group": "Snapshot",
@@ -11,79 +11,79 @@
     "note": "Read from coinglass.com/FundingRate/BNB, /LiquidationData and /open-interest/BNB. CoinGlass shows no OI-weighted rate for BNB; both funding rows use its average rate across exchanges. Loaded by load_readings.py (manual run).",
     "num": null,
     "signal": "\u2014",
-    "value": "30 Nov 2026, 20:56 AEDT"
+    "value": "1 Dec 2026, 12:54 AEDT"
    },
    {
     "group": "Funding",
     "id": "funding_oiw",
     "metric": "BNB average funding (8h)",
     "note": "Slightly positive, near zero; no long crowding.",
-    "num": 0.0053,
+    "num": 0.0072,
     "signal": "Positive",
-    "value": "0.0053%"
+    "value": "0.0072%"
    },
    {
     "group": "Funding",
     "id": "funding_vw",
     "metric": "BNB funding by exchange (8h)",
-    "note": "Binance +0.0038%, OKX +0.0096%, Bybit +0.0042%, KuCoin +0.0100%, Gate +0.0088%, Bitget +0.0094%, BingX +0.0097%, MEXC +0.0037%, Bitunix +0.0037%, Hyperliquid +0.0004% (1h).",
-    "num": 0.0053,
+    "note": "Binance +0.0092%, OKX +0.0096%, Bybit +0.0015%, KuCoin +0.0100%, Gate +0.0100%, Bitget +0.0100%, BingX +0.0100%, MEXC +0.0092%, Bitunix +0.0091%, Hyperliquid +0.0013% (1h).",
+    "num": 0.0072,
     "signal": "Positive",
-    "value": "0.0053%"
+    "value": "0.0072%"
    },
    {
     "group": "Open interest",
     "id": "oi_total",
     "metric": "BNB futures open interest",
-    "note": "1h \u22120.18%, 4h \u22122.28%, 24h \u22120.09%; OI/24h volume 1.8278. Binance 708.78K BNB (24h +1.37%), Bybit 144.37K BNB (+1.55%), OKX 56.45K BNB (+2.93%).",
-    "num": -2.28,
+    "note": "1h \u22120.01%, 4h +0.30%, 24h \u22122.53%; OI/24h volume 2.1491. Binance 703.99K BNB (24h \u22120.54%), Bybit 146.32K BNB (+1.70%), OKX 56.55K BNB (+0.21%).",
+    "num": 0.3,
     "num_note": "4h OI change, %",
-    "oi_chg_1h": -0.18,
-    "oi_chg_24h": -0.09,
-    "oi_usd": 891460000.0,
-    "signal": "Falling",
-    "value": "1.62M BNB ($891.46M)"
+    "oi_chg_1h": -0.01,
+    "oi_chg_24h": -2.53,
+    "oi_usd": 889010000.0,
+    "signal": "Flat",
+    "value": "1.61M BNB ($889.01M)"
    },
    {
     "group": "Liquidations",
     "id": "liq_btc_24h",
-    "long_1h": 4520.0,
-    "long_24h": 290830.0,
-    "long_4h": 5040.0,
+    "long_1h": 1350.0,
+    "long_24h": 232990.0,
+    "long_4h": 7000.0,
     "metric": "BNB liquidations, 24h",
-    "note": "Longs $290.83K vs shorts $888.00K; last 4h longs $5.04K vs shorts $1.83K, last hour $4.52K vs $0.00; 12h longs $127.83K vs shorts $378.03K; BNB $551.78, +1.39% on the day.",
-    "num": 0.7533,
-    "price": 551.78,
-    "price_chg_24h": 1.39,
+    "note": "Longs $232.99K vs shorts $383.84K; last 4h longs $7.00K vs shorts $31.82K, last hour $1.35K vs $0.00; 12h longs $207.85K vs shorts $42.79K; BNB $553.94, \u22120.24% on the day.",
+    "num": 0.6223,
+    "price": 553.94,
+    "price_chg_24h": -0.24,
     "short_1h": 0.0,
-    "short_24h": 888000.0,
-    "short_4h": 1830.0,
-    "signal": "Shorts squeezed",
-    "value": "$1.18M (24.7% longs)"
+    "short_24h": 383840.0,
+    "short_4h": 31820.0,
+    "signal": "Mixed",
+    "value": "$616.83K (37.8% longs)"
    },
    {
     "group": "Liquidations",
     "id": "liq_mkt_24h",
-    "long_1h": 6820000.0,
-    "long_24h": 139920000.0,
-    "long_4h": 19470000.0,
-    "long_ratio": 49.84,
+    "long_1h": 3320000.0,
+    "long_24h": 145580000.0,
+    "long_4h": 8210000.000000001,
+    "long_ratio": 49.86,
     "metric": "All-market liquidations, 24h",
-    "note": "111,768 traders liquidated; longs $139.92M vs shorts $215.82M (4h: longs $19.47M vs shorts $10.74M; 1h: $6.82M vs $2.95M; 12h: longs $64.02M vs shorts $63.28M); market-wide OI $105.18B (+1.91% 24h); long/short 49.84/50.16. Largest order: $9.00M BTCUSDT short on Binance.",
-    "num": 0.6067,
-    "oi_chg_24h": 1.91,
-    "oi_usd": 105177562575.0,
-    "short_1h": 2950000.0,
-    "short_24h": 215820000.0,
-    "short_4h": 10740000.0,
+    "note": "107,775 traders liquidated; longs $145.58M vs shorts $158.78M (4h: longs $8.21M vs shorts $40.80M; 1h: $3.32M vs $3.20M; 12h: longs $100.48M vs shorts $111.89M); market-wide OI $108.07B (+2.56% 24h); long/short 49.86/50.14. Largest order: $9.92M XYZ:SOXL-USD short on Hyperliquid.",
+    "num": 0.5217,
+    "oi_chg_24h": 2.56,
+    "oi_usd": 108073574502.0,
+    "short_1h": 3200000.0,
+    "short_24h": 158780000.0,
+    "short_4h": 40800000.0,
     "signal": "Mixed",
-    "value": "$355.74M (39.3% longs)"
+    "value": "$304.36M (47.8% longs)"
    },
    {
     "group": "Read",
     "id": "read",
     "metric": "What it means",
-    "note": "BNB is up 1.39% on the day at about $551.78. Most of the day's BNB liquidations were shorts (75%). Open interest is down 2.3% over 4h and 0.1% lower on the day, with funding positive. For spot buyers: no forced selling is under way right now; the derivatives side is not pushing price either way.",
+    "note": "BNB is down 0.24% on the day at about $553.94. BNB liquidations were mixed between longs and shorts. Open interest is up 0.3% over 4h and 2.5% lower on the day, with funding positive. For spot buyers: no forced selling is under way right now; the derivatives side is not pushing price either way.",
     "num": null,
     "signal": "Calm",
     "value": "No forced selling"

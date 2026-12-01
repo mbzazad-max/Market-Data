@@ -1,78 +1,78 @@
 {
- "fetched_at": 1796032615,
+ "fetched_at": 1796090063,
  "id": "snap/cmc_global",
  "payload": {
   "dominance": {
    "btc": {
-    "current": "+58.50%",
+    "current": "+58.40%",
     "history": {
-     "last_month": "+59.84%",
-     "last_week": "+58.90%",
-     "yesterday": "+58.48%"
+     "last_month": "+59.81%",
+     "last_week": "+58.77%",
+     "yesterday": "+58.73%"
     },
     "yearly": {
      "max": {
       "timestamp": "5 May 2026 12:00 AM UTC+0",
-      "value": "+60.60%"
+      "value": "+60.63%"
      },
      "min": {
       "timestamp": "4 June 2026 12:00 AM UTC+0",
-      "value": "+57.67%"
+      "value": "+57.18%"
      }
     }
    },
    "eth": {
-    "current": "+9.90%",
+    "current": "+9.92%",
     "history": {
-     "last_month": "+10.55%",
-     "last_week": "+10.04%",
-     "yesterday": "+9.83%"
+     "last_month": "+10.61%",
+     "last_week": "+9.98%",
+     "yesterday": "+9.85%"
     },
     "yearly": {
      "max": {
-      "timestamp": "10 December 2025 12:00 AM UTC+0",
-      "value": "+12.74%"
+      "timestamp": "11 December 2025 12:00 AM UTC+0",
+      "value": "+12.69%"
      },
      "min": {
-      "timestamp": "6 June 2026 12:00 AM UTC+0",
-      "value": "+9.04%"
+      "timestamp": "7 June 2026 12:00 AM UTC+0",
+      "value": "+9.05%"
      }
     }
    },
    "others": {
-    "current": "+31.60%",
+    "current": "+31.68%",
     "history": {
-     "last_month": "+29.62%",
-     "last_week": "+31.06%",
-     "yesterday": "+31.69%"
+     "last_month": "+29.58%",
+     "last_week": "+31.25%",
+     "yesterday": "+31.42%"
     },
     "yearly": {
      "max": {
-      "timestamp": "1 July 2026 12:00 AM UTC+0",
-      "value": "+32.99%"
+      "timestamp": "4 June 2026 12:00 AM UTC+0",
+      "value": "+33.10%"
      },
      "min": {
-      "timestamp": "15 January 2026 12:00 AM UTC+0",
+      "timestamp": "16 January 2026 12:00 AM UTC+0",
       "value": "+28.53%"
      }
     }
    }
   },
-  "last_updated": "29 November 2026 12:00 AM UTC+0",
+  "last_updated": "30 November 2026 12:00 AM UTC+0",
   "liquidity": {
    "volume24h": {
     "derivatives": {
      "total": {
-      "current": "598.85 B",
+      "current": "722.18 B",
       "percent_change": {
-       "24h": "+87.47%"
+       "24h": "+33.70%"
       }
      }
     },
     "total": {
-     "current": "58.57 B",
+     "current": "68.79 B",
      "percent_change": {
-      "24h": "+57.91%"
+      "24h": "+26.24%"
      }
     }
    }
@@ -81,18 +81,18 @@
    "total_crypto_market_cap_usd": {
     "current": "2.04 T",
     "percent_change": {
-     "24h": "+1.21%",
-     "30d": "-21.53%",
-     "7d": "-2.71%"
+     "24h": "-0.44%",
+     "30d": "-21.58%",
+     "7d": "-2.33%"
     },
     "yearly": {
      "max": {
       "timestamp": "15 January 2026 12:00 AM UTC+0",
-      "value": "3.28 T"
+      "value": "3.27 T"
      },
      "min": {
       "timestamp": "21 November 2026 12:00 AM UTC+0",
-      "value": "2.00 T"
+      "value": "2.02 T"
      }
     }
    }
@@ -100,27 +100,27 @@
   "rotation": {
    "altcoin_season": {
     "current": {
-     "index": 58,
+     "index": 61,
      "value": ""
     },
     "history": {
      "last_month": {
-      "index": 53,
+      "index": 47,
       "value": ""
      },
      "last_week": {
-      "index": 57,
+      "index": 54,
       "value": ""
      },
      "yesterday": {
-      "index": 58,
+      "index": 60,
       "value": ""
      }
     },
     "percent_change": {
-     "24h": "0%",
-     "30d": "+9.43%",
-     "7d": "+1.75%"
+     "24h": "+1.67%",
+     "30d": "+29.79%",
+     "7d": "+12.96%"
     },
     "yearly": {
      "max": {
@@ -139,7 +139,7 @@
   "sentiment": {
    "fear_greed": {
     "current": {
-     "index": 9,
+     "index": 10,
      "value": "Extreme fear"
     },
     "history": {
@@ -152,7 +152,7 @@
       "value": "Extreme fear"
      },
      "yesterday": {
-      "index": 9,
+      "index": 10,
       "value": "Extreme fear"
      }
     },
@@ -174,10 +174,10 @@
   "trad_fi_flows": {
    "etf_aum": {
     "btc": {
-     "current": "79.90 B",
+     "current": "79.68 B",
      "history": {
       "last_month": "102.75 B",
-      "last_week": "80.77 B",
+      "last_week": "81.07 B",
       "yesterday": "79.90 B"
      }
     },
