@@ -1,11 +1,11 @@
 {
- "fetched_at": 1796115429,
+ "fetched_at": 1796164274,
  "id": "snap/tv_econ_us",
  "payload": {
   "result": [
    {
-    "actual": null,
-    "actualRaw": null,
+    "actual": 55.4,
+    "actualRaw": 55.4,
     "category": "bsnss",
     "country": "US",
     "currency": "USD",
@@ -26,8 +26,8 @@
     "title": "ISM Manufacturing PMI"
    },
    {
-    "actual": null,
-    "actualRaw": null,
+    "actual": 7.739,
+    "actualRaw": 7739000,
     "category": "lbr",
     "country": "US",
     "currency": "USD",
@@ -38,8 +38,8 @@
     "importance": 1,
     "indicator": "JOLTS Job Openings",
     "period": "Oct. 2026",
-    "previous": 7.523,
-    "previousRaw": 7523000,
+    "previous": 7.525,
+    "previousRaw": 7525000,
     "referenceDate": "2026-10-31T00:00:00Z",
     "referencePeriod": "Oct 2026",
     "scale": "M",
