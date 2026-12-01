@@ -1,8 +1,8 @@
 {
- "fetched_at": 1796090063,
+ "fetched_at": 1796115324,
  "id": "snap/coinglass_sol",
  "payload": {
-  "as_of": "2026-12-01T12:54:00+11:00",
+  "as_of": "2026-12-01T19:55:00+11:00",
   "rows": [
    {
     "group": "Snapshot",
@@ -11,79 +11,79 @@
     "note": "Read from coinglass.com/FundingRate/SOL, /LiquidationData and /open-interest/SOL. CoinGlass shows no OI-weighted rate for SOL; both funding rows use its average rate across exchanges. Loaded by load_readings.py (manual run).",
     "num": null,
     "signal": "\u2014",
-    "value": "1 Dec 2026, 12:54 AEDT"
+    "value": "1 Dec 2026, 19:55 AEDT"
    },
    {
     "group": "Funding",
     "id": "funding_oiw",
     "metric": "SOL average funding (8h)",
     "note": "Slightly positive, near zero; no long crowding.",
-    "num": 0.0078,
+    "num": 0.0076,
     "signal": "Positive",
-    "value": "0.0078%"
+    "value": "0.0076%"
    },
    {
     "group": "Funding",
     "id": "funding_vw",
     "metric": "SOL funding by exchange (8h)",
-    "note": "Binance +0.0100%, OKX +0.0065%, Bybit +0.0100%, KuCoin +0.0100%, Gate +0.0036%, Bitget +0.0049%, BingX +0.0100%, MEXC +0.0100%, Bitunix +0.0100%, Hyperliquid +0.0013% (1h).",
-    "num": 0.0078,
+    "note": "Binance +0.0100%, OKX +0.0100%, Bybit +0.0100%, KuCoin +0.0060%, Gate +0.0100%, Bitget +0.0058%, BingX +0.0100%, MEXC +0.0100%, Bitunix \u22120.0083%, Hyperliquid +0.0013% (1h).",
+    "num": 0.0076,
     "signal": "Positive",
-    "value": "0.0078%"
+    "value": "0.0076%"
    },
    {
     "group": "Open interest",
     "id": "oi_total",
     "metric": "SOL futures open interest",
-    "note": "1h \u22120.27%, 4h \u22120.20%, 24h +0.72%; OI/24h volume 0.9873. Binance 9.93M SOL (24h +2.88%), CME 5.59M SOL (+1.02%), Bybit 5.53M SOL (+6.31%), OKX 3.17M SOL (+1.81%).",
-    "num": -0.2,
+    "note": "1h +0.30%, 4h \u22121.38%, 24h +1.60%; OI/24h volume 0.9204. Binance 10.04M SOL (24h +4.25%), Bybit 5.58M SOL (+7.71%), CME 4.80M SOL (\u221211.99%), OKX 3.21M SOL (+3.53%).",
+    "num": -1.38,
     "num_note": "4h OI change, %",
-    "oi_chg_1h": -0.27,
-    "oi_chg_24h": 0.72,
-    "oi_usd": 3960000000.0,
-    "signal": "Flat",
-    "value": "54.90M SOL ($3.96B)"
+    "oi_chg_1h": 0.3,
+    "oi_chg_24h": 1.6,
+    "oi_usd": 3980000000.0,
+    "signal": "Falling",
+    "value": "54.30M SOL ($3.98B)"
    },
    {
     "group": "Liquidations",
     "id": "liq_btc_24h",
-    "long_1h": 411.58,
-    "long_24h": 2950000.0,
-    "long_4h": 30220.0,
+    "long_1h": 199.73,
+    "long_24h": 2990000.0,
+    "long_4h": 123870.0,
     "metric": "SOL liquidations, 24h",
-    "note": "Longs $2.95M vs shorts $2.49M; last 4h longs $30.22K vs shorts $1.64M, last hour $411.58 vs $2.17; 12h longs $2.40M vs shorts $1.96M; SOL $72.11, +1.02% on the day.",
-    "num": 0.4577,
-    "price": 72.11,
-    "price_chg_24h": 1.02,
-    "short_1h": 2.17,
-    "short_24h": 2490000.0,
-    "short_4h": 1640000.0,
+    "note": "Longs $2.99M vs shorts $3.51M; last 4h longs $123.87K vs shorts $63.72K, last hour $199.73 vs $63.51K; 12h longs $187.93K vs shorts $2.97M; SOL $73.34, +2.47% on the day.",
+    "num": 0.54,
+    "price": 73.34,
+    "price_chg_24h": 2.47,
+    "short_1h": 63510.0,
+    "short_24h": 3510000.0,
+    "short_4h": 63720.0,
     "signal": "Mixed",
-    "value": "$5.44M (54.2% longs)"
+    "value": "$6.50M (46.0% longs)"
    },
    {
     "group": "Liquidations",
     "id": "liq_mkt_24h",
-    "long_1h": 3320000.0,
-    "long_24h": 145580000.0,
-    "long_4h": 8210000.000000001,
-    "long_ratio": 49.86,
+    "long_1h": 1640000.0,
+    "long_24h": 146750000.0,
+    "long_4h": 9930000.0,
+    "long_ratio": 50.66,
     "metric": "All-market liquidations, 24h",
-    "note": "107,775 traders liquidated; longs $145.58M vs shorts $158.78M (4h: longs $8.21M vs shorts $40.80M; 1h: $3.32M vs $3.20M; 12h: longs $100.48M vs shorts $111.89M); market-wide OI $108.07B (+2.56% 24h); long/short 49.86/50.14. Largest order: $9.92M XYZ:SOXL-USD short on Hyperliquid.",
-    "num": 0.5217,
-    "oi_chg_24h": 2.56,
-    "oi_usd": 108073574502.0,
-    "short_1h": 3200000.0,
-    "short_24h": 158780000.0,
-    "short_4h": 40800000.0,
+    "note": "115,128 traders liquidated; longs $146.75M vs shorts $217.64M (4h: longs $9.93M vs shorts $22.54M; 1h: $1.64M vs $16.18M; 12h: longs $25.17M vs shorts $130.69M); market-wide OI $108.66B (+3.24% 24h); long/short 50.66/49.34. Largest order: $9.92M XYZ:SOXL-USD short on Hyperliquid.",
+    "num": 0.5973,
+    "oi_chg_24h": 3.24,
+    "oi_usd": 108659562852.0,
+    "short_1h": 16180000.0,
+    "short_24h": 217640000.0,
+    "short_4h": 22540000.0,
     "signal": "Mixed",
-    "value": "$304.36M (47.8% longs)"
+    "value": "$364.39M (40.3% longs)"
    },
    {
     "group": "Read",
     "id": "read",
     "metric": "What it means",
-    "note": "SOL is up 1.02% on the day at about $72.11. SOL liquidations were mixed between longs and shorts. Open interest is down 0.2% over 4h and 0.7% higher on the day, with funding positive. For spot buyers: no forced selling is under way right now; the derivatives side is not pushing price either way.",
+    "note": "SOL is up 2.47% on the day at about $73.34. SOL liquidations were mixed between longs and shorts. Open interest is down 1.4% over 4h and 1.6% higher on the day, with funding positive. For spot buyers: no forced selling is under way right now; the derivatives side is not pushing price either way.",
     "num": null,
     "signal": "Calm",
     "value": "No forced selling"
