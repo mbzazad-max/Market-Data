@@ -1,97 +1,97 @@
 {
- "fetched_at": 1796164171,
+ "fetched_at": 1796169962,
  "id": "snap/cmc_global",
  "payload": {
   "dominance": {
    "btc": {
-    "current": "+58.56%",
+    "current": "+58.47%",
     "history": {
-     "last_month": "+59.99%",
-     "last_week": "+58.67%",
-     "yesterday": "+58.26%"
+     "last_month": "+60.00%",
+     "last_week": "+58.59%",
+     "yesterday": "+58.37%"
     },
     "yearly": {
      "max": {
-      "timestamp": "4 May 2026 12:00 AM UTC+0",
-      "value": "+60.63%"
+      "timestamp": "5 May 2026 12:00 AM UTC+0",
+      "value": "+60.59%"
      },
      "min": {
-      "timestamp": "3 June 2026 12:00 AM UTC+0",
-      "value": "+57.57%"
+      "timestamp": "4 June 2026 12:00 AM UTC+0",
+      "value": "+57.36%"
      }
     }
    },
    "eth": {
     "current": "+9.90%",
     "history": {
-     "last_month": "+10.59%",
-     "last_week": "+10.01%",
-     "yesterday": "+9.93%"
+     "last_month": "+10.60%",
+     "last_week": "+10.00%",
+     "yesterday": "+9.91%"
     },
     "yearly": {
      "max": {
-      "timestamp": "10 December 2025 12:00 AM UTC+0",
+      "timestamp": "11 December 2025 12:00 AM UTC+0",
       "value": "+12.77%"
      },
      "min": {
-      "timestamp": "6 June 2026 12:00 AM UTC+0",
-      "value": "+9.00%"
+      "timestamp": "7 June 2026 12:00 AM UTC+0",
+      "value": "+9.03%"
      }
     }
    },
    "others": {
-    "current": "+31.54%",
+    "current": "+31.63%",
     "history": {
-     "last_month": "+29.42%",
-     "last_week": "+31.32%",
-     "yesterday": "+31.81%"
+     "last_month": "+29.40%",
+     "last_week": "+31.41%",
+     "yesterday": "+31.72%"
     },
     "yearly": {
      "max": {
-      "timestamp": "30 June 2026 12:00 AM UTC+0",
-      "value": "+33.03%"
+      "timestamp": "1 July 2026 12:00 AM UTC+0",
+      "value": "+33.02%"
      },
      "min": {
-      "timestamp": "15 January 2026 12:00 AM UTC+0",
-      "value": "+28.52%"
+      "timestamp": "19 January 2026 12:00 AM UTC+0",
+      "value": "+28.40%"
      }
     }
    }
   },
-  "last_updated": "30 November 2026 12:00 AM UTC+0",
+  "last_updated": "1 December 2026 12:00 AM UTC+0",
   "liquidity": {
    "volume24h": {
     "derivatives": {
      "total": {
-      "current": "733.18 B",
+      "current": "732.14 B",
       "percent_change": {
-       "24h": "-1.38%"
+       "24h": "+0.61%"
       }
      }
     },
     "total": {
-     "current": "71.64 B",
+     "current": "70.85 B",
      "percent_change": {
-      "24h": "+3.32%"
+      "24h": "+2.27%"
      }
     }
    }
   },
   "market_size": {
    "total_crypto_market_cap_usd": {
-    "current": "2.07 T",
+    "current": "2.05 T",
     "percent_change": {
-     "24h": "+1.50%",
-     "30d": "-20.49%",
-     "7d": "+0.61%"
+     "24h": "+0.19%",
+     "30d": "-21.64%",
+     "7d": "+0.27%"
     },
     "yearly": {
      "max": {
-      "timestamp": "14 January 2026 12:00 AM UTC+0",
-      "value": "3.29 T"
+      "timestamp": "15 January 2026 12:00 AM UTC+0",
+      "value": "3.28 T"
      },
      "min": {
-      "timestamp": "20 November 2026 12:00 AM UTC+0",
+      "timestamp": "21 November 2026 12:00 AM UTC+0",
       "value": "2.02 T"
      }
     }
@@ -105,22 +105,22 @@
     },
     "history": {
      "last_month": {
-      "index": 47,
+      "index": 48,
       "value": ""
      },
      "last_week": {
-      "index": 54,
+      "index": 53,
       "value": ""
      },
      "yesterday": {
-      "index": 60,
+      "index": 57,
       "value": ""
      }
     },
     "percent_change": {
-     "24h": "-3.33%",
-     "30d": "+23.40%",
-     "7d": "+7.41%"
+     "24h": "+1.75%",
+     "30d": "+20.83%",
+     "7d": "+9.43%"
     },
     "yearly": {
      "max": {
@@ -139,12 +139,12 @@
   "sentiment": {
    "fear_greed": {
     "current": {
-     "index": 11,
+     "index": 10,
      "value": "Extreme fear"
     },
     "history": {
      "last_month": {
-      "index": 36,
+      "index": 33,
       "value": "Fear"
      },
      "last_week": {

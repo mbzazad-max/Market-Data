@@ -1,8 +1,8 @@
 {
- "fetched_at": 1796164171,
+ "fetched_at": 1796169962,
  "id": "snap/etf_flows",
  "payload": {
-  "as_of": "2026-12-02T09:29:31+11:00",
+  "as_of": "2026-12-02T11:06:02+11:00",
   "assets": {
    "AVAX": {
     "days": [
@@ -3058,7 +3058,7 @@
      ],
      [
       "2026-12-01",
-      0.0
+      81.0
      ]
     ],
     "net_assets_musd": 71338.64,
@@ -4018,7 +4018,7 @@
      ],
      [
       "2026-12-01",
-      0.0
+      2.3
      ]
     ],
     "source": "Farside (farside.co.uk/zec/), Total column"
