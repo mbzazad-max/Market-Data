@@ -1,6 +1,6 @@
 {
  "errors_last_import": [],
- "generated_at": 1796170058,
+ "generated_at": 1796170272,
  "series": {
   "binance/AAVEUSDT/1D": {
    "added_last_import": 1,
@@ -2400,35 +2400,35 @@
    "tf": "4H"
   },
   "tv/TVC_GOLD/1D": {
-   "added_last_import": 0,
-   "checked_at": 1796167797,
-   "fetched_at": 1796085061,
+   "added_last_import": 1,
+   "checked_at": 1796170247,
+   "fetched_at": 1796170247,
    "first_open": 1199232000,
-   "forming_dropped_last_import": 1,
+   "forming_dropped_last_import": 0,
    "gaps": null,
-   "imported_at": 1796167829,
-   "last_close": 1796083200,
-   "last_open": 1795996800,
+   "imported_at": 1796170272,
+   "last_close": 1796169600,
+   "last_open": 1796083200,
    "period_s": 86400,
    "revised_last_import": 0,
-   "rows": 4770,
+   "rows": 4771,
    "source": "tv",
    "symbol": "TVC:GOLD",
    "tf": "1D"
   },
   "tv/TVC_SILVER/1D": {
-   "added_last_import": 0,
-   "checked_at": 1796167800,
-   "fetched_at": 1796085073,
+   "added_last_import": 1,
+   "checked_at": 1796170250,
+   "fetched_at": 1796170250,
    "first_open": 1199232000,
-   "forming_dropped_last_import": 1,
+   "forming_dropped_last_import": 0,
    "gaps": null,
-   "imported_at": 1796167829,
-   "last_close": 1796083200,
-   "last_open": 1795996800,
+   "imported_at": 1796170272,
+   "last_close": 1796169600,
+   "last_open": 1796083200,
    "period_s": 86400,
    "revised_last_import": 0,
-   "rows": 4769,
+   "rows": 4770,
    "source": "tv",
    "symbol": "TVC:SILVER",
    "tf": "1D"
@@ -2490,9 +2490,9 @@
    "kind": "fomc_odds"
   },
   "snap/tv_econ_us": {
-   "bytes": 8674,
-   "fetched_at": 1796164274,
-   "imported_at": 1796164296,
+   "bytes": 9908,
+   "fetched_at": 1796170244,
+   "imported_at": 1796170272,
    "kind": "tv_econ"
   }
  }

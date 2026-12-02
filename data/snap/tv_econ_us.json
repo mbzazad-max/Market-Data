@@ -1,5 +1,5 @@
 {
- "fetched_at": 1796164274,
+ "fetched_at": 1796170244,
  "id": "snap/tv_econ_us",
  "payload": {
   "result": [
@@ -319,6 +319,52 @@
     "ticker": "ECONOMICS:USRSMM",
     "title": "Retail Sales MoM",
     "unit": "%"
+   },
+   {
+    "actual": null,
+    "actualRaw": null,
+    "category": "hse",
+    "country": "US",
+    "currency": "USD",
+    "date": "2026-12-17T13:30:00.000Z",
+    "forecast": null,
+    "forecastRaw": null,
+    "id": "1001661345101",
+    "importance": 1,
+    "indicator": "Housing Starts Number",
+    "period": "Nov. 2026",
+    "previous": 1.309,
+    "previousRaw": 1309000,
+    "referenceDate": "2026-11-30T00:00:00Z",
+    "referencePeriod": "Nov 2026",
+    "scale": "M",
+    "source": "Census Bureau",
+    "source_url": "https://www.census.gov/",
+    "ticker": "ECONOMICS:USHST",
+    "title": "Housing Starts"
+   },
+   {
+    "actual": null,
+    "actualRaw": null,
+    "category": "hse",
+    "country": "US",
+    "currency": "USD",
+    "date": "2026-12-17T13:30:00.000Z",
+    "forecast": null,
+    "forecastRaw": null,
+    "id": "1001661346001",
+    "importance": 1,
+    "indicator": "Building Permits: Number",
+    "period": "Nov. 2026",
+    "previous": 1.295,
+    "previousRaw": 1295000,
+    "referenceDate": "2026-11-30T00:00:00Z",
+    "referencePeriod": "Nov 2026",
+    "scale": "M",
+    "source": "Census Bureau",
+    "source_url": "https://www.census.gov",
+    "ticker": "ECONOMICS:USBP",
+    "title": "Building Permits Prel"
    }
   ],
   "status": "ok"
