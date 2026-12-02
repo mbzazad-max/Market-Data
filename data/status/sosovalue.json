@@ -1,20 +1,20 @@
 {
- "fetched_at": 1796099712,
- "time_utc": "2026-12-01 04:35",
+ "fetched_at": 1796170345,
+ "time_utc": "2026-12-02 00:12",
  "symbols": {
   "BTC": {
    "ok": true,
-   "days": 19,
+   "days": 20,
    "first": "2026-11-02",
-   "last": "2026-11-27",
-   "last_musd": -389.0316
+   "last": "2026-11-30",
+   "last_musd": -423.452
   },
   "ETH": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-11-02",
-   "last": "2026-11-27",
-   "last_musd": -69.271
+   "last": "2026-11-30",
+   "last_musd": -130.763
   },
   "SOL": {
    "ok": true,
