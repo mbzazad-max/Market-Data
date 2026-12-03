@@ -65,7 +65,7 @@ jobs:
           for attempt in 1 2 3 4 5 6; do
             if git push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
             sleep $((attempt * 3))
-            git fetch --depth 1 origin main -q && git rebase -q origin/main || { echo "::error::Rebase failed"; exit 1; }
+            git fetch --depth 50 origin main -q && git rebase -q origin/main || { echo "::error::Rebase failed"; exit 1; }
           done
           echo "::error::Could not push after 6 attempts"; exit 1
       - name: Start the import
