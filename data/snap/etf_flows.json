@@ -1,8 +1,8 @@
 {
- "fetched_at": 1796270437,
+ "fetched_at": 1796273350,
  "id": "snap/etf_flows",
  "payload": {
-  "as_of": "2026-12-03T04:00:37Z",
+  "as_of": "2026-12-03T04:49:10Z",
   "assets": {
    "AVAX": {
     "days": [
@@ -3587,9 +3587,13 @@
      [
       "2026-12-01",
       -0.0697
+     ],
+     [
+      "2026-12-02",
+      0.0
      ]
     ],
-    "net_assets_musd": 41.06,
+    "net_assets_musd": 40.46,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "HYPE": {
@@ -3809,9 +3813,13 @@
      [
       "2026-12-01",
       0.0
+     ],
+     [
+      "2026-12-02",
+      0.0
      ]
     ],
-    "net_assets_musd": 9.14,
+    "net_assets_musd": 8.93,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "SOL": {
@@ -3913,7 +3921,7 @@
       0.0
      ]
     ],
-    "net_assets_musd": 1039.81,
+    "net_assets_musd": 1026.31,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "XRP": {
@@ -4009,9 +4017,13 @@
      [
       "2026-12-01",
       0.0
+     ],
+     [
+      "2026-12-02",
+      0.0
      ]
     ],
-    "net_assets_musd": 1074.07,
+    "net_assets_musd": 1054.47,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "ZEC": {
