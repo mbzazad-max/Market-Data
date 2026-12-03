@@ -278,7 +278,12 @@
       "site": "https://dashboards.mbzazad.workers.dev/metal/",
       "uses": [
         "tv/TVC_GOLD/",
-        "tv/TVC_SILVER/"
+        "tv/TVC_SILVER/",
+        "tv/FRED_DFII10/",
+        "tv/TVC_DXY/",
+        "tv/TVC_US10Y/",
+        "tv/TVC_US02Y/",
+        "snap/tv_econ_us"
       ]
     }
   ]
