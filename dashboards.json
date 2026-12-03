@@ -31,7 +31,16 @@
         "binance/ARBUSDT/1D",
         "binance/XLMUSDT/1D",
         "binance/TRXUSDT/1D",
-        "tv/BITSTAMP_XRPUSD/1D"
+        "tv/BITSTAMP_XRPUSD/1D",
+        "binance/XRPUSDT/4H",
+        "binance/DOGEUSDT/4H",
+        "binance/LINKUSDT/4H",
+        "binance/UNIUSDT/4H",
+        "binance/ARBUSDT/4H",
+        "binance/XLMUSDT/4H",
+        "binance/TRXUSDT/4H",
+        "tv/CRYPTOCAP_TOTAL/",
+        "tv/CRYPTOCAP_STABLE.C/"
       ]
     },
     {
