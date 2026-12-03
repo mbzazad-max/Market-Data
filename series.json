@@ -872,7 +872,8 @@
    "tf": "1D",
    "seed_count": 5000,
    "market_hours": "metals",
-   "note": "Gold spot (TradingView TVC:GOLD), daily, for the Metal Cycle dashboard (added 28 Nov 2026). Time = 00:00 UTC of the trading date (TradingView stamps the bar at the 22:00/23:00 UTC session open the evening before). Seeded 28 Nov 2026 from TradingView (Jan 2008 on); newer days from the owner's PC once a day (Market_gauge_Upload, metals_daily.bat). No trading Friday ~22:00 to Sunday ~23:00 UTC; the check flags it only after 4 days with nothing new."
+   "note": "Gold spot (TradingView TVC:GOLD), daily, for the Metal Cycle dashboard (added 28 Nov 2026). Time = 00:00 UTC of the trading date (TradingView stamps the bar at the 22:00/23:00 UTC session open the evening before). Seeded 28 Nov 2026 from TradingView (Jan 2008 on); newer days from the owner's PC once a day (Market_gauge_Upload, metals_daily.bat). No trading Friday ~22:00 to Sunday ~23:00 UTC; the check flags it only after 4 days with nothing new.",
+   "day_time": "trading_date"
   },
   "tv/TVC_SILVER/1D": {
    "source": "tv",
@@ -880,7 +881,48 @@
    "tf": "1D",
    "seed_count": 5000,
    "market_hours": "metals",
-   "note": "Silver spot (TradingView TVC:SILVER), daily, for the Metal Cycle dashboard (added 28 Nov 2026). Time = 00:00 UTC of the trading date (TradingView stamps the bar at the 22:00/23:00 UTC session open the evening before). Seeded 28 Nov 2026 from TradingView (Jan 2008 on); newer days from the owner's PC once a day (Market_gauge_Upload, metals_daily.bat). No trading Friday ~22:00 to Sunday ~23:00 UTC; the check flags it only after 4 days with nothing new."
+   "note": "Silver spot (TradingView TVC:SILVER), daily, for the Metal Cycle dashboard (added 28 Nov 2026). Time = 00:00 UTC of the trading date (TradingView stamps the bar at the 22:00/23:00 UTC session open the evening before). Seeded 28 Nov 2026 from TradingView (Jan 2008 on); newer days from the owner's PC once a day (Market_gauge_Upload, metals_daily.bat). No trading Friday ~22:00 to Sunday ~23:00 UTC; the check flags it only after 4 days with nothing new.",
+   "day_time": "trading_date"
+  },
+  "tv/FRED_DFII10/1D": {
+   "source": "tv",
+   "symbol": "FRED:DFII10",
+   "tf": "1D",
+   "seed_count": 5000,
+   "market_hours": "metals",
+   "tv_task": "macro",
+   "day_time": "trading_date",
+   "note": "10-year US real yield (TIPS, FRED). FRED publishes with a 1-2 day lag. Daily, for the Metal dashboard's Macro tab (added 3 Dec 2026). Time = 00:00 UTC of the trading date (TradingView stamps some bars at the 22:00/23:00 UTC session open the evening before; tv_stage.py moves them, rule (t + 6 h) // day * day). Seeded 3 Dec 2026 from TradingView (5000 days); newer days from the daily Claude scheduled task (MACRO_TASK.md, TradingView connector). market_hours metals = the same weekday rule: flagged only after 4 days with nothing new."
+  },
+  "tv/TVC_DXY/1D": {
+   "source": "tv",
+   "symbol": "TVC:DXY",
+   "tf": "1D",
+   "seed_count": 5000,
+   "market_hours": "metals",
+   "tv_task": "macro",
+   "day_time": "trading_date",
+   "note": "US dollar index. Daily, for the Metal dashboard's Macro tab (added 3 Dec 2026). Time = 00:00 UTC of the trading date (TradingView stamps some bars at the 22:00/23:00 UTC session open the evening before; tv_stage.py moves them, rule (t + 6 h) // day * day). Seeded 3 Dec 2026 from TradingView (5000 days); newer days from the daily Claude scheduled task (MACRO_TASK.md, TradingView connector). market_hours metals = the same weekday rule: flagged only after 4 days with nothing new."
+  },
+  "tv/TVC_US10Y/1D": {
+   "source": "tv",
+   "symbol": "TVC:US10Y",
+   "tf": "1D",
+   "seed_count": 5000,
+   "market_hours": "metals",
+   "tv_task": "macro",
+   "day_time": "trading_date",
+   "note": "US 10-year Treasury yield. Daily, for the Metal dashboard's Macro tab (added 3 Dec 2026). Time = 00:00 UTC of the trading date (TradingView stamps some bars at the 22:00/23:00 UTC session open the evening before; tv_stage.py moves them, rule (t + 6 h) // day * day). Seeded 3 Dec 2026 from TradingView (5000 days); newer days from the daily Claude scheduled task (MACRO_TASK.md, TradingView connector). market_hours metals = the same weekday rule: flagged only after 4 days with nothing new."
+  },
+  "tv/TVC_US02Y/1D": {
+   "source": "tv",
+   "symbol": "TVC:US02Y",
+   "tf": "1D",
+   "seed_count": 5000,
+   "market_hours": "metals",
+   "tv_task": "macro",
+   "day_time": "trading_date",
+   "note": "US 2-year Treasury yield. Daily, for the Metal dashboard's Macro tab (added 3 Dec 2026). Time = 00:00 UTC of the trading date (TradingView stamps some bars at the 22:00/23:00 UTC session open the evening before; tv_stage.py moves them, rule (t + 6 h) // day * day). Seeded 3 Dec 2026 from TradingView (5000 days); newer days from the daily Claude scheduled task (MACRO_TASK.md, TradingView connector). market_hours metals = the same weekday rule: flagged only after 4 days with nothing new."
   }
  },
  "_about_snapshots": "Non-candle readings, one JSON file each in data/snap/<name>.json, newest valid reading wins (older or invalid uploads are rejected, last good kept). task = who loads it: 'daily-tv' = the 11:30 Claude task (TV_TASK.md), 'coinglass' = the CoinGlass Claude task on the owner's computer (COINGLASS_TASK.md).",

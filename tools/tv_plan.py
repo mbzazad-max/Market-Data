@@ -1,7 +1,9 @@
 """Print the TradingView fetches needed now, as JSON, for the daily Claude task.
 Only stale series are listed. A series with no history yet is 'seeded' with its seed_count;
 at most --max-seed seeds per run, because one large TradingView answer is expensive to load.
-usage: python tools/tv_plan.py [--max-seed 2]"""
+usage: python tools/tv_plan.py [--max-seed 2] [--task macro]
+--task macro (3 Dec 2026, MACRO_TASK.md): only series with "tv_task": "macro" (the Metal Macro tab's yields and dollar),
+no readings. Without --task those series are skipped too, so the old daily task never picks them up."""
 import json
 import math
 import sys
@@ -16,12 +18,15 @@ TV_INTERVAL = {"1H": "1h", "4H": "4h", "1D": "1D"}
 
 def main():
     max_seed = int(sys.argv[sys.argv.index("--max-seed") + 1]) if "--max-seed" in sys.argv else 2
+    task = sys.argv[sys.argv.index("--task") + 1] if "--task" in sys.argv else None
     man = load_json(ROOT / "manifest.json", {"series": {}})["series"]
     now = int(time.time())
     jobs, seeds, waiting = [], 0, []
     for sid, s in series_registry().items():
         if s["source"] != "tv" or s.get("frozen"):
             continue  # frozen = stored history only; it is never fetched again
+        if s.get("tv_task") != task:
+            continue  # each task loads only its own series
         P = PERIOD[s["tf"]]
         m = man.get(sid)
         if not m:
@@ -44,7 +49,7 @@ def main():
     today = dt.datetime.fromtimestamp(now, dt.timezone.utc).date()
     snap_jobs = []
     for sid, s in snapshot_registry().items():
-        if s.get("task") != "daily-tv":
+        if task or s.get("task") != "daily-tv":
             continue
         args = {k: (str(today - dt.timedelta(days=1)) if v == "<yesterday>" else str(today + dt.timedelta(days=15)) if v == "<today+15>" else v)
                 for k, v in s.get("args", {}).items()}
