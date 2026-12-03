@@ -40,7 +40,9 @@
         "binance/XLMUSDT/4H",
         "binance/TRXUSDT/4H",
         "tv/CRYPTOCAP_TOTAL/",
-        "tv/CRYPTOCAP_STABLE.C/"
+        "tv/CRYPTOCAP_STABLE.C/",
+        "tv/TVC_GOLD/",
+        "tv/TVC_SILVER/"
       ]
     },
     {
