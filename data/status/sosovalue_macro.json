@@ -1,23 +1,40 @@
 {
- "fetched_at": 1796257963,
- "time_utc": "2026-12-03 00:32",
+ "fetched_at": 1796270469,
+ "time_utc": "2026-12-03 04:01",
  "fomc": {
   "ok": true,
   "ranges": 8,
-  "meetings": 8,
+  "meetings": 7,
   "current_range": "400-425",
   "next": {
-   "meeting_date": "2026-12-09",
+   "meeting_date": "2027-01-27",
    "probabilities": [
     0.0,
-    91.3,
-    8.7,
+    20.2,
+    73.6,
+    6.2,
+    0.0,
     0.0,
     0.0,
     0.0
-   ]
+   ],
+   "p_cut": 0.0,
+   "p_hold": 20.2,
+   "p_hike": 79.8
+  },
+  "skipped_meetings": {
+   "2026-12-09": "6 odds for 8 ranges"
   }
  },
- "fomc_odds_rejected": "meeting 2026-12-09: probabilities must be numbers or null, one per rate range",
- "staged": []
+ "treasuries": {
+  "ok": true,
+  "companies_listed": 54,
+  "loaded": 54,
+  "purchases": 538,
+  "failed": {}
+ },
+ "staged": [
+  "btc_treasuries",
+  "fomc_odds"
+ ]
 }

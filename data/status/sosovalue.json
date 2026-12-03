@@ -1,6 +1,6 @@
 {
- "fetched_at": 1796257931,
- "time_utc": "2026-12-03 00:32",
+ "fetched_at": 1796270437,
+ "time_utc": "2026-12-03 04:00",
  "symbols": {
   "BTC": {
    "ok": true,
@@ -32,16 +32,16 @@
   },
   "DOGE": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-11-03",
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "last_musd": 0.0
   },
   "LINK": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-11-03",
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "last_musd": 0.0
   },
   "LTC": {
@@ -60,16 +60,16 @@
   },
   "AVAX": {
    "ok": true,
-   "days": 19,
+   "days": 20,
    "first": "2026-11-03",
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "last_musd": 0.0
   },
   "DOT": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-11-03",
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "last_musd": 0.0
   }
  },
