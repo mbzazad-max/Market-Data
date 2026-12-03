@@ -64,10 +64,15 @@ def fomc(key, status):
         else:  # SOFR a few bp outside the range: take the nearest range
             near = sorted((min(abs(bp - lo), abs(bp - hi)), i) for i, (lo, hi) in enumerate(bounds) if lo is not None)
             cur = near[0][1] if near and near[0][0] <= 15 else None
-    meetings = []
+    meetings, skipped = [], {}
     for m in d["meetings"]:
         ps = [fnum(p) for p in (m.get("probabilities") or [])]
         row = {"meeting_date": str(m.get("meeting_date"))[:10], "probabilities": ps}
+        # (3 Dec 2026) SoSoValue sent 6 odds for 8 ranges for the 9 Dec meeting. A short row can't be matched to
+        # its ranges, so leave that meeting out (listed in the status file) and keep the others.
+        if len(ps) != len(ranges):
+            skipped[row["meeting_date"]] = f"{len(ps)} odds for {len(ranges)} ranges"
+            continue
         if cur is not None and len(ps) == len(ranges):
             row["p_cut"] = round(sum(p for i, p in enumerate(ps) if p is not None and i != cur and bounds[i][0] is not None and bounds[i][0] < bounds[cur][0]), 2)
             row["p_hold"] = round(ps[cur] or 0.0, 2)
@@ -77,6 +82,11 @@ def fomc(key, status):
          "sofr": sofr, "meetings": meetings}
     status["fomc"] = {"ok": True, "ranges": len(ranges), "meetings": len(meetings), "current_range": p["current_range"],
                       "next": meetings[0] if meetings else None}
+    if skipped:
+        status["fomc"]["skipped_meetings"] = skipped
+    if not meetings:
+        status["fomc"]["ok"] = False
+        return None
     return p
 
 
