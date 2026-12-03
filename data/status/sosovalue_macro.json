@@ -1,6 +1,6 @@
 {
- "fetched_at": 1796270469,
- "time_utc": "2026-12-03 04:01",
+ "fetched_at": 1796273382,
+ "time_utc": "2026-12-03 04:49",
  "fomc": {
   "ok": true,
   "ranges": 8,
@@ -10,8 +10,8 @@
    "meeting_date": "2027-01-27",
    "probabilities": [
     0.0,
-    20.2,
-    73.6,
+    22.2,
+    71.5,
     6.2,
     0.0,
     0.0,
@@ -19,8 +19,8 @@
     0.0
    ],
    "p_cut": 0.0,
-   "p_hold": 20.2,
-   "p_hike": 79.8
+   "p_hold": 22.2,
+   "p_hike": 77.7
   },
   "skipped_meetings": {
    "2026-12-09": "6 odds for 8 ranges"
