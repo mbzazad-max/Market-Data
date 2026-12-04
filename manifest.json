@@ -1,6 +1,6 @@
 {
  "errors_last_import": [],
- "generated_at": 1796350847,
+ "generated_at": 1796356251,
  "series": {
   "binance/AAVEUSDT/1D": {
    "added_last_import": 1,
@@ -2510,15 +2510,15 @@
    "kind": "btc_treasuries"
   },
   "snap/cmc_global": {
-   "bytes": 3742,
-   "fetched_at": 1796256364,
-   "imported_at": 1796256453,
+   "bytes": 3744,
+   "fetched_at": 1796355974,
+   "imported_at": 1796356251,
    "kind": "cmc_global"
   },
   "snap/cmc_quotes": {
-   "bytes": 1889,
-   "fetched_at": 1796256364,
-   "imported_at": 1796256453,
+   "bytes": 1898,
+   "fetched_at": 1796355974,
+   "imported_at": 1796356251,
    "kind": "cmc_quotes"
   },
   "snap/coinglass_bnb": {
@@ -2546,9 +2546,9 @@
    "kind": "coinglass"
   },
   "snap/etf_flows": {
-   "bytes": 49069,
-   "fetched_at": 1796343636,
-   "imported_at": 1796343685,
+   "bytes": 49219,
+   "fetched_at": 1796355974,
+   "imported_at": 1796356251,
    "kind": "etf_flows"
   },
   "snap/fomc_odds": {
