@@ -1,23 +1,23 @@
 {
- "fetched_at": 1796355974,
+ "fetched_at": 1796356791,
  "id": "snap/cmc_global",
  "payload": {
   "dominance": {
    "btc": {
-    "current": "+56.22%",
+    "current": "+56.18%",
     "history": {
-     "last_month": "+59.90%",
-     "last_week": "+58.75%",
-     "yesterday": "+58.49%"
+     "last_month": "+59.91%",
+     "last_week": "+58.72%",
+     "yesterday": "+58.48%"
     },
     "yearly": {
      "max": {
       "timestamp": "5 May 2026 12:00 AM UTC+0",
-      "value": "+60.70%"
+      "value": "+60.71%"
      },
      "min": {
       "timestamp": "4 June 2026 12:00 AM UTC+0",
-      "value": "+57.49%"
+      "value": "+57.50%"
      }
     }
    },
@@ -26,7 +26,7 @@
     "history": {
      "last_month": "+10.71%",
      "last_week": "+10.04%",
-     "yesterday": "+9.95%"
+     "yesterday": "+9.96%"
     },
     "yearly": {
      "max": {
@@ -35,25 +35,25 @@
      },
      "min": {
       "timestamp": "6 June 2026 12:00 AM UTC+0",
-      "value": "+9.02%"
+      "value": "+9.03%"
      }
     }
    },
    "others": {
-    "current": "+33.37%",
+    "current": "+33.41%",
     "history": {
-     "last_month": "+29.40%",
-     "last_week": "+31.21%",
-     "yesterday": "+31.55%"
+     "last_month": "+29.38%",
+     "last_week": "+31.23%",
+     "yesterday": "+31.56%"
     },
     "yearly": {
      "max": {
       "timestamp": "1 July 2026 12:00 AM UTC+0",
-      "value": "+33.04%"
+      "value": "+32.99%"
      },
      "min": {
       "timestamp": "5 May 2026 12:00 AM UTC+0",
-      "value": "+28.52%"
+      "value": "+28.51%"
      }
     }
    }
@@ -63,27 +63,27 @@
    "volume24h": {
     "derivatives": {
      "total": {
-      "current": "1.74 T",
+      "current": "1.75 T",
       "percent_change": {
-       "24h": "+184.60%"
+       "24h": "+185.49%"
       }
      }
     },
     "total": {
-     "current": "240.54 B",
+     "current": "240.53 B",
      "percent_change": {
-      "24h": "+313.68%"
+      "24h": "+312.73%"
      }
     }
    }
   },
   "market_size": {
    "total_crypto_market_cap_usd": {
-    "current": "1.88 T",
+    "current": "1.87 T",
     "percent_change": {
-     "24h": "-8.08%",
-     "30d": "-26.76%",
-     "7d": "-10.86%"
+     "24h": "-8.36%",
+     "30d": "-27.03%",
+     "7d": "-10.96%"
     },
     "yearly": {
      "max": {
@@ -92,7 +92,7 @@
      },
      "min": {
       "timestamp": "21 November 2026 12:00 AM UTC+0",
-      "value": "1.96 T"
+      "value": "1.95 T"
      }
     }
    }
@@ -100,7 +100,7 @@
   "rotation": {
    "altcoin_season": {
     "current": {
-     "index": 70,
+     "index": 69,
      "value": ""
     },
     "history": {
@@ -118,9 +118,9 @@
      }
     },
     "percent_change": {
-     "24h": "+2.94%",
-     "30d": "+45.83%",
-     "7d": "+12.90%"
+     "24h": "+1.47%",
+     "30d": "+43.75%",
+     "7d": "+11.29%"
     },
     "yearly": {
      "max": {
