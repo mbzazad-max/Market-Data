@@ -1,11 +1,11 @@
 {
- "fetched_at": 1796256645,
+ "fetched_at": 1796343045,
  "id": "snap/tv_econ_us",
  "payload": {
   "result": [
    {
-    "actual": null,
-    "actualRaw": null,
+    "actual": 55.8,
+    "actualRaw": 55.8,
     "category": "bsnss",
     "country": "US",
     "currency": "USD",
