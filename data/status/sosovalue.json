@@ -1,6 +1,6 @@
 {
- "fetched_at": 1796343636,
- "time_utc": "2026-12-04 00:20",
+ "fetched_at": 1796356604,
+ "time_utc": "2026-12-04 03:56",
  "symbols": {
   "BTC": {
    "ok": true,
@@ -39,9 +39,9 @@
   },
   "LINK": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-11-04",
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "last_musd": 0.0
   },
   "LTC": {
@@ -60,9 +60,9 @@
   },
   "AVAX": {
    "ok": true,
-   "days": 19,
+   "days": 20,
    "first": "2026-11-04",
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "last_musd": 0.0
   },
   "DOT": {
