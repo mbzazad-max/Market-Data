@@ -1,8 +1,8 @@
 {
- "fetched_at": 1796441889,
+ "fetched_at": 1796512725,
  "id": "snap/etf_flows",
  "payload": {
-  "as_of": "2026-12-05T03:38:09Z",
+  "as_of": "2026-12-05T23:18:45Z",
   "assets": {
    "AVAX": {
     "days": [
@@ -3083,9 +3083,13 @@
      [
       "2026-12-03",
       -715.6076
+     ],
+     [
+      "2026-12-04",
+      -535.5996
      ]
     ],
-    "net_assets_musd": 61183.66,
+    "net_assets_musd": 56037.94,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "DOGE": {
@@ -3521,9 +3525,13 @@
      [
       "2026-12-03",
       -155.2464
+     ],
+     [
+      "2026-12-04",
+      -69.9539
      ]
     ],
-    "net_assets_musd": 8079.9,
+    "net_assets_musd": 7647.27,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "HBAR": {
@@ -3627,9 +3635,13 @@
      [
       "2026-12-03",
       0.0
+     ],
+     [
+      "2026-12-04",
+      0.0
      ]
     ],
-    "net_assets_musd": 39.71,
+    "net_assets_musd": 37.13,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "HYPE": {
@@ -3869,9 +3881,13 @@
      [
       "2026-12-03",
       0.0
+     ],
+     [
+      "2026-12-04",
+      0.0
      ]
     ],
-    "net_assets_musd": 8.43,
+    "net_assets_musd": 7.92,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "SOL": {
@@ -4081,9 +4097,13 @@
      [
       "2026-12-03",
       0.5736
+     ],
+     [
+      "2026-12-04",
+      0.0
      ]
     ],
-    "net_assets_musd": 956.73,
+    "net_assets_musd": 862.82,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "ZEC": {
