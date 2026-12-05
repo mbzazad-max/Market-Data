@@ -1,0 +1,70 @@
+{
+ "run_at": "2026-12-05T11:46:08+00:00",
+ "project": "whale-dashboard-516810",
+ "dry_runs": {
+  "full_balances": {
+   "gb": 425.75
+  },
+  "week_delta": {
+   "error": "400 POST https://bigquery.googleapis.com/bigquery/v2/projects/whale-dashboard-516810/jobs?prettyPrint=false: Unrecognized name: block_timestamp_month; Did you mean block_timestamp? at [3:18]\n\nLocation: None\nJob ID: a3ec5218-62f3-4e67-b464-327d41fc176c\n"
+  },
+  "hour_transfers": {
+   "gb": 0.08
+  }
+ },
+ "schema": {
+  "outputs": [
+   "transaction_hash:STRING",
+   "block_hash:STRING",
+   "block_number:INTEGER",
+   "block_timestamp:TIMESTAMP",
+   "index:INTEGER",
+   "script_asm:STRING",
+   "script_hex:STRING",
+   "required_signatures:INTEGER",
+   "type:STRING",
+   "addresses:STRING",
+   "value:NUMERIC"
+  ],
+  "inputs": [
+   "transaction_hash:STRING",
+   "block_hash:STRING",
+   "block_number:INTEGER",
+   "block_timestamp:TIMESTAMP",
+   "index:INTEGER",
+   "spent_transaction_hash:STRING",
+   "spent_output_index:INTEGER",
+   "script_asm:STRING",
+   "script_hex:STRING",
+   "sequence:INTEGER",
+   "required_signatures:INTEGER",
+   "type:STRING",
+   "addresses:STRING",
+   "value:NUMERIC"
+  ],
+  "transactions": [
+   "hash:STRING",
+   "size:INTEGER",
+   "virtual_size:INTEGER",
+   "version:INTEGER",
+   "lock_time:INTEGER",
+   "block_hash:STRING",
+   "block_number:INTEGER",
+   "block_timestamp:TIMESTAMP",
+   "block_timestamp_month:DATE",
+   "input_count:INTEGER",
+   "output_count:INTEGER",
+   "input_value:NUMERIC",
+   "output_value:NUMERIC",
+   "is_coinbase:BOOLEAN",
+   "fee:NUMERIC",
+   "inputs:RECORD",
+   "outputs:RECORD"
+  ]
+ },
+ "newest_block": {
+  "time": "2026-12-05T11:42:17+00:00",
+  "height": 978877,
+  "gb": 0.0235
+ }
+}
