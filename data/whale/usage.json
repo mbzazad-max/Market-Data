@@ -1,0 +1,23 @@
+{
+ "run_at": "2026-12-05T12:34:20+00:00",
+ "month_gb_billed": 875.39,
+ "free_gb_left": 124.61,
+ "big_jobs": [
+  {
+   "time": "2026-12-05T11:49:55+00:00",
+   "state": "DONE",
+   "cache_hit": false,
+   "error": null,
+   "gb_processed": 437.68,
+   "gb_billed": 437.68
+  },
+  {
+   "time": "2026-12-05T12:32:12+00:00",
+   "state": "DONE",
+   "cache_hit": false,
+   "error": null,
+   "gb_processed": 437.69,
+   "gb_billed": 437.69
+  }
+ ]
+}
