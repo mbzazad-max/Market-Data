@@ -1,15 +1,20 @@
 name: Whale pipeline
 # Bitcoin whale data from Google BigQuery (bigquery-public-data.crypto_bitcoin).
 # Needs the repository secret GCP_SA_KEY (service-account JSON, role BigQuery Job User).
-# mode=probe: free dry runs of the planned queries + newest block time -> data/whale/probe.json
+# mode=probe:  free dry runs of the planned queries + newest block time -> data/whale/probe.json
+# mode=weekly: every Monday 00:30 UTC (11:30 Sydney summer): flows of the past week, ~1 GB
+# mode=full:   rebuild all balances >= 10 BTC + 12 weeks of tier history, ~430 GB of the 1 TB/month free
+#              allowance. Run by hand at most once a month.
 on:
+  schedule:
+    - cron: '30 0 * * 1'
   workflow_dispatch:
     inputs:
       mode:
         description: 'What to run'
         type: choice
-        options: [probe]
-        default: probe
+        options: [weekly, full, probe]
+        default: weekly
 permissions:
   contents: write
 concurrency:
@@ -18,7 +23,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,7 +35,12 @@ jobs:
       - name: Run
         env:
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
-        run: cd tools/whale && python3 ${{ inputs.mode }}.py
+        shell: bash
+        run: |
+          mode="${{ inputs.mode }}"; [ -z "$mode" ] && mode=weekly
+          echo "MODE=$mode" >> "$GITHUB_ENV"
+          cd tools/whale
+          if [ "$mode" = probe ]; then python3 probe.py; else python3 snapshot.py "$mode"; fi
       - name: Commit results
         shell: bash
         run: |
@@ -38,7 +48,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/whale
           git diff --cached --quiet && { echo "Nothing new."; exit 0; }
-          git commit -q -m "Whale pipeline: ${{ inputs.mode }}"
+          git commit -q -m "Whale pipeline: $MODE"
           for attempt in 1 2 3 4 5 6; do
             if git push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
             sleep $((attempt * 3))
