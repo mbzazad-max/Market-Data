@@ -78,11 +78,14 @@ def append_csv(name, header, rows):
 
 
 def auto_labels(bal):
-    """bal: address -> dict with btc, n_in, days (current values)."""
-    rows = []
+    """bal: address -> dict with btc, n_in_90, days_90 (current values).
+    Sticky: a wallet once marked exchange-like keeps the label, so its past moves never turn into whale moves
+    when its balance or activity later drops."""
+    rows = [[r["address"], r["entity"], r["kind"]] for r in read_csv("labels_auto.csv")]
+    have = {r[0] for r in rows}
     for a, b in bal.items():
         n, d = int(b.get("n_in_90") or 0), int(b.get("days_90") or 0)
-        if float(b["btc"]) >= 100 and (n >= AUTO_N_IN or d >= AUTO_DAYS):
+        if a not in have and float(b["btc"]) >= 100 and (n >= AUTO_N_IN or d >= AUTO_DAYS):
             rows.append([a, f"auto: {n} deposits, {d} active days in 90 days", "exchange"])
     write_csv("labels_auto.csv", ["address", "entity", "kind"], sorted(rows))
 
@@ -242,11 +245,11 @@ elif MODE == "dailyback":
     # (addresses that moved under 10 BTC in the window are taken as unchanged)
     DAYS_BACK = int(os.environ.get("DAYS_BACK", "37"))
     cut = dt.datetime.fromisoformat(state["cutoff"].replace("Z", "+00:00"))
-    days = [cut - dt.timedelta(days=k) for k in range(DAYS_BACK, 0, -1)]
+    days = [cut - dt.timedelta(days=k) for k in range(DAYS_BACK, -1, -1)]          # ... up to the cutoff day itself
     m0 = days[0].date().replace(day=1).isoformat()
     where = (f"t.block_timestamp_month >= DATE '{m0}' AND t.block_timestamp >= TIMESTAMP '{iso(days[0])}' "
              f"AND t.block_timestamp < TIMESTAMP '{iso(cut)}'")
-    cols = ",\n".join(f"  SUM(IF(ts >= TIMESTAMP '{iso(d)}', v, 0)) / 1e8 AS f{k}" for k, d in enumerate(days))
+    cols = ",\n".join(f"  SUM(IF(ts >= TIMESTAMP '{iso(d)}', v, 0)) / 1e8 AS f{k}" for k, d in enumerate(days[:-1]))
     sql = f"""WITH f AS ({flows(where)})
 SELECT a,
 {cols}
@@ -254,7 +257,7 @@ FROM f GROUP BY a HAVING SUM(ABS(v)) >= 10e8"""
     rows, gb = run(sql, "recent")
     lab = labels()
     now_bal = {r["address"]: float(r["btc"]) for r in read_csv("balances.csv")}
-    flow = {r.a: [float(r[f"f{k}"]) for k in range(len(days))] for r in rows}
+    flow = {r.a: [float(r[f"f{k}"]) for k in range(len(days) - 1)] + [0.0] for r in rows}
     out = []
     for k, d in enumerate(days):
         m = dict(now_bal)
