@@ -3,21 +3,23 @@
 python3 snapshot.py full    -> rebuild every address balance >= 10 BTC (about 440 GB, run at most monthly),
                                plus balances at each of the last 12 Mondays 00:00 UTC (tier history)
 python3 snapshot.py weekly  -> apply the flows since the last cutoff (about 1 GB) and add one week
+python3 snapshot.py recent  -> last 13 weeks only (~15 GB): 90-day activity per address (for the behaviour
+                               labels) and balances_weekly.csv rebuilt backwards from balances.csv
 python3 snapshot.py retier  -> no BigQuery: rebuild tiers_weekly.csv from balances_weekly.csv + labels
                                (run after editing labels.csv)
 
 Files in data/whale/:
-  balances.csv         address, btc, first_seen, last_active, approx, n_in, n_out, days
-                       approx 1 = entered from below 10 BTC (balance +-10); n_in = received outputs of 0.1+ BTC,
-                       n_out = spends, days = days with any activity (dust under 0.1 BTC is ignored for n_in)
+  balances.csv         address, btc, first_seen, last_active, approx, n_in_90, days_90
+                       approx 1 = entered from below 10 BTC (balance +-10); n_in_90 = received outputs of 0.1+ BTC
+                       in the 90 days to the cutoff (dust ignored), days_90 = days with activity in those 90 days
   balances_weekly.csv  week, address, btc   (every address holding 100+ BTC at that Monday 00:00 UTC)
   tiers_weekly.csv     week, group, btc, addresses
   dormant.csv          week, address, btc_before, spent_btc, idle_days
   labels.csv           address, entity, kind   (by hand: exchange / etf / custody / gov / other) - wins over auto
   labels_auto.csv      address, entity, kind   (behaviour rule, rebuilt every run)
   state.json           cutoff of balances.csv, last run info
-Behaviour rule (auto): an address with 100+ BTC that received 300+ outputs of 0.1+ BTC, or was active on
-150+ separate days, is treated as an exchange/custody wallet. Individual holders rarely do either.
+Behaviour rule (auto): an address with 100+ BTC that in the last 90 days received AUTO_N_IN+ outputs of
+0.1+ BTC, or was active on AUTO_DAYS+ separate days, is treated as an exchange/custody wallet.
 Only single-address outputs are counted (bare multisig skipped), so a coin is never counted twice.
 """
 import csv, datetime as dt, json, os, sys
@@ -26,8 +28,8 @@ MODE = sys.argv[1] if len(sys.argv) > 1 else "weekly"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "whale")
 DS = "bigquery-public-data.crypto_bitcoin.transactions"
 MIN_BTC = 10
-AUTO_N_IN, AUTO_DAYS = 300, 150
-LIMIT_GB = {"full": 480, "weekly": 20}
+AUTO_N_IN, AUTO_DAYS = 50, 20
+LIMIT_GB = {"full": 480, "weekly": 20, "recent": 40}
 TIERS = [("large", 100, 1000), ("whale", 1000, 5000), ("mega", 5000, 10000), ("super", 10000, 10**12)]
 LABEL_GROUP = {"exchange": "exchanges", "etf": "exchanges", "custody": "exchanges", "gov": "government"}
 GROUPS = [t[0] for t in TIERS] + ["exchanges", "government", "other_labelled"]
@@ -74,8 +76,9 @@ def auto_labels(bal):
     """bal: address -> dict with btc, n_in, days (current values)."""
     rows = []
     for a, b in bal.items():
-        if float(b["btc"]) >= 100 and (int(b.get("n_in") or 0) >= AUTO_N_IN or int(b.get("days") or 0) >= AUTO_DAYS):
-            rows.append([a, f"auto: {b.get('n_in')} deposits, {b.get('days')} active days", "exchange"])
+        n, d = int(b.get("n_in_90") or 0), int(b.get("days_90") or 0)
+        if float(b["btc"]) >= 100 and (n >= AUTO_N_IN or d >= AUTO_DAYS):
+            rows.append([a, f"auto: {n} deposits, {d} active days in 90 days", "exchange"])
     write_csv("labels_auto.csv", ["address", "entity", "kind"], sorted(rows))
 
 
@@ -145,8 +148,7 @@ def flows(where):
   FROM `{DS}` t, UNNEST(t.inputs) i WHERE ARRAY_LENGTH(i.addresses) = 1 AND {where}"""
 
 
-ACT = "COUNTIF(v >= 1e7) AS n_in, COUNTIF(v < 0) AS n_out, COUNT(DISTINCT DATE(ts)) AS days"
-HDR = ["address", "btc", "first_seen", "last_active", "approx", "n_in", "n_out", "days"]
+HDR = ["address", "btc", "first_seen", "last_active", "approx", "n_in_90", "days_90"]
 
 if MODE == "full":
     cut = monday(now)
@@ -159,8 +161,8 @@ SELECT a,
 {cols},
   MIN(ts) AS first_seen,
   MAX(IF(ts < {c}, ts, NULL)) AS last_active,
-  COUNTIF(v >= 1e7 AND ts < {c}) AS n_in, COUNTIF(v < 0 AND ts < {c}) AS n_out,
-  COUNT(DISTINCT IF(ts < {c}, DATE(ts), NULL)) AS days
+  COUNTIF(v >= 1e7 AND ts < {c} AND ts >= TIMESTAMP_SUB({c}, INTERVAL 90 DAY)) AS n_in_90,
+  COUNT(DISTINCT IF(ts < {c} AND ts >= TIMESTAMP_SUB({c}, INTERVAL 90 DAY), DATE(ts), NULL)) AS days_90
 FROM f GROUP BY a HAVING {big}"""
     rows, gb = run(sql, "full")
     last = len(weeks) - 1
@@ -170,7 +172,7 @@ FROM f GROUP BY a HAVING {big}"""
         if b >= MIN_BTC:
             bal[r.a] = {"btc": f"{b:.8f}".rstrip("0").rstrip("."), "first_seen": iso(r.first_seen),
                         "last_active": iso(r.last_active), "approx": 0,
-                        "n_in": r.n_in or 0, "n_out": r.n_out or 0, "days": r.days or 0}
+                        "n_in_90": r.n_in_90 or 0, "days_90": r.days_90 or 0}
     write_csv("balances.csv", HDR, [[a] + [bal[a][k] for k in HDR[1:]] for a in sorted(bal)])
     auto_labels(bal)
     wk = []
@@ -183,6 +185,47 @@ FROM f GROUP BY a HAVING {big}"""
     state.update(cutoff=iso(cut), full_run=iso(now), full_gb=gb, addresses=len(bal))
     print(f"full: {len(rows)} rows, {len(bal)} addresses >= {MIN_BTC} BTC at {iso(cut)}, {gb} GB")
 
+elif MODE == "recent":
+    cut = dt.datetime.fromisoformat(state["cutoff"].replace("Z", "+00:00"))
+    weeks = [cut - dt.timedelta(weeks=k) for k in range(12, -1, -1)]          # oldest .. cutoff
+    start = weeks[0]
+    c = f"TIMESTAMP '{iso(cut)}'"
+    m0 = start.date().replace(day=1).isoformat()
+    where = (f"t.block_timestamp_month >= DATE '{m0}' AND t.block_timestamp >= TIMESTAMP '{iso(start)}' "
+             f"AND t.block_timestamp < {c}")
+    # f{k}: net flow from week k's Monday up to the cutoff, so balance at week k = balance at cutoff - f{k}
+    cols = ",\n".join(f"  SUM(IF(ts >= TIMESTAMP '{iso(w)}', v, 0)) / 1e8 AS f{k}" for k, w in enumerate(weeks[:-1]))
+    sql = f"""WITH f AS ({flows(where)})
+SELECT a,
+{cols},
+  COUNTIF(v >= 1e7 AND ts >= TIMESTAMP_SUB({c}, INTERVAL 90 DAY)) AS n_in_90,
+  COUNT(DISTINCT IF(ts >= TIMESTAMP_SUB({c}, INTERVAL 90 DAY), DATE(ts), NULL)) AS days_90
+FROM f GROUP BY a
+HAVING SUM(ABS(v)) >= 10e8"""
+    rows, gb = run(sql, "recent")
+    bal = {r["address"]: r for r in read_csv("balances.csv")}
+    for b in bal.values():
+        b["n_in_90"], b["days_90"] = 0, 0
+    flow = {}
+    for r in rows:
+        flow[r.a] = [float(r[f"f{k}"]) for k in range(len(weeks) - 1)]
+        if r.a in bal:
+            bal[r.a]["n_in_90"], bal[r.a]["days_90"] = r.n_in_90, r.days_90
+    write_csv("balances.csv", HDR, [[a] + [bal[a].get(k, "") for k in HDR[1:]] for a in sorted(bal)])
+    auto_labels(bal)
+    wk = []
+    for k, w in enumerate(weeks):
+        day = w.date().isoformat()
+        for a in sorted(set(bal) | set(flow)):
+            now_b = float(bal[a]["btc"]) if a in bal else 0.0        # not in list = under 10 BTC now (+-10)
+            b = now_b - (flow[a][k] if a in flow and k < len(weeks) - 1 else 0.0)
+            if b >= 100:
+                wk.append([day, a, round(b, 4)])
+    write_csv("balances_weekly.csv", ["week", "address", "btc"], wk)
+    retier()
+    state.update(recent_run=iso(now), recent_gb=gb)
+    print(f"recent: {len(rows)} active addresses, {len(wk)} week-address rows, {gb} GB")
+
 else:
     old = dt.datetime.fromisoformat(state["cutoff"].replace("Z", "+00:00"))
     cut = monday(now)
@@ -193,7 +236,7 @@ else:
              f"AND t.block_timestamp < TIMESTAMP '{iso(cut)}'")
     sql = f"""WITH f AS ({flows(where)})
 SELECT a, SUM(v) / 1e8 AS d, SUM(IF(v < 0, -v, 0)) / 1e8 AS spent, MIN(IF(v < 0, ts, NULL)) AS first_spend,
-  MAX(ts) AS last_ts, {ACT}
+  MAX(ts) AS last_ts
 FROM f GROUP BY a"""
     rows, gb = run(sql, "weekly")
     bal = {r["address"]: r for r in read_csv("balances.csv")}
@@ -210,11 +253,9 @@ FROM f GROUP BY a"""
                     dorm.append([week, r.a, b["btc"], round(float(r.spent), 4), idle])
             b["btc"] = str(round(float(b["btc"]) + d, 8))
             b["last_active"] = iso(r.last_ts)
-            for k in ("n_in", "n_out", "days"):
-                b[k] = int(b.get(k) or 0) + int(r[k] or 0)
         elif d >= MIN_BTC:
             bal[r.a] = {"address": r.a, "btc": str(round(d, 8)), "first_seen": iso(r.last_ts),
-                        "last_active": iso(r.last_ts), "approx": 1, "n_in": r.n_in, "n_out": r.n_out, "days": r.days}
+                        "last_active": iso(r.last_ts), "approx": 1, "n_in_90": "", "days_90": ""}
     keep = {a: b for a, b in bal.items() if float(b["btc"]) >= MIN_BTC}
     write_csv("balances.csv", HDR, [[a] + [keep[a].get(k, "") for k in HDR[1:]] for a in sorted(keep)])
     auto_labels(keep)
