@@ -2,7 +2,10 @@
 
 python3 snapshot.py full    -> rebuild every address balance >= 10 BTC (about 440 GB, run at most monthly),
                                plus balances at each of the last 12 Mondays 00:00 UTC (tier history)
-python3 snapshot.py weekly  -> apply the flows since the last cutoff (about 1 GB) and add one week
+python3 snapshot.py daily   -> bring balances forward to today 00:00 UTC, one day at a time (~0.15 GB a day);
+                               every day adds tiers_daily.csv rows, Mondays also balances_weekly/tiers_weekly
+python3 snapshot.py weekly  -> the same, up to the latest Monday only
+python3 snapshot.py dailyback -> one-off: tier totals for the last DAYS_BACK (37) days, rebuilt backwards
 python3 snapshot.py recent  -> last 13 weeks only (~15 GB): 90-day activity per address (for the behaviour
                                labels) and balances_weekly.csv rebuilt backwards from balances.csv
 python3 snapshot.py retier  -> no BigQuery: rebuild tiers_weekly.csv from balances_weekly.csv + labels
@@ -14,6 +17,7 @@ Files in data/whale/:
                        in the 90 days to the cutoff (dust ignored), days_90 = days with activity in those 90 days
   balances_weekly.csv  week, address, btc   (every address holding 100+ BTC at that Monday 00:00 UTC)
   tiers_weekly.csv     week, group, btc, addresses
+  tiers_daily.csv      day, group, btc, addresses   (each day 00:00 UTC; from 30 Oct 2026, rebuilt backwards before 6 Dec)
   dormant.csv          week, address, btc_before, spent_btc, idle_days
   labels.csv           address, entity, kind   (by hand: exchange / etf / custody / gov / other / holder) - wins over auto;
                        holder = known individual, kept in the whale tiers
@@ -233,44 +237,95 @@ HAVING SUM(ABS(v)) >= 10e8"""
     state.update(recent_run=iso(now), recent_gb=gb)
     print(f"recent: {len(rows)} active addresses, {len(wk)} week-address rows, {gb} GB")
 
+elif MODE == "dailyback":
+    # one-off: tier totals for each of the last DAYS_BACK days, rebuilt backwards from balances.csv
+    # (addresses that moved under 10 BTC in the window are taken as unchanged)
+    DAYS_BACK = int(os.environ.get("DAYS_BACK", "37"))
+    cut = dt.datetime.fromisoformat(state["cutoff"].replace("Z", "+00:00"))
+    days = [cut - dt.timedelta(days=k) for k in range(DAYS_BACK, 0, -1)]
+    m0 = days[0].date().replace(day=1).isoformat()
+    where = (f"t.block_timestamp_month >= DATE '{m0}' AND t.block_timestamp >= TIMESTAMP '{iso(days[0])}' "
+             f"AND t.block_timestamp < TIMESTAMP '{iso(cut)}'")
+    cols = ",\n".join(f"  SUM(IF(ts >= TIMESTAMP '{iso(d)}', v, 0)) / 1e8 AS f{k}" for k, d in enumerate(days))
+    sql = f"""WITH f AS ({flows(where)})
+SELECT a,
+{cols}
+FROM f GROUP BY a HAVING SUM(ABS(v)) >= 10e8"""
+    rows, gb = run(sql, "recent")
+    lab = labels()
+    now_bal = {r["address"]: float(r["btc"]) for r in read_csv("balances.csv")}
+    flow = {r.a: [float(r[f"f{k}"]) for k in range(len(days))] for r in rows}
+    out = []
+    for k, d in enumerate(days):
+        m = dict(now_bal)
+        for a, fl in flow.items():
+            m[a] = m.get(a, 0.0) - fl[k]
+        out += tier_rows(d.date().isoformat(), m, lab)
+    old_rows = [r for r in read_csv("tiers_daily.csv") if r["day"] not in {d.date().isoformat() for d in days}]
+    allr = [[r["day"], r["group"], r["btc"], r["addresses"]] for r in old_rows] + out
+    write_csv("tiers_daily.csv", ["day", "group", "btc", "addresses"], sorted(allr, key=lambda r: (r[0], GROUPS.index(r[1]))))
+    state.update(dailyback_run=iso(now), dailyback_gb=gb)
+    print(f"dailyback: {len(days)} days, {len(rows)} active addresses, {gb} GB")
+
 else:
+    # daily (and weekly): bring balances.csv forward one day at a time to today's (or Monday's) 00:00 UTC.
+    # Every day adds a row set to tiers_daily.csv; Mondays also go to balances_weekly.csv and tiers_weekly.csv.
     old = dt.datetime.fromisoformat(state["cutoff"].replace("Z", "+00:00"))
-    cut = monday(now)
+    today = dt.datetime(now.year, now.month, now.day, tzinfo=UTC)
+    cut = monday(now) if MODE == "weekly" else today
     if cut <= old:
         print("Already up to date for", iso(old)); sys.exit(0)
+    days = []
+    d = old + dt.timedelta(days=1)
+    while d <= cut:
+        days.append(d); d += dt.timedelta(days=1)
     m0 = old.date().replace(day=1).isoformat()
     where = (f"t.block_timestamp_month >= DATE '{m0}' AND t.block_timestamp >= TIMESTAMP '{iso(old)}' "
              f"AND t.block_timestamp < TIMESTAMP '{iso(cut)}'")
+    cols = ",\n".join(f"  SUM(IF(ts < TIMESTAMP '{iso(d)}', v, 0)) / 1e8 AS c{k}" for k, d in enumerate(days))
     sql = f"""WITH f AS ({flows(where)})
-SELECT a, SUM(v) / 1e8 AS d, SUM(IF(v < 0, -v, 0)) / 1e8 AS spent, MIN(IF(v < 0, ts, NULL)) AS first_spend,
-  MAX(ts) AS last_ts
+SELECT a,
+{cols},
+  SUM(IF(v < 0, -v, 0)) / 1e8 AS spent, MIN(IF(v < 0, ts, NULL)) AS first_spend, MAX(ts) AS last_ts
 FROM f GROUP BY a"""
     rows, gb = run(sql, "weekly")
     bal = {r["address"]: r for r in read_csv("balances.csv")}
-    week = cut.date().isoformat()
+    lab = labels()
+    base = {a: float(b["btc"]) for a, b in bal.items()}
     dorm = []
     for r in rows:
-        d = float(r.d)
+        b = bal.get(r.a)
+        if b and r.first_spend and b["last_active"]:
+            idle = (r.first_spend - dt.datetime.fromisoformat(b["last_active"].replace("Z", "+00:00"))).days
+            if idle >= 365:
+                dorm.append([r.first_spend.date().isoformat(), r.a, b["btc"], round(float(r.spent), 4), idle])
+    daily_rows = []
+    for k, d in enumerate(days):
+        m = dict(base)
+        for r in rows:
+            m[r.a] = m.get(r.a, 0.0) + float(r[f"c{k}"])
+        day = d.date().isoformat()
+        daily_rows += tier_rows(day, m, lab)
+        if d.weekday() == 0:
+            append_csv("balances_weekly.csv", ["week", "address", "btc"],
+                       [[day, a, round(v, 4)] for a, v in sorted(m.items()) if v >= 100])
+    last = len(days) - 1
+    for r in rows:
+        dlt = float(r[f"c{last}"])
         b = bal.get(r.a)
         if b:
-            la = b["last_active"]
-            if r.first_spend and la:
-                idle = (r.first_spend - dt.datetime.fromisoformat(la.replace("Z", "+00:00"))).days
-                if idle >= 365:
-                    dorm.append([week, r.a, b["btc"], round(float(r.spent), 4), idle])
-            b["btc"] = str(round(float(b["btc"]) + d, 8))
+            b["btc"] = str(round(float(b["btc"]) + dlt, 8))
             b["last_active"] = iso(r.last_ts)
-        elif d >= MIN_BTC:
-            bal[r.a] = {"address": r.a, "btc": str(round(d, 8)), "first_seen": iso(r.last_ts),
+        elif dlt >= MIN_BTC:
+            bal[r.a] = {"address": r.a, "btc": str(round(dlt, 8)), "first_seen": iso(r.last_ts),
                         "last_active": iso(r.last_ts), "approx": 1, "n_in_90": "", "days_90": ""}
     keep = {a: b for a, b in bal.items() if float(b["btc"]) >= MIN_BTC}
     write_csv("balances.csv", HDR, [[a] + [keep[a].get(k, "") for k in HDR[1:]] for a in sorted(keep)])
     auto_labels(keep)
-    append_csv("balances_weekly.csv", ["week", "address", "btc"],
-               [[week, a, round(float(b["btc"]), 4)] for a, b in sorted(keep.items()) if float(b["btc"]) >= 100])
+    append_csv("tiers_daily.csv", ["day", "group", "btc", "addresses"], daily_rows)
     append_csv("dormant.csv", ["week", "address", "btc_before", "spent_btc", "idle_days"], dorm)
     retier()
-    state.update(cutoff=iso(cut), weekly_run=iso(now), weekly_gb=gb, addresses=len(keep))
-    print(f"weekly {week}: {len(rows)} active addresses, {len(keep)} kept, {len(dorm)} dormant wake-ups, {gb} GB")
+    state.update(cutoff=iso(cut), daily_run=iso(now), daily_gb=gb, addresses=len(keep))
+    print(f"{MODE} to {cut.date()}: {len(days)} day(s), {len(rows)} active addresses, {len(keep)} kept, {len(dorm)} dormant wake-ups, {gb} GB")
 
 json.dump(state, open(P("state.json"), "w"), indent=1)
