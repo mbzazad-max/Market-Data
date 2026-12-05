@@ -15,7 +15,8 @@ Files in data/whale/:
   balances_weekly.csv  week, address, btc   (every address holding 100+ BTC at that Monday 00:00 UTC)
   tiers_weekly.csv     week, group, btc, addresses
   dormant.csv          week, address, btc_before, spent_btc, idle_days
-  labels.csv           address, entity, kind   (by hand: exchange / etf / custody / gov / other) - wins over auto
+  labels.csv           address, entity, kind   (by hand: exchange / etf / custody / gov / other / holder) - wins over auto;
+                       holder = known individual, kept in the whale tiers
   labels_auto.csv      address, entity, kind   (behaviour rule, rebuilt every run)
   state.json           cutoff of balances.csv, last run info
 Behaviour rule (auto): an address with 100+ BTC that in the last 90 days received AUTO_N_IN+ outputs of
@@ -91,7 +92,7 @@ def labels():
 def group_of(addr, btc, lab):
     if btc < 100:
         return None
-    if addr in lab:
+    if addr in lab and lab[addr]["kind"] != "holder":                  # holder = known individual, stays a whale
         return LABEL_GROUP.get(lab[addr]["kind"], "other_labelled")
     for name, lo, hi in TIERS:
         if lo <= btc < hi:
