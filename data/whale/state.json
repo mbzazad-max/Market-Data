@@ -6,9 +6,10 @@
  "recent_run": "2026-12-05T12:35:54Z",
  "recent_gb": 13.05,
  "month": "2026-12",
- "month_gb": 888.73,
- "hourly_run": "2026-12-05T13:19:24Z",
+ "month_gb": 888.96,
+ "hourly_run": "2026-12-05T13:22:13Z",
  "hourly_gb": 0.2296,
  "newest_block": "2026-12-05T12:36:18Z",
- "exchange_wallets": 398
+ "exchange_wallets": 83779,
+ "follow_labels": 83381
 }
