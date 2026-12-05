@@ -18,7 +18,14 @@ Files in data/whale/:
   taker_1h.csv       time, volume, taker_buy (BTCUSDT 1H base volume from Binance; taker_buy = market buys)
   seen.json          hashes counted in the last 48 hours (de-duplication)
   state.json         month_gb: BigQuery GB billed this month (free allowance 1 TB); hourly runs stop at 960
-Labels: labels.csv (hand) wins over labels_auto.csv (behaviour rule); kinds exchange/etf/custody count as exchanges.
+Labels: labels.csv (hand) wins over labels_auto.csv (behaviour rule) and labels_follow.csv; kinds exchange/etf/custody
+count as exchanges. labels_follow.csv grows every hour from two standard chain-analysis rules:
+  - shared spending: an address spent in the same transaction as an exchange wallet belongs to that exchange;
+  - change: the sender's own change is not a transfer. In a transaction with 3+ new outputs, an output holding
+    half or more of the value is change; with 2 new outputs, the larger one is change when it is 5x the other
+    and not a round amount (payments tend to be round). An output to a labelled exchange wallet is never
+    treated as someone else's change. Change of an exchange wallet inherits the exchange label.
+Follow labels expire after 30 days without use.
 """
 import csv, datetime as dt, json, os, sys, time, urllib.request
 
@@ -102,7 +109,9 @@ from google.oauth2 import service_account
 info = json.loads(os.environ["GCP_SA_KEY"])
 bq = bigquery.Client(credentials=service_account.Credentials.from_service_account_info(info), project=info["project_id"])
 
-lab = {r["address"]: r for r in read_csv("labels_auto.csv")}
+follow = {r["address"]: r for r in read_csv("labels_follow.csv")}
+lab = dict(follow)
+lab.update({r["address"]: r for r in read_csv("labels_auto.csv")})
 lab.update({r["address"]: r for r in read_csv("labels.csv")})
 EXK = {"exchange", "etf", "custody"}
 ex = {a: r for a, r in lab.items() if r["kind"] in EXK}
@@ -147,20 +156,59 @@ def name(a):
     if not r:
         return None
     e = r["entity"]
+    if e.startswith("follow: "):
+        return e[8:]
     return "Exchange (unnamed)" if e.startswith("auto:") else e.split(" (")[0].split("-")[0]
 
 
+def is_round(v):
+    return abs(v * 100 - round(v * 100)) < 1e-6
+
+
+def change_of(moved):
+    """indexes of outputs that are the sender's own change"""
+    cand = [(i, v) for i, (a, v) in enumerate(moved) if a not in ex]
+    tot = sum(v for _, v in moved)
+    if len(moved) >= 3:
+        big = max(cand, key=lambda x: x[1], default=None)
+        return {big[0]} if big and big[1] >= 0.5 * tot else set()
+    if len(moved) == 2 and cand:
+        (i1, v1), (i2, v2) = sorted(enumerate(v for _, v in moved), key=lambda x: -x[1])
+        if moved[i1][0] not in ex and v1 >= 5 * v2 and not is_round(v1):
+            return {i1}
+    return set()
+
+
+def follow_label(a, src, t):
+    if a in ex:
+        return
+    r = {"address": a, "entity": f"follow: {name(src)}", "kind": "exchange", "seen": str(int(t))}
+    ex[a] = r; follow[a] = r
+
+
 new_feed = 0
-for t in txs:
+for t in sorted(txs, key=lambda x: x.ts):
     if t.h in seen:
         continue
     seen[t.h] = t.ts.timestamp()
     ins = [(x["a"], float(x["v"])) for x in t.ins if x["a"]]
     outs = [(x["a"], float(x["v"])) for x in t.outs if x["a"]]
     in_addrs = {a for a, _ in ins}
-    src_ex = any(a in ex for a in in_addrs)
-    # BTC that really changes hands: outputs not returning to an input address (change)
+    src = next((a for a in in_addrs if a in ex), None)
+    src_ex = src is not None
+    if src_ex:                                                   # shared spending
+        for a in in_addrs:
+            follow_label(a, src, t.ts.timestamp())
+        for a in in_addrs:
+            if a in follow:
+                follow[a]["seen"] = str(int(t.ts.timestamp()))
+    # BTC that really changes hands: outputs that are not change (back to an input address, or detected change)
     moved = [(a, v) for a, v in outs if a not in in_addrs]
+    ch = change_of(moved)
+    if src_ex:
+        for i in ch:
+            follow_label(moved[i][0], src, t.ts.timestamp())
+    moved = [m for i, m in enumerate(moved) if i not in ch]
     to_ex = sum(v for a, v in moved if a in ex)
     to_other = sum(v for a, v in moved if a not in ex)
     hour = str(int(t.ts.timestamp()) // 3600 * 3600)
@@ -190,11 +238,20 @@ for t in txs:
     else:
         kind = "whale"
     old = [a for a in in_addrs if a in idle and (t.ts - dt.datetime.fromisoformat(idle[a].replace("Z", "+00:00"))).days >= 365]
-    feed.append({"h": t.h, "t": int(t.ts.timestamp()), "btc": round(total if kind not in ("outflow", "inflow") else (to_other if kind == "outflow" else to_ex), 2),
-                 "kind": kind, "from": ", ".join(src_names) or "Unknown wallet",
+    btc = to_other if kind == "outflow" else to_ex if kind == "inflow" else total
+    if btc < WHALE_BTC:
+        continue
+    feed.append({"h": t.h, "t": int(t.ts.timestamp()), "btc": round(btc, 2), "kind": kind,
+                 "from": ", ".join(src_names) or "Unknown wallet",
                  "to": ", ".join(dst_names) if kind in ("inflow", "internal", "exchange") else "Unknown wallet",
                  "old": bool(old)})
     new_feed += 1
+
+cut30 = now.timestamp() - 30 * 86400
+keep = sorted((r for r in follow.values() if int(r["seen"]) >= cut30), key=lambda r: r["address"])
+with open(P("labels_follow.csv"), "w", newline="") as f:
+    w = csv.writer(f, lineterminator="\n"); w.writerow(["address", "entity", "kind", "seen"])
+    w.writerows([[r["address"], r["entity"], r["kind"], r["seen"]] for r in keep])
 
 week_ago = now.timestamp() - 7 * 86400
 feed = sorted([f for f in feed if f["t"] >= week_ago], key=lambda f: -f["t"])
@@ -206,6 +263,6 @@ with open(P("flows_hourly.csv"), "w", newline="") as f:
         r = hourly[k]
         w.writerow([k] + [round(float(r[c]), 4) for c in ("ex_in", "ex_out", "ex_net", "whale_to_ex", "whale_from_ex")])
 state.update(hourly_run=iso(now), hourly_gb=round(billed, 4), newest_block=iso(newest) if newest else state.get("newest_block"),
-             exchange_wallets=len(ex))
+             exchange_wallets=len(ex), follow_labels=len(keep))
 json.dump(state, open(P("state.json"), "w"), indent=1)
 print(f"hourly: {len(txs)} txs, {new_feed} new 100+ BTC transfers, billed {billed:.3f} GB, month {state['month_gb']:.1f} GB")
