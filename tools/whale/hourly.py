@@ -1,0 +1,211 @@
+"""Hourly whale feed, exchange flows and Binance taker volume.
+
+Runs every hour (whale.yml mode=hourly). One BigQuery query over the last 2 hours of Bitcoin transactions
+(about 0.08 GB) keeps:
+  - every transaction that moves 100+ BTC (the whale feed), and
+  - every transaction touching a labelled exchange wallet (the exchange netflow, any size).
+Overlapping 2-hour windows are de-duplicated by transaction hash, so a late block is never counted twice.
+
+Files in data/whale/:
+  feed.json          last 7 days of 100+ BTC transfers, newest first, each classified:
+                     outflow (exchange -> unknown, bullish), inflow (unknown -> exchange, bearish),
+                     internal (exchange -> same exchange), exchange (exchange -> other exchange),
+                     whale (unknown -> unknown), old_coins flag when a spending address was idle 365+ days
+  flows_hourly.csv   hour (UTC), ex_in, ex_out, ex_net, whale_to_ex, whale_from_ex   (BTC; one row per hour)
+                     ex_in  = BTC sent to exchange wallets from non-exchange wallets
+                     ex_out = BTC sent from exchange wallets to non-exchange wallets; net = in - out
+                     whale_to_ex / whale_from_ex = the same, counting only transfers of 100+ BTC
+  taker_1h.csv       time, volume, taker_buy (BTCUSDT 1H base volume from Binance; taker_buy = market buys)
+  seen.json          hashes counted in the last 48 hours (de-duplication)
+  state.json         month_gb: BigQuery GB billed this month (free allowance 1 TB); hourly runs stop at 960
+Labels: labels.csv (hand) wins over labels_auto.csv (behaviour rule); kinds exchange/etf/custody count as exchanges.
+"""
+import csv, datetime as dt, json, os, sys, time, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "..", "..", "data", "whale")
+DS = "bigquery-public-data.crypto_bitcoin.transactions"
+WHALE_BTC = 100
+MONTH_CAP_GB = 960
+RUN_CAP_GB = 2.0
+UTC = dt.timezone.utc
+now = dt.datetime.now(UTC)
+
+
+def P(n):
+    return os.path.join(OUT, n)
+
+
+def read_csv(n):
+    if not os.path.exists(P(n)):
+        return []
+    with open(P(n)) as f:
+        return list(csv.DictReader(f))
+
+
+def iso(t):
+    return t.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+state = json.load(open(P("state.json"))) if os.path.exists(P("state.json")) else {}
+month = now.strftime("%Y-%m")
+if state.get("month") != month:
+    state["month"], state["month_gb"] = month, 0.0
+
+# ---------- 1. Binance taker volume (independent of BigQuery) ----------
+def taker():
+    rows = {r["time"]: r for r in read_csv("taker_1h.csv")}
+    start = (max(int(t) for t in rows) + 3600) * 1000 if rows else int((now - dt.timedelta(days=400)).timestamp()) * 1000
+    added = 0
+    for _ in range(12):
+        if start > now.timestamp() * 1000:
+            break
+        data = None
+        for host in ["https://data-api.binance.vision", "https://api.binance.com"]:
+            try:
+                req = urllib.request.Request(f"{host}/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime={start}&limit=1000",
+                                             headers={"User-Agent": "market-data-whale"})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    data = json.loads(r.read()); break
+            except Exception as e:
+                print("binance", host, e)
+        if not data:
+            break
+        for k in data:
+            t = int(k[0]) // 1000
+            if t + 3600 <= now.timestamp():                      # closed candles only
+                rows[str(t)] = {"time": str(t), "volume": k[5], "taker_buy": k[9]}
+                added += 1
+        start = int(data[-1][0]) + 3600 * 1000
+        if len(data) < 1000:
+            break
+        time.sleep(0.3)
+    with open(P("taker_1h.csv"), "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["time", "volume", "taker_buy"])
+        for t in sorted(rows, key=int):
+            w.writerow([t, rows[t]["volume"], rows[t]["taker_buy"]])
+    print(f"taker: +{added} candles, {len(rows)} total")
+
+
+try:
+    taker()
+except Exception as e:
+    print("::warning::taker volume not updated:", e)
+
+# ---------- 2. BigQuery: whale feed + exchange flows ----------
+if state["month_gb"] + RUN_CAP_GB > MONTH_CAP_GB:
+    print(f"::warning::Skipping BigQuery: {state['month_gb']:.1f} GB used this month (cap {MONTH_CAP_GB})")
+    json.dump(state, open(P("state.json"), "w"), indent=1); sys.exit(0)
+
+from google.cloud import bigquery
+from google.oauth2 import service_account
+info = json.loads(os.environ["GCP_SA_KEY"])
+bq = bigquery.Client(credentials=service_account.Credentials.from_service_account_info(info), project=info["project_id"])
+
+lab = {r["address"]: r for r in read_csv("labels_auto.csv")}
+lab.update({r["address"]: r for r in read_csv("labels.csv")})
+EXK = {"exchange", "etf", "custody"}
+ex = {a: r for a, r in lab.items() if r["kind"] in EXK}
+idle = {}
+for r in read_csv("balances.csv"):
+    if r["last_active"]:
+        idle[r["address"]] = r["last_active"]
+
+first = not os.path.exists(P("seen.json"))
+start = now - dt.timedelta(hours=26 if first else 2)          # first run backfills a full day for the 24H netflow
+m0 = (start.date().replace(day=1)).isoformat()
+sql = f"""
+SELECT `hash` AS h, block_timestamp AS ts, block_number AS bn,
+  ARRAY(SELECT AS STRUCT i.addresses[SAFE_OFFSET(0)] AS a, i.value / 1e8 AS v FROM UNNEST(inputs) i) AS ins,
+  ARRAY(SELECT AS STRUCT o.addresses[SAFE_OFFSET(0)] AS a, o.value / 1e8 AS v FROM UNNEST(outputs) o) AS outs
+FROM `{DS}`
+WHERE block_timestamp_month >= DATE '{m0}' AND block_timestamp >= TIMESTAMP '{iso(start)}'
+  AND (output_value >= {WHALE_BTC} * 1e8
+       OR EXISTS(SELECT 1 FROM UNNEST(inputs) i WHERE i.addresses[SAFE_OFFSET(0)] IN UNNEST(@ex))
+       OR EXISTS(SELECT 1 FROM UNNEST(outputs) o WHERE o.addresses[SAFE_OFFSET(0)] IN UNNEST(@ex)))"""
+cfg = bigquery.QueryJobConfig(query_parameters=[bigquery.ArrayQueryParameter("ex", "STRING", sorted(ex))])
+dry = bq.query(sql, job_config=bigquery.QueryJobConfig(dry_run=True, use_query_cache=False, query_parameters=cfg.query_parameters))
+gb = dry.total_bytes_processed / 1e9
+print(f"query will scan {gb:.3f} GB (run cap {RUN_CAP_GB})")
+if gb > RUN_CAP_GB:
+    sys.exit(f"Refusing: {gb:.2f} GB is over the {RUN_CAP_GB} GB run cap")
+job = bq.query(sql, job_config=cfg)
+txs = list(job.result(timeout=600))
+billed = (job.total_bytes_billed or 0) / 1e9
+state["month_gb"] = round(state["month_gb"] + billed, 3)
+newest = max((t.ts for t in txs), default=None)
+
+seen = json.load(open(P("seen.json"))) if os.path.exists(P("seen.json")) else {}
+cut48 = (now - dt.timedelta(hours=48)).timestamp()
+seen = {h: t for h, t in seen.items() if t >= cut48}
+feed = json.load(open(P("feed.json"))) if os.path.exists(P("feed.json")) else []
+hourly = {r["hour"]: r for r in read_csv("flows_hourly.csv")}
+
+
+def name(a):
+    r = ex.get(a)
+    if not r:
+        return None
+    e = r["entity"]
+    return "Exchange (unnamed)" if e.startswith("auto:") else e.split(" (")[0].split("-")[0]
+
+
+new_feed = 0
+for t in txs:
+    if t.h in seen:
+        continue
+    seen[t.h] = t.ts.timestamp()
+    ins = [(x["a"], float(x["v"])) for x in t.ins if x["a"]]
+    outs = [(x["a"], float(x["v"])) for x in t.outs if x["a"]]
+    in_addrs = {a for a, _ in ins}
+    src_ex = any(a in ex for a in in_addrs)
+    # BTC that really changes hands: outputs not returning to an input address (change)
+    moved = [(a, v) for a, v in outs if a not in in_addrs]
+    to_ex = sum(v for a, v in moved if a in ex)
+    to_other = sum(v for a, v in moved if a not in ex)
+    hour = str(int(t.ts.timestamp()) // 3600 * 3600)
+    h = hourly.setdefault(hour, {"hour": hour, "ex_in": 0.0, "ex_out": 0.0, "ex_net": 0.0, "whale_to_ex": 0.0, "whale_from_ex": 0.0})
+    for k in ("ex_in", "ex_out", "whale_to_ex", "whale_from_ex"):
+        h[k] = float(h[k])
+    total = to_ex + to_other
+    if not src_ex:
+        h["ex_in"] += to_ex
+        if total >= WHALE_BTC:
+            h["whale_to_ex"] += to_ex
+    else:
+        h["ex_out"] += to_other
+        if total >= WHALE_BTC:
+            h["whale_from_ex"] += to_other
+    h["ex_net"] = float(h["ex_in"]) - float(h["ex_out"])
+    if total < WHALE_BTC:
+        continue
+    src_names = sorted({name(a) for a in in_addrs if a in ex})
+    dst_names = sorted({name(a) for a, v in moved if a in ex and v >= 1})
+    if src_ex and not to_other:
+        kind = "internal" if set(dst_names) <= set(src_names) else "exchange"
+    elif src_ex:
+        kind = "outflow"
+    elif to_ex >= to_other:
+        kind = "inflow"
+    else:
+        kind = "whale"
+    old = [a for a in in_addrs if a in idle and (t.ts - dt.datetime.fromisoformat(idle[a].replace("Z", "+00:00"))).days >= 365]
+    feed.append({"h": t.h, "t": int(t.ts.timestamp()), "btc": round(total if kind not in ("outflow", "inflow") else (to_other if kind == "outflow" else to_ex), 2),
+                 "kind": kind, "from": ", ".join(src_names) or "Unknown wallet",
+                 "to": ", ".join(dst_names) if kind in ("inflow", "internal", "exchange") else "Unknown wallet",
+                 "old": bool(old)})
+    new_feed += 1
+
+week_ago = now.timestamp() - 7 * 86400
+feed = sorted([f for f in feed if f["t"] >= week_ago], key=lambda f: -f["t"])
+json.dump(feed, open(P("feed.json"), "w"), indent=0)
+json.dump(seen, open(P("seen.json"), "w"))
+with open(P("flows_hourly.csv"), "w", newline="") as f:
+    w = csv.writer(f, lineterminator="\n"); w.writerow(["hour", "ex_in", "ex_out", "ex_net", "whale_to_ex", "whale_from_ex"])
+    for k in sorted(hourly, key=int):
+        r = hourly[k]
+        w.writerow([k] + [round(float(r[c]), 4) for c in ("ex_in", "ex_out", "ex_net", "whale_to_ex", "whale_from_ex")])
+state.update(hourly_run=iso(now), hourly_gb=round(billed, 4), newest_block=iso(newest) if newest else state.get("newest_block"),
+             exchange_wallets=len(ex))
+json.dump(state, open(P("state.json"), "w"), indent=1)
+print(f"hourly: {len(txs)} txs, {new_feed} new 100+ BTC transfers, billed {billed:.3f} GB, month {state['month_gb']:.1f} GB")

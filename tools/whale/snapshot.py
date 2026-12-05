@@ -137,7 +137,13 @@ def run(sql, mode):
     print(f"query will scan {gb:.2f} GB (limit {LIMIT_GB[mode]})")
     if gb > LIMIT_GB[mode]:
         sys.exit(f"Refusing: {gb:.1f} GB is over the {LIMIT_GB[mode]} GB guard")
-    return list(bq.query(sql).result(timeout=3 * 3600)), round(gb, 2)
+    job = bq.query(sql)
+    rows = list(job.result(timeout=3 * 3600))
+    m = now.strftime("%Y-%m")
+    if state.get("month") != m:
+        state["month"], state["month_gb"] = m, 0.0
+    state["month_gb"] = round(state.get("month_gb", 0) + (job.total_bytes_billed or 0) / 1e9, 3)   # free allowance: 1 TB a month
+    return rows, round(gb, 2)
 
 
 def flows(where):

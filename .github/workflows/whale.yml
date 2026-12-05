@@ -2,6 +2,7 @@ name: Whale pipeline
 # Bitcoin whale data from Google BigQuery (bigquery-public-data.crypto_bitcoin).
 # Needs the repository secret GCP_SA_KEY (service-account JSON, role BigQuery Job User).
 # mode=probe:  free dry runs of the planned queries + newest block time -> data/whale/probe.json
+# mode=hourly: every hour at :20: 100+ BTC transfers + exchange flows (last 2 h, ~0.08 GB) + Binance taker volume
 # mode=weekly: every Monday 00:30 UTC (11:30 Sydney summer): flows of the past week, ~1 GB
 # mode=recent: last 13 weeks only (~15 GB): 90-day activity labels + weekly balances rebuilt backwards
 # mode=usage:  this month's BigQuery usage (free limit 1 TB) -> data/whale/usage.json
@@ -10,13 +11,14 @@ name: Whale pipeline
 #              allowance. Run by hand at most once a month.
 on:
   schedule:
-    - cron: '30 0 * * 1'
+    - cron: '30 0 * * 1'    # weekly tier snapshot
+    - cron: '20 * * * *'    # hourly whale feed, exchange flows, taker volume
   workflow_dispatch:
     inputs:
       mode:
         description: 'What to run'
         type: choice
-        options: [weekly, recent, full, retier, usage, probe]
+        options: [hourly, weekly, recent, full, retier, usage, probe]
         default: weekly
 permissions:
   contents: write
@@ -40,10 +42,11 @@ jobs:
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
         shell: bash
         run: |
-          mode="${{ inputs.mode }}"; [ -z "$mode" ] && mode=weekly
+          mode="${{ inputs.mode }}"
+          if [ -z "$mode" ]; then [ "${{ github.event.schedule }}" = "20 * * * *" ] && mode=hourly || mode=weekly; fi
           echo "MODE=$mode" >> "$GITHUB_ENV"
           cd tools/whale
-          case "$mode" in probe|usage) python3 "$mode.py" ;; *) python3 snapshot.py "$mode" ;; esac
+          case "$mode" in probe|usage|hourly) python3 "$mode.py" ;; *) python3 snapshot.py "$mode" ;; esac
       - name: Commit results
         shell: bash
         run: |
@@ -58,3 +61,10 @@ jobs:
             git fetch --depth 50 origin main -q && git rebase -q origin/main || { echo "::error::Rebase failed"; exit 1; }
           done
           exit 1
+      - name: Tell the Whale Watch board to rebuild
+        if: env.MODE != 'probe' && env.MODE != 'usage'
+        env:
+          GH_TOKEN: ${{ secrets.DASHBOARD_TOKEN }}
+        run: |
+          [ -z "$GH_TOKEN" ] && { echo "DASHBOARD_TOKEN not set"; exit 0; }
+          gh workflow run build.yml -R mbzazad-max/whale-watch -f reason="whale data ($MODE)" && echo "Rebuild requested" || echo "::warning::whale-watch not told to rebuild (repo or token access missing)"
