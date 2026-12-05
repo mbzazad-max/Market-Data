@@ -1,12 +1,18 @@
 {
- "run_at": "2026-12-05T11:46:08+00:00",
+ "run_at": "2026-12-05T11:47:28+00:00",
  "project": "whale-dashboard-516810",
  "dry_runs": {
-  "full_balances": {
+  "full_balances_views": {
    "gb": 425.75
   },
-  "week_delta": {
-   "error": "400 POST https://bigquery.googleapis.com/bigquery/v2/projects/whale-dashboard-516810/jobs?prettyPrint=false: Unrecognized name: block_timestamp_month; Did you mean block_timestamp? at [3:18]\n\nLocation: None\nJob ID: a3ec5218-62f3-4e67-b464-327d41fc176c\n"
+  "full_balances_tx": {
+   "gb": 425.74
+  },
+  "week_delta_tx": {
+   "gb": 0.98
+  },
+  "week_old_coins": {
+   "gb": 416.53
   },
   "hour_transfers": {
    "gb": 0.08
@@ -61,6 +67,29 @@
    "inputs:RECORD",
    "outputs:RECORD"
   ]
+ },
+ "tables": {
+  "outputs": {
+   "type": "VIEW",
+   "partition": "None",
+   "cluster": null,
+   "rows": 0,
+   "gb": 0.0
+  },
+  "inputs": {
+   "type": "VIEW",
+   "partition": "None",
+   "cluster": null,
+   "rows": 0,
+   "gb": 0.0
+  },
+  "transactions": {
+   "type": "VIEW",
+   "partition": "None",
+   "cluster": null,
+   "rows": 0,
+   "gb": 0.0
+  }
  },
  "newest_block": {
   "time": "2026-12-05T11:42:17+00:00",
