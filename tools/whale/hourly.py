@@ -16,6 +16,7 @@ Files in data/whale/:
                      ex_out = BTC sent from exchange wallets to non-exchange wallets; net = in - out
                      whale_to_ex / whale_from_ex = the same, counting only transfers of 100+ BTC
   taker_1h.csv       time, volume, taker_buy (BTCUSDT 1H base volume from Binance; taker_buy = market buys)
+  taker_1d.csv       time, close, volume, taker_buy (BTCUSDT daily since Aug 2017, rewritten each run; for the backtest)
   seen.json          hashes counted in the last 48 hours (de-duplication)
   state.json         month_gb: BigQuery GB billed this month (free allowance 1 TB); hourly runs stop at 960
 Labels: labels.csv (hand) wins over labels_auto.csv (behaviour rule) and labels_follow.csv; kinds exchange/etf/custody
@@ -94,10 +95,35 @@ def taker():
     print(f"taker: +{added} candles, {len(rows)} total")
 
 
-try:
-    taker()
-except Exception as e:
-    print("::warning::taker volume not updated:", e)
+def taker_daily():
+    """BTCUSDT daily candles with taker buy volume, full history from Aug 2017 (3 calls), for the backtest."""
+    rows, start = [], 1500000000000
+    for _ in range(5):
+        data = None
+        for host in ["https://data-api.binance.vision", "https://api.binance.com"]:
+            try:
+                req = urllib.request.Request(f"{host}/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime={start}&limit=1000",
+                                             headers={"User-Agent": "market-data-whale"})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    data = json.loads(r.read()); break
+            except Exception as e:
+                print("binance 1d", host, e)
+        if not data:
+            return
+        rows += [[int(k[0]) // 1000, k[4], k[5], k[9]] for k in data if int(k[0]) // 1000 + 86400 <= now.timestamp()]
+        start = int(data[-1][0]) + 86400 * 1000
+        if len(data) < 1000:
+            break
+    with open(P("taker_1d.csv"), "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["time", "close", "volume", "taker_buy"]); w.writerows(rows)
+    print(f"taker 1d: {len(rows)} days")
+
+
+for fn in (taker, taker_daily):
+    try:
+        fn()
+    except Exception as e:
+        print(f"::warning::{fn.__name__} not updated:", e)
 
 # ---------- 2. BigQuery: whale feed + exchange flows ----------
 if state["month_gb"] + RUN_CAP_GB > MONTH_CAP_GB:
