@@ -1,39 +1,130 @@
 """Whale tier snapshot from Google BigQuery (bigquery-public-data.crypto_bitcoin).
 
-python3 snapshot.py full    -> rebuild every address balance >= 10 BTC (about 430 GB, run at most monthly),
+python3 snapshot.py full    -> rebuild every address balance >= 10 BTC (about 440 GB, run at most monthly),
                                plus balances at each of the last 12 Mondays 00:00 UTC (tier history)
 python3 snapshot.py weekly  -> apply the flows since the last cutoff (about 1 GB) and add one week
+python3 snapshot.py retier  -> no BigQuery: rebuild tiers_weekly.csv from balances_weekly.csv + labels
+                               (run after editing labels.csv)
 
 Files in data/whale/:
-  balances.csv      address, btc, first_seen, last_active, approx (1 = entered from below 10 BTC, balance +-10)
-  tiers_weekly.csv  week (Monday 00:00 UTC), group, btc, addresses
-  dormant.csv       week, address, btc_before, spent_btc, idle_days  (10+ BTC address spends after 365+ idle days)
-  state.json        cutoff of balances.csv, last run info
-  labels.csv        address, entity, kind   (maintained by hand: exchange / etf / custody / gov / other)
+  balances.csv         address, btc, first_seen, last_active, approx, n_in, n_out, days
+                       approx 1 = entered from below 10 BTC (balance +-10); n_in = received outputs of 0.1+ BTC,
+                       n_out = spends, days = days with any activity (dust under 0.1 BTC is ignored for n_in)
+  balances_weekly.csv  week, address, btc   (every address holding 100+ BTC at that Monday 00:00 UTC)
+  tiers_weekly.csv     week, group, btc, addresses
+  dormant.csv          week, address, btc_before, spent_btc, idle_days
+  labels.csv           address, entity, kind   (by hand: exchange / etf / custody / gov / other) - wins over auto
+  labels_auto.csv      address, entity, kind   (behaviour rule, rebuilt every run)
+  state.json           cutoff of balances.csv, last run info
+Behaviour rule (auto): an address with 100+ BTC that received 300+ outputs of 0.1+ BTC, or was active on
+150+ separate days, is treated as an exchange/custody wallet. Individual holders rarely do either.
 Only single-address outputs are counted (bare multisig skipped), so a coin is never counted twice.
-Labelled exchange/ETF/custody addresses are reported as their own group, not as whales.
 """
 import csv, datetime as dt, json, os, sys
-from google.cloud import bigquery
-from google.oauth2 import service_account
 
 MODE = sys.argv[1] if len(sys.argv) > 1 else "weekly"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "whale")
 DS = "bigquery-public-data.crypto_bitcoin.transactions"
 MIN_BTC = 10
+AUTO_N_IN, AUTO_DAYS = 300, 150
 LIMIT_GB = {"full": 480, "weekly": 20}
 TIERS = [("large", 100, 1000), ("whale", 1000, 5000), ("mega", 5000, 10000), ("super", 10000, 10**12)]
 LABEL_GROUP = {"exchange": "exchanges", "etf": "exchanges", "custody": "exchanges", "gov": "government"}
-
-info = json.loads(os.environ["GCP_SA_KEY"])
-bq = bigquery.Client(credentials=service_account.Credentials.from_service_account_info(info), project=info["project_id"])
+GROUPS = [t[0] for t in TIERS] + ["exchanges", "government", "other_labelled"]
 UTC = dt.timezone.utc
 now = dt.datetime.now(UTC)
+os.makedirs(OUT, exist_ok=True)
+
+
+def P(name):
+    return os.path.join(OUT, name)
 
 
 def monday(t):
     d = t.date() - dt.timedelta(days=t.weekday())
     return dt.datetime(d.year, d.month, d.day, tzinfo=UTC)
+
+
+def iso(t):
+    return t.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00", "Z") if t else ""
+
+
+def read_csv(name):
+    if not os.path.exists(P(name)):
+        return []
+    with open(P(name)) as f:
+        return list(csv.DictReader(f))
+
+
+def write_csv(name, header, rows):
+    with open(P(name), "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n"); w.writerow(header); w.writerows(rows)
+
+
+def append_csv(name, header, rows):
+    new = not os.path.exists(P(name))
+    with open(P(name), "a", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        if new:
+            w.writerow(header)
+        w.writerows(rows)
+
+
+def auto_labels(bal):
+    """bal: address -> dict with btc, n_in, days (current values)."""
+    rows = []
+    for a, b in bal.items():
+        if float(b["btc"]) >= 100 and (int(b.get("n_in") or 0) >= AUTO_N_IN or int(b.get("days") or 0) >= AUTO_DAYS):
+            rows.append([a, f"auto: {b.get('n_in')} deposits, {b.get('days')} active days", "exchange"])
+    write_csv("labels_auto.csv", ["address", "entity", "kind"], sorted(rows))
+
+
+def labels():
+    lab = {r["address"]: r for r in read_csv("labels_auto.csv")}
+    lab.update({r["address"]: r for r in read_csv("labels.csv")})      # hand labels win
+    return lab
+
+
+def group_of(addr, btc, lab):
+    if btc < 100:
+        return None
+    if addr in lab:
+        return LABEL_GROUP.get(lab[addr]["kind"], "other_labelled")
+    for name, lo, hi in TIERS:
+        if lo <= btc < hi:
+            return name
+    return None
+
+
+def tier_rows(week, bal, lab):
+    agg = {}
+    for a, b in bal.items():
+        g = group_of(a, b, lab)
+        if g:
+            s = agg.setdefault(g, [0.0, 0]); s[0] += b; s[1] += 1
+    return [[week, g, round(agg[g][0], 2), agg[g][1]] for g in GROUPS if g in agg]
+
+
+def retier():
+    lab = labels()
+    by_week = {}
+    for r in read_csv("balances_weekly.csv"):
+        by_week.setdefault(r["week"], {})[r["address"]] = float(r["btc"])
+    rows = []
+    for w in sorted(by_week):
+        rows += tier_rows(w, by_week[w], lab)
+    write_csv("tiers_weekly.csv", ["week", "group", "btc", "addresses"], rows)
+    print(f"retier: {len(by_week)} weeks, {len(lab)} labelled addresses")
+
+
+if MODE == "retier":
+    retier(); sys.exit(0)
+
+from google.cloud import bigquery
+from google.oauth2 import service_account
+info = json.loads(os.environ["GCP_SA_KEY"])
+bq = bigquery.Client(credentials=service_account.Credentials.from_service_account_info(info), project=info["project_id"])
+state = json.load(open(P("state.json"))) if os.path.exists(P("state.json")) else {}
 
 
 def run(sql, mode):
@@ -42,9 +133,7 @@ def run(sql, mode):
     print(f"query will scan {gb:.2f} GB (limit {LIMIT_GB[mode]})")
     if gb > LIMIT_GB[mode]:
         sys.exit(f"Refusing: {gb:.1f} GB is over the {LIMIT_GB[mode]} GB guard")
-    job = bq.query(sql)
-    rows = list(job.result(timeout=3 * 3600))
-    return rows, round(gb, 2)
+    return list(bq.query(sql).result(timeout=3 * 3600)), round(gb, 2)
 
 
 def flows(where):
@@ -56,75 +145,43 @@ def flows(where):
   FROM `{DS}` t, UNNEST(t.inputs) i WHERE ARRAY_LENGTH(i.addresses) = 1 AND {where}"""
 
 
-def load_labels():
-    p = os.path.join(OUT, "labels.csv")
-    if not os.path.exists(p):
-        return {}
-    with open(p) as f:
-        return {r["address"]: r for r in csv.DictReader(f)}
-
-
-def group_of(addr, btc, labels):
-    lab = labels.get(addr)
-    if lab:
-        return LABEL_GROUP.get(lab["kind"], "other_labelled") if btc >= 100 else None
-    for name, lo, hi in TIERS:
-        if lo <= btc < hi:
-            return name
-    return None
-
-
-def tier_rows(week, bal, labels):
-    agg = {}
-    for a, b in bal.items():
-        g = group_of(a, b, labels)
-        if g:
-            s = agg.setdefault(g, [0.0, 0])
-            s[0] += b; s[1] += 1
-    order = [t[0] for t in TIERS] + ["exchanges", "government", "other_labelled"]
-    return [[week, g, round(agg[g][0], 2), agg[g][1]] for g in order if g in agg]
-
-
-def write_csv(name, header, rows):
-    with open(os.path.join(OUT, name), "w", newline="") as f:
-        w = csv.writer(f, lineterminator="\n"); w.writerow(header); w.writerows(rows)
-
-
-def iso(t):
-    return t.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00", "Z") if t else ""
-
-
-os.makedirs(OUT, exist_ok=True)
-labels = load_labels()
-state_p = os.path.join(OUT, "state.json")
-state = json.load(open(state_p)) if os.path.exists(state_p) else {}
+ACT = "COUNTIF(v >= 1e7) AS n_in, COUNTIF(v < 0) AS n_out, COUNT(DISTINCT DATE(ts)) AS days"
+HDR = ["address", "btc", "first_seen", "last_active", "approx", "n_in", "n_out", "days"]
 
 if MODE == "full":
-    cut = monday(now)                                   # balances as of the latest Monday 00:00 UTC
-    weeks = [cut - dt.timedelta(weeks=k) for k in range(12, -1, -1)]   # 13 Mondays, oldest first
+    cut = monday(now)
+    weeks = [cut - dt.timedelta(weeks=k) for k in range(12, -1, -1)]
     cols = ",\n".join(f"  SUM(IF(ts < TIMESTAMP '{iso(w)}', v, 0)) / 1e8 AS b{k}" for k, w in enumerate(weeks))
     big = " OR ".join(f"SUM(IF(ts < TIMESTAMP '{iso(w)}', v, 0)) >= {MIN_BTC}e8" for w in weeks)
+    c = f"TIMESTAMP '{iso(cut)}'"
     sql = f"""WITH f AS ({flows("TRUE")})
 SELECT a,
 {cols},
   MIN(ts) AS first_seen,
-  MAX(IF(ts < TIMESTAMP '{iso(cut)}', ts, NULL)) AS last_active
-FROM f GROUP BY a
-HAVING {big}"""
+  MAX(IF(ts < {c}, ts, NULL)) AS last_active,
+  COUNTIF(v >= 1e7 AND ts < {c}) AS n_in, COUNTIF(v < 0 AND ts < {c}) AS n_out,
+  COUNT(DISTINCT IF(ts < {c}, DATE(ts), NULL)) AS days
+FROM f GROUP BY a HAVING {big}"""
     rows, gb = run(sql, "full")
-    hist = []
-    for k, w in enumerate(weeks):
-        bal = {r.a: float(r[f"b{k}"]) for r in rows if float(r[f"b{k}"]) >= MIN_BTC}
-        hist += tier_rows(w.date().isoformat(), bal, labels)
     last = len(weeks) - 1
-    keep = sorted((r for r in rows if float(r[f"b{last}"]) >= MIN_BTC), key=lambda r: r.a)
-    write_csv("balances.csv", ["address", "btc", "first_seen", "last_active", "approx"],
-              [[r.a, f"{float(r[f'b{last}']):.8f}".rstrip("0").rstrip("."), iso(r.first_seen), iso(r.last_active), 0] for r in keep])
-    write_csv("tiers_weekly.csv", ["week", "group", "btc", "addresses"], hist)
-    if not os.path.exists(os.path.join(OUT, "dormant.csv")):
+    bal = {}
+    for r in rows:
+        b = float(r[f"b{last}"])
+        if b >= MIN_BTC:
+            bal[r.a] = {"btc": f"{b:.8f}".rstrip("0").rstrip("."), "first_seen": iso(r.first_seen),
+                        "last_active": iso(r.last_active), "approx": 0,
+                        "n_in": r.n_in or 0, "n_out": r.n_out or 0, "days": r.days or 0}
+    write_csv("balances.csv", HDR, [[a] + [bal[a][k] for k in HDR[1:]] for a in sorted(bal)])
+    auto_labels(bal)
+    wk = []
+    for k, w in enumerate(weeks):
+        wk += [[w.date().isoformat(), r.a, round(float(r[f"b{k}"]), 4)] for r in rows if float(r[f"b{k}"]) >= 100]
+    write_csv("balances_weekly.csv", ["week", "address", "btc"], wk)
+    if not os.path.exists(P("dormant.csv")):
         write_csv("dormant.csv", ["week", "address", "btc_before", "spent_btc", "idle_days"], [])
-    state.update(cutoff=iso(cut), full_run=iso(now), full_gb=gb, addresses=len(keep))
-    print(f"full: {len(rows)} rows, {len(keep)} addresses >= {MIN_BTC} BTC at {iso(cut)}, {gb} GB")
+    retier()
+    state.update(cutoff=iso(cut), full_run=iso(now), full_gb=gb, addresses=len(bal))
+    print(f"full: {len(rows)} rows, {len(bal)} addresses >= {MIN_BTC} BTC at {iso(cut)}, {gb} GB")
 
 else:
     old = dt.datetime.fromisoformat(state["cutoff"].replace("Z", "+00:00"))
@@ -132,13 +189,14 @@ else:
     if cut <= old:
         print("Already up to date for", iso(old)); sys.exit(0)
     m0 = old.date().replace(day=1).isoformat()
-    where = f"t.block_timestamp_month >= DATE '{m0}' AND t.block_timestamp >= TIMESTAMP '{iso(old)}' AND t.block_timestamp < TIMESTAMP '{iso(cut)}'"
+    where = (f"t.block_timestamp_month >= DATE '{m0}' AND t.block_timestamp >= TIMESTAMP '{iso(old)}' "
+             f"AND t.block_timestamp < TIMESTAMP '{iso(cut)}'")
     sql = f"""WITH f AS ({flows(where)})
-SELECT a, SUM(v) / 1e8 AS d, SUM(IF(v < 0, -v, 0)) / 1e8 AS spent, MIN(IF(v < 0, ts, NULL)) AS first_spend, MAX(ts) AS last_ts
+SELECT a, SUM(v) / 1e8 AS d, SUM(IF(v < 0, -v, 0)) / 1e8 AS spent, MIN(IF(v < 0, ts, NULL)) AS first_spend,
+  MAX(ts) AS last_ts, {ACT}
 FROM f GROUP BY a"""
     rows, gb = run(sql, "weekly")
-    with open(os.path.join(OUT, "balances.csv")) as f:
-        bal = {r["address"]: r for r in csv.DictReader(f)}
+    bal = {r["address"]: r for r in read_csv("balances.csv")}
     week = cut.date().isoformat()
     dorm = []
     for r in rows:
@@ -152,16 +210,19 @@ FROM f GROUP BY a"""
                     dorm.append([week, r.a, b["btc"], round(float(r.spent), 4), idle])
             b["btc"] = str(round(float(b["btc"]) + d, 8))
             b["last_active"] = iso(r.last_ts)
+            for k in ("n_in", "n_out", "days"):
+                b[k] = int(b.get(k) or 0) + int(r[k] or 0)
         elif d >= MIN_BTC:
-            bal[r.a] = {"address": r.a, "btc": str(round(d, 8)), "first_seen": iso(r.last_ts), "last_active": iso(r.last_ts), "approx": 1}
+            bal[r.a] = {"address": r.a, "btc": str(round(d, 8)), "first_seen": iso(r.last_ts),
+                        "last_active": iso(r.last_ts), "approx": 1, "n_in": r.n_in, "n_out": r.n_out, "days": r.days}
     keep = {a: b for a, b in bal.items() if float(b["btc"]) >= MIN_BTC}
-    write_csv("balances.csv", ["address", "btc", "first_seen", "last_active", "approx"],
-              [[a, keep[a]["btc"], keep[a]["first_seen"], keep[a]["last_active"], keep[a]["approx"]] for a in sorted(keep)])
-    with open(os.path.join(OUT, "tiers_weekly.csv"), "a", newline="") as f:
-        csv.writer(f, lineterminator="\n").writerows(tier_rows(week, {a: float(b["btc"]) for a, b in keep.items()}, labels))
-    with open(os.path.join(OUT, "dormant.csv"), "a", newline="") as f:
-        csv.writer(f, lineterminator="\n").writerows(dorm)
+    write_csv("balances.csv", HDR, [[a] + [keep[a].get(k, "") for k in HDR[1:]] for a in sorted(keep)])
+    auto_labels(keep)
+    append_csv("balances_weekly.csv", ["week", "address", "btc"],
+               [[week, a, round(float(b["btc"]), 4)] for a, b in sorted(keep.items()) if float(b["btc"]) >= 100])
+    append_csv("dormant.csv", ["week", "address", "btc_before", "spent_btc", "idle_days"], dorm)
+    retier()
     state.update(cutoff=iso(cut), weekly_run=iso(now), weekly_gb=gb, addresses=len(keep))
     print(f"weekly {week}: {len(rows)} active addresses, {len(keep)} kept, {len(dorm)} dormant wake-ups, {gb} GB")
 
-json.dump(state, open(state_p, "w"), indent=1)
+json.dump(state, open(P("state.json"), "w"), indent=1)
