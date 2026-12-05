@@ -2,5 +2,7 @@
  "cutoff": "2026-11-30T00:00:00Z",
  "full_run": "2026-12-05T12:32:11Z",
  "full_gb": 437.69,
- "addresses": 150437
+ "addresses": 150437,
+ "recent_run": "2026-12-05T12:35:54Z",
+ "recent_gb": 13.05
 }
