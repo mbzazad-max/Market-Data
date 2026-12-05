@@ -26,7 +26,8 @@ count as exchanges. labels_follow.csv grows every hour from two standard chain-a
     half or more of the value is change; with 2 new outputs, the larger one is change when it is 5x the other
     and not a round amount (payments tend to be round). An output to a labelled exchange wallet is never
     treated as someone else's change. Change of an exchange wallet inherits the exchange label.
-Follow labels expire after 30 days without use.
+Follow labels expire after 30 days without use; labels_follow.csv records why (spend / change).
+Wallets with 100+ BTC linked by shared spending are promoted to labels_auto.csv (sticky) for the tiers.
 """
 import csv, datetime as dt, json, os, sys, time, urllib.request
 
@@ -205,10 +206,10 @@ def change_of(moved):
     return set()
 
 
-def follow_label(a, src, t):
+def follow_label(a, src, t, why):
     if a in ex:
         return
-    r = {"address": a, "entity": f"follow: {name(src)}", "kind": "exchange", "seen": str(int(t))}
+    r = {"address": a, "entity": f"follow: {name(src)}", "kind": "exchange", "seen": str(int(t)), "why": why}
     ex[a] = r; follow[a] = r
 
 
@@ -224,7 +225,7 @@ for t in sorted(txs, key=lambda x: x.ts):
     src_ex = src is not None
     if src_ex:                                                   # shared spending
         for a in in_addrs:
-            follow_label(a, src, t.ts.timestamp())
+            follow_label(a, src, t.ts.timestamp(), "spend")
         for a in in_addrs:
             if a in follow:
                 follow[a]["seen"] = str(int(t.ts.timestamp()))
@@ -233,7 +234,7 @@ for t in sorted(txs, key=lambda x: x.ts):
     ch = change_of(moved)
     if src_ex:
         for i in ch:
-            follow_label(moved[i][0], src, t.ts.timestamp())
+            follow_label(moved[i][0], src, t.ts.timestamp(), "change")
     moved = [m for i, m in enumerate(moved) if i not in ch]
     to_ex = sum(v for a, v in moved if a in ex)
     to_other = sum(v for a, v in moved if a not in ex)
@@ -276,8 +277,24 @@ for t in sorted(txs, key=lambda x: x.ts):
 cut30 = now.timestamp() - 30 * 86400
 keep = sorted((r for r in follow.values() if int(r["seen"]) >= cut30), key=lambda r: r["address"])
 with open(P("labels_follow.csv"), "w", newline="") as f:
-    w = csv.writer(f, lineterminator="\n"); w.writerow(["address", "entity", "kind", "seen"])
-    w.writerows([[r["address"], r["entity"], r["kind"], r["seen"]] for r in keep])
+    w = csv.writer(f, lineterminator="\n"); w.writerow(["address", "entity", "kind", "seen", "why"])
+    w.writerows([[r["address"], r["entity"], r["kind"], r["seen"], r.get("why", "")] for r in keep])
+
+# Wallets holding 100+ BTC that shared spending ties to an exchange join the tier labels for good
+# (labels_auto.csv is sticky), so the weekly/daily tiers count them as exchanges, not whales.
+# The weaker change rule is never promoted: a big withdrawal can look like exchange change.
+auto_p = P("labels_auto.csv")
+auto_rows = read_csv("labels_auto.csv")
+have = {r["address"] for r in auto_rows} | {r["address"] for r in read_csv("labels.csv")}
+bal100 = {r["address"] for r in read_csv("balances.csv") if float(r["btc"]) >= 100}
+promo = [r for r in keep if r.get("why") == "spend" and r["address"] in bal100 and r["address"] not in have]
+if promo:
+    for r in promo:
+        auto_rows.append({"address": r["address"], "entity": "linked by shared spending: " + r["entity"][8:], "kind": "exchange"})
+    with open(auto_p, "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["address", "entity", "kind"])
+        w.writerows(sorted([[r["address"], r["entity"], r["kind"]] for r in auto_rows]))
+    print(f"promoted {len(promo)} exchange-linked 100+ BTC wallets to the tier labels")
 
 week_ago = now.timestamp() - 7 * 86400
 feed = sorted([f for f in feed if f["t"] >= week_ago], key=lambda f: -f["t"])
