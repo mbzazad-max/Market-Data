@@ -155,18 +155,26 @@ SELECT `hash` AS h, block_timestamp AS ts, block_number AS bn,
   ARRAY(SELECT AS STRUCT i.addresses[SAFE_OFFSET(0)] AS a, i.value / 1e8 AS v FROM UNNEST(inputs) i) AS ins,
   ARRAY(SELECT AS STRUCT o.addresses[SAFE_OFFSET(0)] AS a, o.value / 1e8 AS v FROM UNNEST(outputs) o) AS outs
 FROM `{DS}`
-WHERE block_timestamp_month >= DATE '{m0}' AND block_timestamp >= TIMESTAMP '{iso(start)}'
-  AND (output_value >= {WHALE_BTC} * 1e8
-       OR EXISTS(SELECT 1 FROM UNNEST(inputs) i WHERE i.addresses[SAFE_OFFSET(0)] IN UNNEST(@ex))
-       OR EXISTS(SELECT 1 FROM UNNEST(outputs) o WHERE o.addresses[SAFE_OFFSET(0)] IN UNNEST(@ex)))"""
-cfg = bigquery.QueryJobConfig(query_parameters=[bigquery.ArrayQueryParameter("ex", "STRING", sorted(ex))])
-dry = bq.query(sql, job_config=bigquery.QueryJobConfig(dry_run=True, use_query_cache=False, query_parameters=cfg.query_parameters))
+WHERE block_timestamp_month >= DATE '{m0}' AND block_timestamp >= TIMESTAMP '{iso(start)}'"""
+# The exchange-wallet filter runs here, not in SQL: with ~200k follow labels the address list sent as a query
+# parameter outgrew BigQuery's request size limit (HTTP 413). Bytes scanned are the same either way, since
+# inputs/outputs were already read for the EXISTS checks; only the downloaded result is bigger.
+cfg = bigquery.QueryJobConfig()
+dry = bq.query(sql, job_config=bigquery.QueryJobConfig(dry_run=True, use_query_cache=False))
 gb = dry.total_bytes_processed / 1e9
 print(f"query will scan {gb:.3f} GB (run cap {RUN_CAP_GB})")
 if gb > RUN_CAP_GB:
     sys.exit(f"Refusing: {gb:.2f} GB is over the {RUN_CAP_GB} GB run cap")
 job = bq.query(sql, job_config=cfg)
-txs = list(job.result(timeout=600))
+ex0 = frozenset(ex)                                           # labels as of query time, as the SQL filter used
+
+
+def relevant(t):
+    return (sum(float(o["v"] or 0) for o in t.outs) >= WHALE_BTC
+            or any(x["a"] in ex0 for x in t.ins) or any(x["a"] in ex0 for x in t.outs))
+
+
+txs = [t for t in job.result(timeout=600, page_size=20000) if relevant(t)]
 billed = (job.total_bytes_billed or 0) / 1e9
 state["month_gb"] = round(state["month_gb"] + billed, 3)
 newest = max((t.ts for t in txs), default=None)
