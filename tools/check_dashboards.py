@@ -83,7 +83,11 @@ for d in dash:
     bad = []
     rows = ['| Series | Market-Data last candle | Dashboard built from | Rows MD / dash | Result |', '|---|---|---|---|---|']
     for s in F.get('series', []):
-        sid = s.get('series') or s['id']
+        sid = s.get('series') or s.get('id')
+        if not sid:
+            # Flag this dashboard only; one malformed entry must not stop the whole check.
+            bad.append('freshness.json entry without a series id (' + str(s.get('name') or s.get('title') or 'unnamed') + ')')
+            continue
         built = s.get('built_from', s.get('last_open'))
         m = S.get(sid)
         label = (s.get('title') + ' · ' if s.get('title') else '') + sid
