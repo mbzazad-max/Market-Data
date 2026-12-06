@@ -1,6 +1,6 @@
 {
  "errors_last_import": [],
- "generated_at": 1796597587,
+ "generated_at": 1796599373,
  "series": {
   "binance/AAVEUSDT/1D": {
    "added_last_import": 1,
@@ -2547,14 +2547,14 @@
   },
   "snap/etf_flows": {
    "bytes": 50091,
-   "fetched_at": 1796527846,
-   "imported_at": 1796528087,
+   "fetched_at": 1796599320,
+   "imported_at": 1796599373,
    "kind": "etf_flows"
   },
   "snap/fomc_odds": {
-   "bytes": 1739,
-   "fetched_at": 1796527879,
-   "imported_at": 1796528087,
+   "bytes": 1741,
+   "fetched_at": 1796599353,
+   "imported_at": 1796599373,
    "kind": "fomc_odds"
   },
   "snap/tv_econ_us": {
