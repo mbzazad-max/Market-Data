@@ -7,6 +7,7 @@ name: Whale pipeline
 # mode=dailyback: one-off daily tier history for the last 37 days (~5 GB)
 # mode=weekly: every Monday 00:30 UTC (11:30 Sydney summer): flows of the past week, ~1 GB
 # mode=recent: last 13 weeks only (~15 GB): 90-day activity labels + weekly balances rebuilt backwards
+# mode=probe_eth: free dry runs of the planned Ethereum queries -> data/whale/probe_eth.json
 # mode=usage:  this month's BigQuery usage (free limit 1 TB) -> data/whale/usage.json
 # mode=retier: no BigQuery; rebuild tiers from balances_weekly.csv + labels (after editing labels.csv)
 # mode=full:   rebuild all balances >= 10 BTC + 12 weeks of tier history, ~430 GB of the 1 TB/month free
@@ -20,7 +21,7 @@ on:
       mode:
         description: 'What to run'
         type: choice
-        options: [hourly, daily, weekly, dailyback, recent, full, retier, usage, probe]
+        options: [hourly, daily, weekly, dailyback, recent, full, retier, usage, probe, probe_eth]
         default: weekly
 permissions:
   contents: write
@@ -48,7 +49,7 @@ jobs:
           if [ -z "$mode" ]; then [ "${{ github.event.schedule }}" = "20 * * * *" ] && mode=hourly || mode=daily; fi
           echo "MODE=$mode" >> "$GITHUB_ENV"
           cd tools/whale
-          case "$mode" in probe|usage|hourly) python3 "$mode.py" ;; *) python3 snapshot.py "$mode" ;; esac
+          case "$mode" in probe|probe_eth|usage|hourly) python3 "$mode.py" ;; *) python3 snapshot.py "$mode" ;; esac
       - name: Commit results
         shell: bash
         run: |
