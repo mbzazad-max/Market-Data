@@ -1,0 +1,164 @@
+{
+ "run_at": "2026-12-07T00:05:17+00:00",
+ "dry_runs": {
+  "balances_1000plus": {
+   "gb": 20.984
+  },
+  "balances_with_contract_flag": {
+   "gb": 25.846
+  },
+  "hour_big_transfers": {
+   "gb": 0.027
+  },
+  "hour_exchange_flows": {
+   "gb": 0.027
+  },
+  "hour_traces_big": {
+   "gb": 0.302
+  },
+  "week_net_flows_tx": {
+   "gb": 2.004
+  },
+  "week_net_flows_traces": {
+   "gb": 13.253
+  },
+  "full_history_traces": {
+   "gb": 1250.263
+  }
+ },
+ "tables": {
+  "balances": {
+   "type": "VIEW",
+   "partition": "None",
+   "cluster": null,
+   "rows": 0,
+   "gb": 0.0,
+   "modified": "2026-09-01T18:31:22.248000+00:00",
+   "schema": [
+    "address:STRING",
+    "eth_balance:NUMERIC"
+   ]
+  },
+  "transactions": {
+   "type": "VIEW",
+   "partition": "None",
+   "cluster": null,
+   "rows": 0,
+   "gb": 0.0,
+   "modified": "2026-09-01T18:32:47.368000+00:00",
+   "schema": [
+    "hash:STRING",
+    "nonce:INTEGER",
+    "transaction_index:INTEGER",
+    "from_address:STRING",
+    "to_address:STRING",
+    "value:NUMERIC",
+    "gas:INTEGER",
+    "gas_price:INTEGER",
+    "input:STRING",
+    "receipt_cumulative_gas_used:INTEGER",
+    "receipt_gas_used:INTEGER",
+    "receipt_contract_address:STRING",
+    "receipt_root:STRING",
+    "receipt_status:INTEGER",
+    "block_timestamp:TIMESTAMP",
+    "block_number:INTEGER",
+    "block_hash:STRING",
+    "max_fee_per_gas:INTEGER",
+    "max_priority_fee_per_gas:INTEGER",
+    "transaction_type:INTEGER",
+    "receipt_effective_gas_price:INTEGER",
+    "max_fee_per_blob_gas:INTEGER",
+    "blob_versioned_hashes:STRING",
+    "receipt_blob_gas_price:INTEGER",
+    "receipt_blob_gas_used:INTEGER"
+   ]
+  },
+  "traces": {
+   "type": "VIEW",
+   "partition": "None",
+   "cluster": null,
+   "rows": 0,
+   "gb": 0.0,
+   "modified": "2026-09-01T18:32:39.369000+00:00",
+   "schema": [
+    "transaction_hash:STRING",
+    "transaction_index:INTEGER",
+    "from_address:STRING",
+    "to_address:STRING",
+    "value:NUMERIC",
+    "input:STRING",
+    "output:STRING",
+    "trace_type:STRING",
+    "call_type:STRING",
+    "reward_type:STRING",
+    "gas:INTEGER",
+    "gas_used:INTEGER",
+    "subtraces:INTEGER",
+    "trace_address:STRING",
+    "error:STRING",
+    "status:INTEGER",
+    "block_timestamp:TIMESTAMP",
+    "block_number:INTEGER",
+    "block_hash:STRING",
+    "trace_id:STRING"
+   ]
+  },
+  "contracts": {
+   "type": "VIEW",
+   "partition": "None",
+   "cluster": null,
+   "rows": 0,
+   "gb": 0.0,
+   "modified": "2026-09-01T18:31:38.202000+00:00",
+   "schema": [
+    "address:STRING",
+    "bytecode:STRING",
+    "function_sighashes:STRING",
+    "is_erc20:BOOLEAN",
+    "is_erc721:BOOLEAN",
+    "block_timestamp:TIMESTAMP",
+    "block_number:INTEGER",
+    "block_hash:STRING"
+   ]
+  },
+  "blocks": {
+   "type": "VIEW",
+   "partition": "None",
+   "cluster": null,
+   "rows": 0,
+   "gb": 0.0,
+   "modified": "2026-09-01T18:31:30.423000+00:00",
+   "schema": [
+    "timestamp:TIMESTAMP",
+    "number:INTEGER",
+    "hash:STRING",
+    "parent_hash:STRING",
+    "nonce:STRING",
+    "sha3_uncles:STRING",
+    "logs_bloom:STRING",
+    "transactions_root:STRING",
+    "state_root:STRING",
+    "receipts_root:STRING",
+    "miner:STRING",
+    "difficulty:NUMERIC",
+    "total_difficulty:NUMERIC",
+    "size:INTEGER",
+    "extra_data:STRING",
+    "gas_limit:INTEGER",
+    "gas_used:INTEGER",
+    "transaction_count:INTEGER",
+    "base_fee_per_gas:INTEGER",
+    "withdrawals_root:STRING",
+    "withdrawals:RECORD",
+    "blob_gas_used:INTEGER",
+    "excess_blob_gas:INTEGER"
+   ]
+  }
+ },
+ "newest_block": {
+  "time": "2026-12-07T00:05:11+00:00",
+  "number": 26574635,
+  "gb": 0.0006
+ }
+}
