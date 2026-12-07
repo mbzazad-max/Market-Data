@@ -7,6 +7,7 @@ name: Whale pipeline
 # mode=dailyback: one-off daily tier history for the last 37 days (~5 GB)
 # mode=weekly: every Monday 00:30 UTC (11:30 Sydney summer): flows of the past week, ~1 GB
 # mode=recent: last 13 weeks only (~15 GB): 90-day activity labels + weekly balances rebuilt backwards
+# mode=eth_balances: ETH holder tiers from Etherscan balances of the listed wallets (also runs after daily); needs ETHERSCAN_API_KEY, no BigQuery
 # mode=probe_eth: free dry runs of the planned Ethereum queries -> data/whale/probe_eth.json
 # mode=usage:  this month's BigQuery usage (free limit 1 TB) -> data/whale/usage.json
 # mode=retier: no BigQuery; rebuild tiers from balances_weekly.csv + labels (after editing labels.csv)
@@ -21,7 +22,7 @@ on:
       mode:
         description: 'What to run'
         type: choice
-        options: [hourly, daily, weekly, dailyback, recent, full, retier, usage, probe, probe_eth]
+        options: [hourly, daily, weekly, dailyback, recent, full, retier, usage, probe, probe_eth, eth_balances]
         default: weekly
 permissions:
   contents: write
@@ -43,13 +44,14 @@ jobs:
       - name: Run
         env:
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
+          ETHERSCAN_API_KEY: ${{ secrets.ETHERSCAN_API_KEY }}
         shell: bash
         run: |
           mode="${{ inputs.mode }}"
           if [ -z "$mode" ]; then [ "${{ github.event.schedule }}" = "20 * * * *" ] && mode=hourly || mode=daily; fi
           echo "MODE=$mode" >> "$GITHUB_ENV"
           cd tools/whale
-          case "$mode" in probe|probe_eth|usage) python3 "$mode.py" ;; hourly) python3 hourly.py; s=$?; python3 hourly_eth.py || echo "::warning::ETH hourly failed (BTC kept)"; exit $s ;; *) python3 snapshot.py "$mode" ;; esac
+          case "$mode" in probe|probe_eth|usage) python3 "$mode.py" ;; hourly) python3 hourly.py; s=$?; python3 hourly_eth.py || echo "::warning::ETH hourly failed (BTC kept)"; exit $s ;; eth_balances) python3 eth_balances.py ;; daily) python3 snapshot.py daily; s=$?; python3 eth_balances.py || echo "::warning::ETH balances failed (BTC kept)"; exit $s ;; *) python3 snapshot.py "$mode" ;; esac
       - name: Commit results
         shell: bash
         run: |
