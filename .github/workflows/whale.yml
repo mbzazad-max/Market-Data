@@ -2,7 +2,7 @@ name: Whale pipeline
 # Bitcoin whale data from Google BigQuery (bigquery-public-data.crypto_bitcoin).
 # Needs the repository secret GCP_SA_KEY (service-account JSON, role BigQuery Job User).
 # mode=probe:  free dry runs of the planned queries + newest block time -> data/whale/probe.json
-# mode=hourly: every hour at :20: 100+ BTC transfers + exchange flows (last 2 h, ~0.08 GB) + Binance taker volume
+# mode=hourly: every hour at :20: BTC 100+ BTC transfers + exchange flows + taker (hourly.py), then ETH 1,000+ ETH (hourly_eth.py)
 # mode=daily:  every day 00:30 UTC: balances to today 00:00 UTC, tiers_daily.csv (+ weekly files on Mondays), ~0.15 GB
 # mode=dailyback: one-off daily tier history for the last 37 days (~5 GB)
 # mode=weekly: every Monday 00:30 UTC (11:30 Sydney summer): flows of the past week, ~1 GB
@@ -49,7 +49,7 @@ jobs:
           if [ -z "$mode" ]; then [ "${{ github.event.schedule }}" = "20 * * * *" ] && mode=hourly || mode=daily; fi
           echo "MODE=$mode" >> "$GITHUB_ENV"
           cd tools/whale
-          case "$mode" in probe|probe_eth|usage|hourly) python3 "$mode.py" ;; *) python3 snapshot.py "$mode" ;; esac
+          case "$mode" in probe|probe_eth|usage) python3 "$mode.py" ;; hourly) python3 hourly.py; s=$?; python3 hourly_eth.py || echo "::warning::ETH hourly failed (BTC kept)"; exit $s ;; *) python3 snapshot.py "$mode" ;; esac
       - name: Commit results
         shell: bash
         run: |
