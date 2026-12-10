@@ -1,8 +1,8 @@
 {
- "fetched_at": 1796768166,
+ "fetched_at": 1796943851,
  "id": "snap/coinglass_btc",
  "payload": {
-  "as_of": "2026-12-09T09:16:00+11:00",
+  "as_of": "2026-12-11T10:04:00+11:00",
   "rows": [
    {
     "group": "Snapshot",
@@ -11,82 +11,82 @@
     "note": "Read from coinglass.com/FundingRate, /LiquidationData and /open-interest/BTC. Loaded by load_readings.py (manual run).",
     "num": null,
     "signal": "\u2014",
-    "value": "9 Dec 2026, 09:16 AEDT"
+    "value": "11 Dec 2026, 10:04 AEDT"
    },
    {
     "group": "Funding",
     "id": "funding_oiw",
     "metric": "BTC OI-weighted funding (8h)",
     "note": "Slightly positive, near zero; no long crowding.",
-    "num": 0.0017,
+    "num": 0.0052,
     "signal": "Positive",
-    "value": "0.0017%"
+    "value": "0.0052%"
    },
    {
     "group": "Funding",
     "id": "funding_vw",
     "metric": "BTC volume-weighted funding (8h)",
-    "note": "Binance +0.0010%, OKX \u22120.0004%, Bybit +0.0009%, KuCoin \u22120.0001%, MEXC +0.0009%, BingX +0.0009%, Gate \u22120.0005%, Bitunix +0.0008%, Bitget \u22120.0028%, WhiteBIT \u22120.0066%, LBank +0.0010%.",
-    "num": 0.0011,
+    "note": "Binance +0.0077%, OKX +0.0028%, Bybit +0.0044%, KuCoin +0.0047%, MEXC +0.0076%, BingX +0.0079%, Gate +0.0038%, Bitunix +0.0083%, Bitget +0.0010%, WhiteBIT +0.0067%, LBank +0.0077%.",
+    "num": 0.0047,
     "signal": "Positive",
-    "value": "0.0011%"
+    "value": "0.0047%"
    },
    {
     "group": "Open interest",
     "id": "oi_total",
     "metric": "BTC futures open interest",
-    "note": "1h \u22120.16%, 4h \u22120.57%, 24h \u22123.80%; OI/24h volume 1.81. Binance 158.21K BTC (24h \u22122.48%), CME 97.48K BTC (0.00%), Bybit 80.21K BTC (\u22124.93%), OKX 44.98K BTC (\u22127.27%).",
-    "num": -0.57,
+    "note": "1h \u22120.09%, 4h \u22120.67%, 24h \u22121.97%; OI/24h volume 1.92. Binance 161.84K BTC (24h +1.35%), CME 97.48K BTC (0.00%), Bybit 82.93K BTC (\u22120.78%), OKX 44.14K BTC (\u22121.86%).",
+    "num": -0.67,
     "num_note": "4h OI change, %",
-    "oi_chg_1h": -0.16,
-    "oi_chg_24h": -3.8,
-    "oi_usd": 35710000000.0,
+    "oi_chg_1h": -0.09,
+    "oi_chg_24h": -1.97,
+    "oi_usd": 35410000000.0,
     "signal": "Flat",
-    "value": "752.42K BTC ($35.71B)"
+    "value": "752.34K BTC ($35.41B)"
    },
    {
     "group": "Liquidations",
     "id": "liq_btc_24h",
-    "long_1h": 1020000.0,
-    "long_24h": 75730000.0,
-    "long_4h": 2610000.0,
+    "long_1h": 30230000.0,
+    "long_24h": 181390000.0,
+    "long_4h": 32400000.0,
     "metric": "BTC liquidations, 24h",
-    "note": "Longs $75.73M vs shorts $53.06M; last 4h longs $2.61M vs shorts $2.20M, last hour $1.02M vs $359.39K; 12h longs $49.55M vs shorts $32.99M; BTC $47472.1, \u22120.34% on the day.",
-    "num": 0.412,
-    "price": 47472.1,
-    "price_chg_24h": -0.34,
-    "short_1h": 359390.0,
-    "short_24h": 53060000.0,
-    "short_4h": 2200000.0,
-    "signal": "Mixed",
-    "value": "$128.79M (58.8% longs)"
+    "note": "Longs $181.39M vs shorts $43.20M; last 4h longs $32.40M vs shorts $1.88M, last hour $30.23M vs $730.58K; 12h longs $70.12M vs shorts $34.00M; BTC $46976.5, \u22126.58% on the day.",
+    "num": 0.1924,
+    "price": 46976.5,
+    "price_chg_24h": -6.58,
+    "short_1h": 730580.0,
+    "short_24h": 43200000.0,
+    "short_4h": 1880000.0,
+    "signal": "Longs flushed",
+    "value": "$224.59M (80.8% longs)"
    },
    {
     "group": "Liquidations",
     "id": "liq_mkt_24h",
-    "long_1h": 1880000.0,
-    "long_24h": 153480000.0,
-    "long_4h": 7100000.0,
-    "long_ratio": 50.13,
+    "long_1h": 57270000.0,
+    "long_24h": 318340000.0,
+    "long_4h": 75230000.0,
+    "long_ratio": 47.73,
     "metric": "All-market liquidations, 24h",
-    "note": "88,610 traders liquidated; longs $153.48M vs shorts $111.43M (4h: longs $7.10M vs shorts $6.52M; 1h: $1.88M vs $715.50K; 12h: longs $97.84M vs shorts $64.83M); market-wide OI $91.97B (\u22121.26% 24h); long/short 50.13/49.87. Largest order: $2.73M BTCUSDT long on Binance.",
-    "num": 0.4206,
-    "oi_chg_24h": -1.26,
-    "oi_usd": 91965990488.0,
-    "short_1h": 715500.0,
-    "short_24h": 111430000.0,
-    "short_4h": 6520000.0,
-    "signal": "Mixed",
-    "value": "$264.91M (57.9% longs)"
+    "note": "92,239 traders liquidated; longs $318.34M vs shorts $88.73M (4h: longs $75.23M vs shorts $6.04M; 1h: $57.27M vs $1.87M; 12h: longs $167.16M vs shorts $64.66M); market-wide OI $90.45B (\u22125.74% 24h); long/short 47.73/52.27. Largest order: $7.26M BTC-USDT-SWAP long on OKX.",
+    "num": 0.218,
+    "oi_chg_24h": -5.74,
+    "oi_usd": 90452977283.0,
+    "short_1h": 1870000.0,
+    "short_24h": 88730000.0,
+    "short_4h": 6040000.0,
+    "signal": "Longs flushed",
+    "value": "$407.07M (78.2% longs)"
    },
    {
     "group": "Read",
     "id": "read",
     "metric": "What it means",
-    "note": "BTC is down 0.34% on the day at about $47.5K. BTC liquidations were mixed between longs and shorts. Open interest is down 0.6% over 4h and 3.8% lower on the day, with funding positive. For spot buyers: no forced selling is under way right now; the derivatives side is not pushing price either way.",
+    "note": "BTC is down 6.58% on the day at about $47.0K. Most of the day's BTC liquidations were longs (81%), and $30.23M of longs went in the last hour, so a long flush is happening now. Open interest is down 0.7% over 4h and 2.0% lower on the day, with funding positive. For spot buyers: leverage is being cleared out, but the flush is still in progress; waiting for a 4H close that holds support would be safer.",
     "num": null,
-    "signal": "Calm",
-    "value": "No forced selling"
+    "signal": "Flushing",
+    "value": "Long flush under way"
    }
   ]
  }
