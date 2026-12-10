@@ -1,75 +1,75 @@
 {
- "fetched_at": 1796829896,
- "time_utc": "2026-12-09 15:24",
+ "fetched_at": 1796899541,
+ "time_utc": "2026-12-10 10:45",
  "symbols": {
   "BTC": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-09",
-   "last": "2026-12-08",
-   "last_musd": 418.1315
+   "first": "2026-11-10",
+   "last": "2026-12-09",
+   "last_musd": 177.1143
   },
   "ETH": {
    "ok": true,
    "days": 22,
-   "first": "2026-11-09",
-   "last": "2026-12-08",
-   "last_musd": -10.4033
+   "first": "2026-11-10",
+   "last": "2026-12-09",
+   "last_musd": 6.1407
   },
   "SOL": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-09",
-   "last": "2026-12-08",
-   "last_musd": -12.2153
+   "first": "2026-11-10",
+   "last": "2026-12-09",
+   "last_musd": -9.3932
   },
   "XRP": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-09",
-   "last": "2026-12-08",
-   "last_musd": -17.6172
+   "first": "2026-11-10",
+   "last": "2026-12-09",
+   "last_musd": 0.0
   },
   "DOGE": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-09",
-   "last": "2026-12-08",
-   "last_musd": -0.1724
+   "first": "2026-11-10",
+   "last": "2026-12-09",
+   "last_musd": 0.0
   },
   "LINK": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-09",
-   "last": "2026-12-08",
+   "first": "2026-11-10",
+   "last": "2026-12-09",
    "last_musd": 0.0
   },
   "LTC": {
    "ok": true,
    "days": 20,
-   "first": "2026-11-09",
-   "last": "2026-12-08",
+   "first": "2026-11-10",
+   "last": "2026-12-09",
    "last_musd": 0.0
   },
   "HBAR": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-09",
-   "last": "2026-12-08",
+   "first": "2026-11-10",
+   "last": "2026-12-09",
    "last_musd": 0.0
   },
   "AVAX": {
    "ok": true,
    "days": 20,
-   "first": "2026-11-09",
-   "last": "2026-12-08",
+   "first": "2026-11-10",
+   "last": "2026-12-09",
    "last_musd": 0.0
   },
   "DOT": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-09",
-   "last": "2026-12-08",
+   "first": "2026-11-10",
+   "last": "2026-12-09",
    "last_musd": 0.0
   }
  },
