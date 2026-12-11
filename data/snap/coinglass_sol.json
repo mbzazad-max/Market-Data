@@ -1,8 +1,8 @@
 {
- "fetched_at": 1796943851,
+ "fetched_at": 1796947563,
  "id": "snap/coinglass_sol",
  "payload": {
-  "as_of": "2026-12-11T10:04:00+11:00",
+  "as_of": "2026-12-11T11:06:00+11:00",
   "rows": [
    {
     "group": "Snapshot",
@@ -11,82 +11,82 @@
     "note": "Read from coinglass.com/FundingRate/SOL, /LiquidationData and /open-interest/SOL. CoinGlass shows no OI-weighted rate for SOL; both funding rows use its average rate across exchanges. Loaded by load_readings.py (manual run).",
     "num": null,
     "signal": "\u2014",
-    "value": "11 Dec 2026, 10:04 AEDT"
+    "value": "11 Dec 2026, 11:06 AEDT"
    },
    {
     "group": "Funding",
     "id": "funding_oiw",
     "metric": "SOL average funding (8h)",
-    "note": "Slightly positive, near zero; no long crowding.",
-    "num": 0.0007,
-    "signal": "Neutral",
-    "value": "0.0007%"
+    "note": "Negative: shorts are paying longs.",
+    "num": -0.0011,
+    "signal": "Negative",
+    "value": "-0.0011%"
    },
    {
     "group": "Funding",
     "id": "funding_vw",
     "metric": "SOL funding by exchange (8h)",
-    "note": "Binance +0.0085%, OKX +0.0029%, Bybit \u22120.0086%, KuCoin \u22120.0035%, Gate \u22120.0002%, Bitget \u22120.0022%, BingX +0.0089%, MEXC +0.0086%, Bitunix \u22120.0083%, Hyperliquid \u22120.0021% (1h).",
-    "num": 0.0007,
-    "signal": "Neutral",
-    "value": "0.0007%"
+    "note": "Binance +0.0044%, OKX +0.0019%, Bybit \u22120.0166%, KuCoin \u22120.0059%, Gate \u22120.0026%, Bitget \u22120.0043%, BingX +0.0048%, MEXC +0.0045%, Bitunix \u22120.0052%, Hyperliquid \u22120.0020% (1h).",
+    "num": -0.0011,
+    "signal": "Negative",
+    "value": "-0.0011%"
    },
    {
     "group": "Open interest",
     "id": "oi_total",
     "metric": "SOL futures open interest",
-    "note": "1h \u22120.77%, 4h \u22121.10%, 24h +6.37%; OI/24h volume 1.38. Binance 12.43M SOL (24h +5.27%), Bybit 5.62M SOL (+14.14%), CME 4.49M SOL (0.00%), OKX 2.95M SOL (+2.66%).",
-    "num": -1.1,
+    "note": "1h +0.24%, 4h \u22120.48%, 24h +6.95%; OI/24h volume 1.39. Binance 12.49M SOL (24h +5.69%), Bybit 5.67M SOL (+15.85%), CME 4.49M SOL (0.00%), OKX 2.99M SOL (+5.33%).",
+    "num": -0.48,
     "num_note": "4h OI change, %",
-    "oi_chg_1h": -0.77,
-    "oi_chg_24h": 6.37,
+    "oi_chg_1h": 0.24,
+    "oi_chg_24h": 6.95,
     "oi_usd": 3250000000.0,
-    "signal": "Falling",
-    "value": "55.79M SOL ($3.25B)"
+    "signal": "Flat",
+    "value": "55.96M SOL ($3.25B)"
    },
    {
     "group": "Liquidations",
     "id": "liq_btc_24h",
-    "long_1h": 3820000.0,
-    "long_24h": 10470000.0,
-    "long_4h": 4550000.0,
+    "long_1h": 7330.0,
+    "long_24h": 10480000.0,
+    "long_4h": 4560000.0,
     "metric": "SOL liquidations, 24h",
-    "note": "Longs $10.47M vs shorts $1.13M; last 4h longs $4.55M vs shorts $69.44K, last hour $3.82M vs $18.54K; 12h longs $6.61M vs shorts $969.24K; SOL $58.01, \u22126.68% on the day.",
-    "num": 0.0974,
-    "price": 58.01,
-    "price_chg_24h": -6.68,
-    "short_1h": 18540.0,
-    "short_24h": 1130000.0,
-    "short_4h": 69440.0,
+    "note": "Longs $10.48M vs shorts $1.09M; last 4h longs $4.56M vs shorts $35.46K, last hour $7.33K vs $11.52K; 12h longs $6.63M vs shorts $943.37K; SOL $57.92, \u22126.92% on the day.",
+    "num": 0.0942,
+    "price": 57.92,
+    "price_chg_24h": -6.92,
+    "short_1h": 11520.0,
+    "short_24h": 1090000.0,
+    "short_4h": 35460.0,
     "signal": "Longs flushed",
-    "value": "$11.60M (90.3% longs)"
+    "value": "$11.57M (90.6% longs)"
    },
    {
     "group": "Liquidations",
     "id": "liq_mkt_24h",
-    "long_1h": 57270000.0,
-    "long_24h": 318340000.0,
-    "long_4h": 75230000.0,
-    "long_ratio": 47.73,
+    "long_1h": 7510000.0,
+    "long_24h": 325310000.0,
+    "long_4h": 80620000.0,
+    "long_ratio": 47.7,
     "metric": "All-market liquidations, 24h",
-    "note": "92,239 traders liquidated; longs $318.34M vs shorts $88.73M (4h: longs $75.23M vs shorts $6.04M; 1h: $57.27M vs $1.87M; 12h: longs $167.16M vs shorts $64.66M); market-wide OI $90.45B (\u22125.74% 24h); long/short 47.73/52.27. Largest order: $7.26M BTC-USDT-SWAP long on OKX.",
-    "num": 0.218,
-    "oi_chg_24h": -5.74,
-    "oi_usd": 90452977283.0,
-    "short_1h": 1870000.0,
-    "short_24h": 88730000.0,
-    "short_4h": 6040000.0,
+    "note": "92,838 traders liquidated; longs $325.31M vs shorts $87.41M (4h: longs $80.62M vs shorts $5.68M; 1h: $7.51M vs $2.30M; 12h: longs $173.74M vs shorts $55.69M); market-wide OI $90.60B (\u22125.57% 24h); long/short 47.70/52.30. Largest order: $7.26M BTC-USDT-SWAP long on OKX.",
+    "num": 0.2118,
+    "oi_chg_24h": -5.57,
+    "oi_usd": 90603061741.0,
+    "short_1h": 2300000.0,
+    "short_24h": 87410000.0,
+    "short_4h": 5680000.0,
     "signal": "Longs flushed",
-    "value": "$407.07M (78.2% longs)"
+    "value": "$412.72M (78.8% longs)"
    },
    {
     "group": "Read",
     "id": "read",
     "metric": "What it means",
-    "note": "SOL is down 6.68% on the day at about $58.01. Most of the day's SOL liquidations were longs (90%), and $3.82M of longs went in the last hour, so a long flush is happening now. Open interest is down 1.1% over 4h and 6.4% higher on the day, with funding neutral. For spot buyers: leverage is being cleared out, but the flush is still in progress; waiting for a 4H close that holds support would be safer.",
+    "note": "SOL is down 6.92% on the day at about $57.92. Most of the day's SOL liquidations were longs (91%). Open interest is down 0.5% over 4h and 7.0% higher on the day, with funding negative. For spot buyers: no forced selling is under way right now; the derivatives side is not pushing price either way.",
     "num": null,
-    "signal": "Flushing",
-    "value": "Long flush under way"
+    "signal": "Calm",
+    "value": "No forced selling"
    }
   ]
  }
