@@ -1,75 +1,75 @@
 {
- "fetched_at": 1796922802,
- "time_utc": "2026-12-10 17:13",
+ "fetched_at": 1796989582,
+ "time_utc": "2026-12-11 11:46",
  "symbols": {
   "BTC": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-10",
-   "last": "2026-12-09",
-   "last_musd": 177.1143
+   "first": "2026-11-11",
+   "last": "2026-12-10",
+   "last_musd": -41.0516
   },
   "ETH": {
    "ok": true,
    "days": 22,
-   "first": "2026-11-10",
-   "last": "2026-12-09",
-   "last_musd": 6.1407
+   "first": "2026-11-11",
+   "last": "2026-12-10",
+   "last_musd": 19.0449
   },
   "SOL": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-10",
-   "last": "2026-12-09",
-   "last_musd": -9.3932
+   "first": "2026-11-11",
+   "last": "2026-12-10",
+   "last_musd": 6.7985
   },
   "XRP": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-10",
-   "last": "2026-12-09",
+   "first": "2026-11-11",
+   "last": "2026-12-10",
    "last_musd": 0.0
   },
   "DOGE": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-10",
-   "last": "2026-12-09",
+   "first": "2026-11-11",
+   "last": "2026-12-10",
    "last_musd": 0.0
   },
   "LINK": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-10",
-   "last": "2026-12-09",
-   "last_musd": 0.0
+   "first": "2026-11-11",
+   "last": "2026-12-10",
+   "last_musd": -0.5134
   },
   "LTC": {
    "ok": true,
    "days": 20,
-   "first": "2026-11-10",
-   "last": "2026-12-09",
+   "first": "2026-11-11",
+   "last": "2026-12-10",
    "last_musd": 0.0
   },
   "HBAR": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-10",
-   "last": "2026-12-09",
+   "first": "2026-11-11",
+   "last": "2026-12-10",
    "last_musd": 0.0
   },
   "AVAX": {
    "ok": true,
    "days": 20,
-   "first": "2026-11-10",
-   "last": "2026-12-09",
+   "first": "2026-11-11",
+   "last": "2026-12-10",
    "last_musd": 0.0
   },
   "DOT": {
    "ok": true,
    "days": 21,
-   "first": "2026-11-10",
-   "last": "2026-12-09",
+   "first": "2026-11-11",
+   "last": "2026-12-10",
    "last_musd": 0.0
   }
  },
