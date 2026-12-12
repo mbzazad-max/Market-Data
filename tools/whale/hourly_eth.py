@@ -115,7 +115,18 @@ lab = {r["address"].lower(): r for r in read_csv(P("labels.csv"))}
 EXK = {"exchange", "etf", "custody"}
 ex = {a: r for a, r in lab.items() if r["kind"] in EXK}
 first = not os.path.exists(P("seen.json"))
-start = now - dt.timedelta(hours=26 if first else 2)
+# Same gap-closing window as hourly.py: from the last run's newest block minus 1 h, at least 2 h, at most 26 h.
+lo, hi = now - dt.timedelta(hours=26), now - dt.timedelta(hours=2)
+force = os.environ.get("HOURLY_SINCE", "").strip()
+got = state.get("eth_covered_to") or state.get("eth_newest_block")
+if first:
+    start = lo
+elif force:
+    start = max(lo, dt.datetime.fromisoformat(force.replace("Z", "+00:00")))
+elif got:
+    start = max(lo, min(hi, dt.datetime.fromisoformat(got.replace("Z", "+00:00")) - dt.timedelta(hours=1)))
+else:
+    start = hi
 sql = f"""
 SELECT `hash` AS h, block_timestamp AS ts, LOWER(from_address) AS f, LOWER(to_address) AS t, value / 1e18 AS eth
 FROM `{DS}`

@@ -24,6 +24,10 @@ on:
         type: choice
         options: [hourly, daily, weekly, dailyback, recent, full, retier, usage, probe, probe_eth, eth_balances]
         default: weekly
+      since:
+        description: 'hourly only: backfill from this UTC time (e.g. 2026-12-11T15:00:00Z, max 26 h back). Empty = from the last run'
+        type: string
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -45,6 +49,7 @@ jobs:
         env:
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
           ETHERSCAN_API_KEY: ${{ secrets.ETHERSCAN_API_KEY }}
+          HOURLY_SINCE: ${{ inputs.since }}
         shell: bash
         run: |
           mode="${{ inputs.mode }}"

@@ -1,6 +1,6 @@
 """Hourly whale feed, exchange flows and Binance taker volume.
 
-Runs every hour (whale.yml mode=hourly). One BigQuery query over the last 2 hours of Bitcoin transactions
+Runs every hour (whale.yml mode=hourly). One BigQuery query from the newest block of the last run (min 2 h, max 26 h)
 (about 0.08 GB) keeps:
   - every transaction that moves 100+ BTC (the whale feed), and
   - every transaction touching a labelled exchange wallet (the exchange netflow, any size).
@@ -148,21 +148,48 @@ for r in read_csv("balances.csv"):
         idle[r["address"]] = r["last_active"]
 
 first = not os.path.exists(P("seen.json"))
-start = now - dt.timedelta(hours=26 if first else 2)          # first run backfills a full day for the 24H netflow
-m0 = (start.date().replace(day=1)).isoformat()
-sql = f"""
+# Window: from where the last run got to (newest block seen, minus 1 h for late blocks), at least 2 h, at most 26 h.
+# GitHub sometimes skips scheduled runs for many hours; this closes the gap on the next run instead of losing it.
+# HOURLY_SINCE (ISO time, from the workflow input) forces an earlier start for a one-off backfill.
+# Overlaps are safe: transactions are de-duplicated by hash (seen.json keeps 48 h).
+def window_start():
+    lo, hi = now - dt.timedelta(hours=26), now - dt.timedelta(hours=2)
+    if first:
+        return lo
+    force = os.environ.get("HOURLY_SINCE", "").strip()
+    if force:
+        return max(lo, dt.datetime.fromisoformat(force.replace("Z", "+00:00")))
+    got = state.get("covered_to") or state.get("newest_block")
+    if not got:
+        return hi
+    return max(lo, min(hi, dt.datetime.fromisoformat(got.replace("Z", "+00:00")) - dt.timedelta(hours=1)))
+
+
+def build_sql(start):
+    m0 = (start.date().replace(day=1)).isoformat()
+    return f"""
 SELECT `hash` AS h, block_timestamp AS ts, block_number AS bn,
   ARRAY(SELECT AS STRUCT i.addresses[SAFE_OFFSET(0)] AS a, i.value / 1e8 AS v FROM UNNEST(inputs) i) AS ins,
   ARRAY(SELECT AS STRUCT o.addresses[SAFE_OFFSET(0)] AS a, o.value / 1e8 AS v FROM UNNEST(outputs) o) AS outs
 FROM `{DS}`
 WHERE block_timestamp_month >= DATE '{m0}' AND block_timestamp >= TIMESTAMP '{iso(start)}'"""
+
+
+start = window_start()
+sql = build_sql(start)
 # The exchange-wallet filter runs here, not in SQL: with ~200k follow labels the address list sent as a query
 # parameter outgrew BigQuery's request size limit (HTTP 413). Bytes scanned are the same either way, since
 # inputs/outputs were already read for the EXISTS checks; only the downloaded result is bigger.
 cfg = bigquery.QueryJobConfig()
 dry = bq.query(sql, job_config=bigquery.QueryJobConfig(dry_run=True, use_query_cache=False))
 gb = dry.total_bytes_processed / 1e9
-print(f"query will scan {gb:.3f} GB (run cap {RUN_CAP_GB})")
+print(f"window from {iso(start)} ({(now - start).total_seconds() / 3600:.1f} h); query will scan {gb:.3f} GB (run cap {RUN_CAP_GB})")
+if gb > RUN_CAP_GB and now - start > dt.timedelta(hours=2):
+    print(f"::warning::Backfill window over the run cap; falling back to the last 2 hours")
+    start = now - dt.timedelta(hours=2)
+    sql = build_sql(start)
+    gb = bq.query(sql, job_config=bigquery.QueryJobConfig(dry_run=True, use_query_cache=False)).total_bytes_processed / 1e9
+    print(f"query will scan {gb:.3f} GB")
 if gb > RUN_CAP_GB:
     sys.exit(f"Refusing: {gb:.2f} GB is over the {RUN_CAP_GB} GB run cap")
 job = bq.query(sql, job_config=cfg)
@@ -314,6 +341,7 @@ with open(P("flows_hourly.csv"), "w", newline="") as f:
         r = hourly[k]
         w.writerow([k] + [round(float(r[c]), 4) for c in ("ex_in", "ex_out", "ex_net", "whale_to_ex", "whale_from_ex")])
 state.update(hourly_run=iso(now), hourly_gb=round(billed, 4), newest_block=iso(newest) if newest else state.get("newest_block"),
+             covered_to=iso(newest) if newest else state.get("covered_to"), hourly_from=iso(start),
              exchange_wallets=len(ex), follow_labels=len(keep))
 json.dump(state, open(P("state.json"), "w"), indent=1)
 print(f"hourly: {len(txs)} txs, {new_feed} new 100+ BTC transfers, billed {billed:.3f} GB, month {state['month_gb']:.1f} GB")
