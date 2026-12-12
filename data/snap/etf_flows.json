@@ -1,8 +1,8 @@
 {
- "fetched_at": 1797014243,
+ "fetched_at": 1797058275,
  "id": "snap/etf_flows",
  "payload": {
-  "as_of": "2026-12-11T18:37:23Z",
+  "as_of": "2026-12-12T06:51:15Z",
   "assets": {
    "AVAX": {
     "days": [
@@ -121,9 +121,13 @@
      [
       "2026-12-10",
       0.0
+     ],
+     [
+      "2026-12-11",
+      0.0
      ]
     ],
-    "net_assets_musd": 31.48,
+    "net_assets_musd": 31.18,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "BTC": {
@@ -3119,9 +3123,13 @@
      [
       "2026-12-10",
       -41.0516
+     ],
+     [
+      "2026-12-11",
+      -197.1855
      ]
     ],
-    "net_assets_musd": 55758.47,
+    "net_assets_musd": 54512.03,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "DOGE": {
@@ -3245,9 +3253,13 @@
      [
       "2026-12-10",
       0.0
+     ],
+     [
+      "2026-12-11",
+      0.0
      ]
     ],
-    "net_assets_musd": 7.3,
+    "net_assets_musd": 7.21,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "DOT": {
@@ -3371,9 +3383,13 @@
      [
       "2026-12-10",
       0.0
+     ],
+     [
+      "2026-12-11",
+      0.0
      ]
     ],
-    "net_assets_musd": 5.36,
+    "net_assets_musd": 5.37,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "ETH": {
@@ -3609,9 +3625,13 @@
      [
       "2026-12-10",
       19.0449
+     ],
+     [
+      "2026-12-11",
+      -3.0018
      ]
     ],
-    "net_assets_musd": 7308.51,
+    "net_assets_musd": 7153.83,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "HBAR": {
@@ -3735,9 +3755,13 @@
      [
       "2026-12-10",
       0.0
+     ],
+     [
+      "2026-12-11",
+      0.0
      ]
     ],
-    "net_assets_musd": 37.58,
+    "net_assets_musd": 37.09,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "HYPE": {
@@ -3903,9 +3927,13 @@
      [
       "2026-12-10",
       -0.5134
+     ],
+     [
+      "2026-12-11",
+      0.0
      ]
     ],
-    "net_assets_musd": 125.38,
+    "net_assets_musd": 123.22,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "LTC": {
@@ -4025,9 +4053,13 @@
      [
       "2026-12-10",
       0.0
+     ],
+     [
+      "2026-12-11",
+      0.0
      ]
     ],
-    "net_assets_musd": 7.64,
+    "net_assets_musd": 8.14,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "SOL": {
@@ -4151,9 +4183,13 @@
      [
       "2026-12-10",
       6.7985
+     ],
+     [
+      "2026-12-11",
+      0.0
      ]
     ],
-    "net_assets_musd": 821.44,
+    "net_assets_musd": 779.63,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "XRP": {
@@ -4277,9 +4313,13 @@
      [
       "2026-12-10",
       0.0
+     ],
+     [
+      "2026-12-11",
+      0.0
      ]
     ],
-    "net_assets_musd": 857.87,
+    "net_assets_musd": 831.1,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "ZEC": {
