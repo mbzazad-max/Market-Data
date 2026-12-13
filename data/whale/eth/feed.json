@@ -1,5 +1,14 @@
 [
 {
+"h": "0xf136c972590ee341535f9729729bd169fb71e5afb3d982024e1600af0693127a",
+"t": 1797188435,
+"btc": 1376.09,
+"kind": "inflow",
+"from": "Unknown wallet",
+"to": "Kraken",
+"old": false
+},
+{
 "h": "0x188b1da775a5c776576d66485567c42ccbb0b76a30b20bc38db1e4c90bf44937",
 "t": 1797186035,
 "btc": 2997.42,
@@ -6429,78 +6438,6 @@
 "h": "0xc823d2b07f660e62b8aa7c8d4332136d913a1ed7bd1483145f830e9959c6d3a6",
 "t": 1796584955,
 "btc": 1540.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0xf6bcac33f63baf422dd1a1ee2a79a3b50bf1a2126c8aa560f9173214547959de",
-"t": 1796584235,
-"btc": 2722.45,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x8b70b0bf3716b6397087d10cc3e0000baad79077573ac79dda658c4f333092b6",
-"t": 1796583959,
-"btc": 1138.03,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x29a8184cb06954dbbaf90c38c3770fffcf7470822f9923f34ad8f4805f5fc220",
-"t": 1796583875,
-"btc": 1276.78,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x7e337ce31c947fe51a943e6527ccf02a81188904ebecf16ee55d433d6481111b",
-"t": 1796583611,
-"btc": 1224.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x277cef63ab8b48dd07ef7175b4fc3e4991ed6f854ba9bf3a3f62317714ba7e73",
-"t": 1796583491,
-"btc": 1224.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0xec0c511c6455462a56b38524daa6cdc3c2286812fed6e7e2bc54ed50325eec69",
-"t": 1796582207,
-"btc": 2491.54,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0xae138446f65e2972250842a8e70e1178c9045c3b1083bb2b8d6f8648a5bdc68c",
-"t": 1796582135,
-"btc": 2491.54,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x39fbf794f5312bfb6571306aa340a72253a2b0090891cf21dc784ed9b1e7fdb1",
-"t": 1796581703,
-"btc": 2800.0,
 "kind": "whale",
 "from": "Unknown wallet",
 "to": "Unknown wallet",
