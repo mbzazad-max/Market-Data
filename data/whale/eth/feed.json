@@ -1,5 +1,14 @@
 [
 {
+"h": "0x39e72bd2769831578d12d2efa6fcfa5c74677db381eb3906f13c9c935c0110db",
+"t": 1797164831,
+"btc": 3000.0,
+"kind": "outflow",
+"from": "Bybit",
+"to": "Unknown wallet",
+"old": false
+},
+{
 "h": "0xd7776b0fd168a8afc78b0e9d815dc6f061658107f4fd2d520fb3422460fd126c",
 "t": 1797162371,
 "btc": 1213.0,
@@ -6564,105 +6573,6 @@
 "h": "0x45564efec9477929f3635f2e814bf0fea94e3a94256ad2c5f7b3c7a28dc53e30",
 "t": 1796563283,
 "btc": 1809.34,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0xfba41da9616e0619225c3048c686a8829caaf10b15b3fa0623c80b29dc9383b8",
-"t": 1796563199,
-"btc": 1057.35,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x06173262f2cc8b0853f81d44cf2724d179484151775d78ebc4a95b0225ccd61e",
-"t": 1796563199,
-"btc": 9979.58,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0xad93d19c13f470340344d59bbf2391f0512919ccb3031d27eed027359bbd4454",
-"t": 1796562635,
-"btc": 1500.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x4232738d41b02573d353d1f0572b8f61b3fa1163eb9f6a643fe5f07fdc90cea9",
-"t": 1796562419,
-"btc": 1500.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x70c6c5d542c238dfb2bbd77812cdb16eea6f9f273a2a0c44af3a2b5a717d5e73",
-"t": 1796562071,
-"btc": 1500.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x8841e8580d96d29283884c36a8cd5b8846fc7880e41a9741d5679c071ac1e682",
-"t": 1796560703,
-"btc": 1616.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0xde63558602c452b764f661b742d5b1cba5696447409db8ceee9db415e0c94c7a",
-"t": 1796560667,
-"btc": 1616.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0xe0ddf273f2c19bc939f1b2c362d254add4bece3c39e8900786738303ac27fe1a",
-"t": 1796560571,
-"btc": 1981.02,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x3ab7e77b39294817b7cbbeb31f35ed52d19859a0493a345bf71773b7963c9529",
-"t": 1796560475,
-"btc": 1981.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0xb794f07003d35b2276a53b9de1f6dbdeacb49c930aae81a72ab54680e5efe792",
-"t": 1796560295,
-"btc": 2100.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x870e3969f0de10f7c1728f7bbfa18b15c40a71aad1ba6f194f2477d5f906e42e",
-"t": 1796559983,
-"btc": 6532.0,
 "kind": "whale",
 "from": "Unknown wallet",
 "to": "Unknown wallet",
