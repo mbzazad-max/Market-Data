@@ -209,8 +209,9 @@ SNAPCFG = json.loads((ROOT / 'series.json').read_text()).get('snapshots', {})
 for sid, m in sorted(SNAP.items()):
     c = SNAPCFG.get(sid, {})
     age_h = (NOW - m['fetched_at']) / 3600 if m.get('fetched_at') else None
-    if c.get('task') == 'sosovalue':
-        # loaded by Market-Data's own SoSoValue workflow (22:40 / 02:40 UTC), not by the 11:30 tasks: use its max age
+    if 'sosovalue' in (c.get('task') or ''):
+        # loaded by Market-Data's own SoSoValue workflow (22:40 / 02:40 UTC), alone or as well as the 11:30 readings
+        # (etf_flows: task "readings + sosovalue"): use its max age, not the 11:30 rule
         if age_h is None or age_h > c.get('max_age_h', 30):
             stale_reads.append('%s (%s h old, over its %s h limit; SoSoValue workflow)' % (sid, int(age_h) if age_h is not None else '?', c.get('max_age_h', 30)))
         continue
