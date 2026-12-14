@@ -1,19 +1,19 @@
 {
- "fetched_at": 1797225358,
+ "fetched_at": 1797226530,
  "id": "snap/cmc_global",
  "payload": {
   "dominance": {
    "btc": {
     "current": "+55.18%",
     "history": {
-     "last_month": "+59.49%",
-     "last_week": "+55.23%",
-     "yesterday": "+55.64%"
+     "last_month": "+59.43%",
+     "last_week": "+55.18%",
+     "yesterday": "+55.65%"
     },
     "yearly": {
      "max": {
       "timestamp": "5 May 2026 12:00 AM UTC+0",
-      "value": "+60.68%"
+      "value": "+60.71%"
      },
      "min": {
       "timestamp": "6 December 2026 12:00 AM UTC+0",
@@ -25,8 +25,8 @@
     "current": "+10.45%",
     "history": {
      "last_month": "+10.24%",
-     "last_week": "+10.47%",
-     "yesterday": "+10.39%"
+     "last_week": "+10.45%",
+     "yesterday": "+10.38%"
     },
     "yearly": {
      "max": {
@@ -35,15 +35,15 @@
      },
      "min": {
       "timestamp": "6 June 2026 12:00 AM UTC+0",
-      "value": "+8.93%"
+      "value": "+8.99%"
      }
     }
    },
    "others": {
     "current": "+34.37%",
     "history": {
-     "last_month": "+30.26%",
-     "last_week": "+34.30%",
+     "last_month": "+30.33%",
+     "last_week": "+34.37%",
      "yesterday": "+33.97%"
     },
     "yearly": {
@@ -52,8 +52,8 @@
       "value": "+35.54%"
      },
      "min": {
-      "timestamp": "16 January 2026 12:00 AM UTC+0",
-      "value": "+28.55%"
+      "timestamp": "5 May 2026 12:00 AM UTC+0",
+      "value": "+28.54%"
      }
     }
    }
@@ -63,16 +63,16 @@
    "volume24h": {
     "derivatives": {
      "total": {
-      "current": "379.10 B",
+      "current": "377.26 B",
       "percent_change": {
-       "24h": "+26.33%"
+       "24h": "+25.78%"
       }
      }
     },
     "total": {
-     "current": "41.82 B",
+     "current": "41.53 B",
      "percent_change": {
-      "24h": "+18.16%"
+      "24h": "+14.99%"
      }
     }
    }
@@ -82,8 +82,8 @@
     "current": "1.72 T",
     "percent_change": {
      "24h": "-1.49%",
-     "30d": "-24.05%",
-     "7d": "-1.07%"
+     "30d": "-23.81%",
+     "7d": "-0.70%"
     },
     "yearly": {
      "max": {
