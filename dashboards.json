@@ -295,6 +295,32 @@
       "uses": [
         "binance/BTCUSDT/"
       ]
+    },
+    {
+      "repo": "mbzazad-max/sma-status",
+      "workflow": "build.yml",
+      "site": "https://dashboards.mbzazad.workers.dev/sma-status/",
+      "uses": [
+        "binance/",
+        "tv/CRYPTOCAP_TOTAL/",
+        "tv/CRYPTOCAP_TOTALES/",
+        "tv/CRYPTOCAP_TOTAL2ES/",
+        "tv/CRYPTOCAP_TOTAL3ES/",
+        "tv/CRYPTOCAP_OTHERS/",
+        "tv/CRYPTOCAP_BTC/",
+        "tv/CRYPTOCAP_BTC.D/",
+        "tv/CRYPTOCAP_USDT.D/",
+        "tv/CRYPTOCAP_USDC.D/",
+        "tv/CRYPTOCAP_STABLE.C/",
+        "tv/CRYPTOCAP_MEME.C/",
+        "tv/SP_SPX/",
+        "tv/TVC_GOLD/",
+        "tv/TVC_SILVER/",
+        "tv/TVC_DXY/",
+        "tv/TVC_US10Y/",
+        "tv/TVC_US02Y/",
+        "tv/FRED_DFII10/"
+      ]
     }
   ]
 }
