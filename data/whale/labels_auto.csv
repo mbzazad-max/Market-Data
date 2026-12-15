@@ -158,6 +158,7 @@ address,entity,kind
 3PsDCizUqXJZiv6H9PwyiGGQh6Bg5DQtLT,"auto: 121 deposits, 60 active days in 90 days",exchange
 3Q2EJiHA1Mk45uK1sL3Vhs4BK8ZJNGTBjM,"auto: 20 deposits, 32 active days in 90 days",exchange
 3QDwtideKsaeni9YJxNnQCGb89YHMD9DJZ,"auto: 55 deposits, 60 active days in 90 days",exchange
+3QQQftBYbBoKADrovaeveX4Gs6H6MMu6u3,linked by shared spending: Exchange (unnamed),exchange
 3QfSehejnMBB5AoHH6ADPTh8xB8748BnrJ,"auto: 84 deposits, 84 active days in 90 days",exchange
 bc1p206dsc5p78leze9f2rkzq4460gpu0vjcqgsfn4j8wl9rplutglrq3pvqzw,"auto: 13 deposits, 23 active days in 90 days",exchange
 bc1p2ws3jd3krrplhs2r8z7pfv8dyydy2mh0y0ejqj4eesqv4cx4c6xq6x5yjg,"auto: 706 deposits, 84 active days in 90 days",exchange
@@ -325,6 +326,7 @@ bc1qk4gxsxtqsul8f20hujchyy3veu74zl2q56827t,"auto: 75 deposits, 47 active days in
 bc1qkf7lfmjfhv9pzv5f6ylvqcapkfewnakr6ca4gv,"auto: 537 deposits, 82 active days in 90 days",exchange
 bc1qkfe0vxyzc9lgzd42jdm5k34tlrfa3jt9yaweulh5tlehz3m8lspsz2fg9d,"auto: 134 deposits, 62 active days in 90 days",exchange
 bc1qkgvgqxdfhwxmce8ajupx46qnf23znstt0qnqxp,"auto: 70 deposits, 70 active days in 90 days",exchange
+bc1qknztumthz2egxau34mpffau0mfhvq3kpu05qzg,linked by shared spending: Exchange (unnamed),exchange
 bc1qkqz6u2quzu94xd9wm4wmugpuxkfmm5xtccmzjk,"auto: 64 deposits, 48 active days in 90 days",exchange
 bc1qkrentamq7rl6j6jfn2z46y3krd3pn0kr5dt3e8,"auto: 86 deposits, 42 active days in 90 days",exchange
 bc1qkzmjlqxwv6uvdeaphw76cmpnv39japg3qpjyau,"auto: 27 deposits, 20 active days in 90 days",exchange
