@@ -1,6 +1,6 @@
 {
  "errors_last_import": [],
- "generated_at": 1797305101,
+ "generated_at": 1797306830,
  "series": {
   "binance/AAVEUSDT/1D": {
    "added_last_import": 1,
@@ -1923,6 +1923,23 @@
    "symbol": "COINBASE:BTCUSD",
    "tf": "4H"
   },
+  "tv/CRYPTOCAP_BTC.D/1D": {
+   "added_last_import": 4378,
+   "checked_at": 1797305859,
+   "fetched_at": 1797305859,
+   "first_open": 1418774400,
+   "forming_dropped_last_import": 0,
+   "gaps": null,
+   "imported_at": 1797306830,
+   "last_close": 1797292800,
+   "last_open": 1797206400,
+   "period_s": 86400,
+   "revised_last_import": 0,
+   "rows": 4378,
+   "source": "tv",
+   "symbol": "CRYPTOCAP:BTC.D",
+   "tf": "1D"
+  },
   "tv/CRYPTOCAP_BTC.D/1H": {
    "added_last_import": 24,
    "checked_at": 1797293819,
@@ -1956,6 +1973,23 @@
    "source": "tv",
    "symbol": "CRYPTOCAP:BTC.D",
    "tf": "4H"
+  },
+  "tv/CRYPTOCAP_BTC/1D": {
+   "added_last_import": 4611,
+   "checked_at": 1797305859,
+   "fetched_at": 1797305859,
+   "first_open": 1396310400,
+   "forming_dropped_last_import": 0,
+   "gaps": null,
+   "imported_at": 1797306830,
+   "last_close": 1797292800,
+   "last_open": 1797206400,
+   "period_s": 86400,
+   "revised_last_import": 0,
+   "rows": 4611,
+   "source": "tv",
+   "symbol": "CRYPTOCAP:BTC",
+   "tf": "1D"
   },
   "tv/CRYPTOCAP_BTC/1H": {
    "added_last_import": 24,
@@ -2025,6 +2059,23 @@
    "symbol": "CRYPTOCAP:MEME.C",
    "tf": "4H"
   },
+  "tv/CRYPTOCAP_OTHERS/1D": {
+   "added_last_import": 4666,
+   "checked_at": 1797305859,
+   "fetched_at": 1797305859,
+   "first_open": 1393632000,
+   "forming_dropped_last_import": 0,
+   "gaps": null,
+   "imported_at": 1797306830,
+   "last_close": 1797292800,
+   "last_open": 1797206400,
+   "period_s": 86400,
+   "revised_last_import": 0,
+   "rows": 4666,
+   "source": "tv",
+   "symbol": "CRYPTOCAP:OTHERS",
+   "tf": "1D"
+  },
   "tv/CRYPTOCAP_OTHERS/1H": {
    "added_last_import": 24,
    "checked_at": 1797293830,
@@ -2093,6 +2144,23 @@
    "symbol": "CRYPTOCAP:STABLE.C",
    "tf": "4H"
   },
+  "tv/CRYPTOCAP_TOTAL/1D": {
+   "added_last_import": 4669,
+   "checked_at": 1797305859,
+   "fetched_at": 1797305859,
+   "first_open": 1393632000,
+   "forming_dropped_last_import": 0,
+   "gaps": null,
+   "imported_at": 1797306830,
+   "last_close": 1797292800,
+   "last_open": 1797206400,
+   "period_s": 86400,
+   "revised_last_import": 0,
+   "rows": 4669,
+   "source": "tv",
+   "symbol": "CRYPTOCAP:TOTAL",
+   "tf": "1D"
+  },
   "tv/CRYPTOCAP_TOTAL/1H": {
    "added_last_import": 24,
    "checked_at": 1797293775,
@@ -2144,6 +2212,23 @@
    "symbol": "CRYPTOCAP:TOTAL2",
    "tf": "4H"
   },
+  "tv/CRYPTOCAP_TOTAL2ES/1D": {
+   "added_last_import": 4620,
+   "checked_at": 1797305859,
+   "fetched_at": 1797305859,
+   "first_open": 1396310400,
+   "forming_dropped_last_import": 0,
+   "gaps": null,
+   "imported_at": 1797306830,
+   "last_close": 1797292800,
+   "last_open": 1797206400,
+   "period_s": 86400,
+   "revised_last_import": 0,
+   "rows": 4620,
+   "source": "tv",
+   "symbol": "CRYPTOCAP:TOTAL2ES",
+   "tf": "1D"
+  },
   "tv/CRYPTOCAP_TOTAL2ES/1H": {
    "added_last_import": 24,
    "checked_at": 1797293753,
@@ -2178,6 +2263,23 @@
    "symbol": "CRYPTOCAP:TOTAL2ES",
    "tf": "4H"
   },
+  "tv/CRYPTOCAP_TOTAL3ES/1D": {
+   "added_last_import": 4586,
+   "checked_at": 1797305859,
+   "fetched_at": 1797305859,
+   "first_open": 1396310400,
+   "forming_dropped_last_import": 0,
+   "gaps": null,
+   "imported_at": 1797306830,
+   "last_close": 1797292800,
+   "last_open": 1797206400,
+   "period_s": 86400,
+   "revised_last_import": 0,
+   "rows": 4586,
+   "source": "tv",
+   "symbol": "CRYPTOCAP:TOTAL3ES",
+   "tf": "1D"
+  },
   "tv/CRYPTOCAP_TOTAL3ES/1H": {
    "added_last_import": 24,
    "checked_at": 1797293764,
@@ -2211,6 +2313,23 @@
    "source": "tv",
    "symbol": "CRYPTOCAP:TOTAL3ES",
    "tf": "4H"
+  },
+  "tv/CRYPTOCAP_TOTALES/1D": {
+   "added_last_import": 4672,
+   "checked_at": 1797305859,
+   "fetched_at": 1797305859,
+   "first_open": 1393632000,
+   "forming_dropped_last_import": 0,
+   "gaps": null,
+   "imported_at": 1797306830,
+   "last_close": 1797292800,
+   "last_open": 1797206400,
+   "period_s": 86400,
+   "revised_last_import": 0,
+   "rows": 4672,
+   "source": "tv",
+   "symbol": "CRYPTOCAP:TOTALES",
+   "tf": "1D"
   },
   "tv/CRYPTOCAP_TOTALES/1H": {
    "added_last_import": 24,
