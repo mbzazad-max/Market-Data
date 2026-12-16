@@ -1,11 +1,11 @@
 {
- "fetched_at": 1797293444,
+ "fetched_at": 1797379845,
  "id": "snap/tv_econ_us",
  "payload": {
   "result": [
    {
-    "actual": null,
-    "actualRaw": null,
+    "actual": -0.1,
+    "actualRaw": -0.1,
     "category": "prce",
     "country": "US",
     "currency": "USD",
@@ -16,8 +16,8 @@
     "importance": 1,
     "indicator": "PPI Final Demand MM",
     "period": "Nov. 2026",
-    "previous": 0.3,
-    "previousRaw": 0.3,
+    "previous": 0.1,
+    "previousRaw": 0.1,
     "referenceDate": "2026-11-30T00:00:00Z",
     "referencePeriod": "Nov 2026",
     "source": "Bureau of Labour Statistics",
