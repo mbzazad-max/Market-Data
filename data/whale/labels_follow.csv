@@ -8524,7 +8524,7 @@ address,entity,kind,seen,why
 12tGC5rSshAY2HSPWuhj7o4cTgn12CeLuY,follow: Exchange (unnamed),exchange,1796778072,spend
 12tH1mcA5QrXoUk2LFDGtrCrXErQ4bmwq5,follow: Exchange (unnamed),exchange,1797468203,
 12tHWnXsVT8HkwpxwjyL83vT42B1NYZauW,follow: Exchange (unnamed),exchange,1797300651,spend
-12tHvB5y3bpQmS7K9UjnWce6eqX36fwCx6,follow: Exchange (unnamed),exchange,1797484463,change
+12tHvB5y3bpQmS7K9UjnWce6eqX36fwCx6,follow: Exchange (unnamed),exchange,1797485310,change
 12tJRQkereJXnyscLC1hc2UfsZc8aQLiXv,follow: Exchange (unnamed),exchange,1797122520,spend
 12tJeExGiLrLq3nE1Sdpct1wVCP9DpGrB3,follow: Exchange (unnamed),exchange,1796551242,
 12tJi6Ro4cv7NkwgPgoznurZB7LWKjGAmV,follow: Exchange (unnamed),exchange,1797291097,spend
@@ -53851,7 +53851,7 @@ address,entity,kind,seen,why
 17CmotzmxSnR4GbbaDS7g2pSJJwVcYJd3y,follow: Exchange (unnamed),exchange,1797007172,spend
 17CmrHaQno9iJfaBBsz6LyVUsiUFq6qMf4,follow: Exchange (unnamed),exchange,1797443209,
 17CnG27p8AE2f8XBdfFoPNSNn4TM251xoe,follow: Exchange (unnamed),exchange,1797433399,spend
-17Co7Yc5kmyz7gbi1vV8AJxZuFCC8pJCGb,follow: Exchange (unnamed),exchange,1797487906,spend
+17Co7Yc5kmyz7gbi1vV8AJxZuFCC8pJCGb,follow: Exchange (unnamed),exchange,1797485310,spend
 17Cos5LyHxJUXc3MSFnxv68qJspqahPLzU,follow: Exchange (unnamed),exchange,1797466760,spend
 17CoytYgwgahRQDD9eP9XzCmcVVGtaVLK7,follow: Exchange (unnamed),exchange,1797379367,spend
 17CrguUXartYP41aD6vXjQSLqpfuUrmG6h,follow: Exchange (unnamed),exchange,1796648675,spend
@@ -73474,7 +73474,7 @@ address,entity,kind,seen,why
 1ApCZkpQHAymiKY5Bs4xvdcHdx7bS5kuoq,follow: Exchange (unnamed),exchange,1797139818,spend
 1ApCiNngBwnARfjwtcATwMjAUSD16Ho11n,follow: Exchange (unnamed),exchange,1797464351,spend
 1ApDEJhTFP6DtnfZsFsNGPpYXVhHhVwdH3,follow: Exchange (unnamed),exchange,1796833955,spend
-1ApDSNLwLnfFVghHawNcp7SdwjhctyEc7T,follow: Exchange (unnamed),exchange,1797485310,change
+1ApDSNLwLnfFVghHawNcp7SdwjhctyEc7T,follow: Exchange (unnamed),exchange,1797490670,change
 1ApDjk8sS9ceK44NxVVLQjcdzi65YJ9D9P,follow: Exchange (unnamed),exchange,1797235944,
 1ApG97uc1p1oyfA9umUqb599nwC1kj7kSq,follow: Exchange (unnamed),exchange,1797468203,spend
 1ApGazcpFiQhSGhJ7Rh6ppLighKekz7dwt,follow: Exchange (unnamed),exchange,1797348834,spend
@@ -100496,6 +100496,7 @@ address,entity,kind,seen,why
 1Fk4pMZu1Xp52mmsqEvK424DKbcm228ZiF,follow: Exchange (unnamed),exchange,1797459655,
 1Fk54tuEJQ8BPnivoAHXTYRnJUBJAWPfNp,follow: Exchange (unnamed),exchange,1797067296,spend
 1Fk69ZAX8w2udJQZYJg2cWDqPtrTY9m3Wg,follow: Exchange (unnamed),exchange,1797066132,spend
+1Fk7fa3C1k7jz1MbBjjmB4soNF4rLH3gwD,follow: Exchange (unnamed),exchange,1797485673,spend
 1Fk7osBPqveE5iMyv8JKhL3tCbNnVsB9Kk,follow: Exchange (unnamed),exchange,1796942847,spend
 1Fk8xhQHUFX1yucZUn568dG9ARv5hNbCJ4,follow: Exchange (unnamed),exchange,1797468203,spend
 1Fk91AsxeiDqcV2wM9JfQX9uHBRDXFJmRV,follow: Exchange (unnamed),exchange,1797086074,spend
@@ -109081,6 +109082,7 @@ address,entity,kind,seen,why
 1HHV3ayh5KNMMkf7He8XcqBHvkebuu79aU,follow: Exchange (unnamed),exchange,1797475071,
 1HHV9Bxw7XJk72agZDhjo2whgTWuphbM9Q,follow: Exchange (unnamed),exchange,1797102259,spend
 1HHVKm2Qeo7A8Zp5aYPdpmot6rHD1WpwBo,follow: Exchange (unnamed),exchange,1797042499,spend
+1HHVm6ZxotYJmHLAWZsd6tT5EPcWhLcA9h,follow: Exchange (unnamed),exchange,1797486339,spend
 1HHWMFhzxb6fZ5xiWSXZTZPNXwwCL9RYBG,follow: Exchange (unnamed),exchange,1796781198,spend
 1HHWcGFJsnngfU9UCYGLXCcDWj3Jk1q4iq,follow: Exchange (unnamed),exchange,1797036227,spend
 1HHWikeZ7iRMAQ1gNhuW11pqA4paWQp5nb,follow: Exchange (unnamed),exchange,1797403789,spend
@@ -112751,7 +112753,7 @@ address,entity,kind,seen,why
 1Hxkj3Fuog8pABps2DTzw4FQZ9eJagood4,follow: Exchange (unnamed),exchange,1796416696,
 1HxkuXHKz9EtYfN7wmQHs34jvcnQgR5YfF,follow: Exchange (unnamed),exchange,1796634557,spend
 1Hxm3Jmu9qQFRhYtGSRyk7amGfvVwZmh9L,follow: Exchange (unnamed),exchange,1796464582,
-1HxmctUPBnc6AnUUDR8hCuzabQc87ycfNv,follow: Exchange (unnamed),exchange,1797485673,change
+1HxmctUPBnc6AnUUDR8hCuzabQc87ycfNv,follow: Exchange (unnamed),exchange,1797486339,change
 1HxmdhtZNjqAQe652KLgT68RRqFcPyCtmr,follow: Exchange (unnamed),exchange,1797351607,
 1HxncV4x171sWocCt9cwXihkWfuXRoPxxs,follow: Exchange (unnamed),exchange,1797138723,spend
 1Hxp4ABHANK6qdpt1Hd5uZf2ZFQPo28RJH,follow: Exchange (unnamed),exchange,1797396767,spend
@@ -129650,7 +129652,7 @@ address,entity,kind,seen,why
 1M2VUvpHPgu9Q3SxDSY7iCQLEuxxVncSqc,follow: Exchange (unnamed),exchange,1796528753,spend
 1M2Vgfi5hVd9eM59CyCDaXMNCqc4kiK1Ek,follow: Exchange (unnamed),exchange,1797174449,spend
 1M2VuJzN8h9TRWeKYWuC1y7hnbtem6L2r2,follow: Exchange (unnamed),exchange,1797382954,spend
-1M2Wo9vn2tDqiaPhWSSkPjbrSx2y2u75Mv,follow: Exchange (unnamed),exchange,1797490314,change
+1M2Wo9vn2tDqiaPhWSSkPjbrSx2y2u75Mv,follow: Exchange (unnamed),exchange,1797487906,change
 1M2Y26bxcf9Y58YbMCgCLVYBFDJckcj82U,follow: Exchange (unnamed),exchange,1796436924,
 1M2YVBpadUxkKYH2uzFQ5E5i5CPkuDJ8Jd,follow: Exchange (unnamed),exchange,1797362374,spend
 1M2aTm4vYX6FJcSVTZvqXCnU9MYUyK9sQR,follow: Exchange (unnamed),exchange,1797184977,
@@ -156496,7 +156498,7 @@ address,entity,kind,seen,why
 32zEefhiy9UU59y9Aoe9KJnxE4SLRQ46UB,follow: Exchange (unnamed),exchange,1796478485,
 32zHo7UHny4Uvk5d5X9utLe2oJWTXWS7un,follow: Exchange (unnamed),exchange,1797432260,spend
 32zHpsn5itXomYucmJ634hkJXdr81rgetE,follow: Exchange (unnamed),exchange,1797269561,spend
-32zJeUAZDLsc3EPtV8WhTkHNZ4uufFGTJQ,follow: Exchange (unnamed),exchange,1797486339,change
+32zJeUAZDLsc3EPtV8WhTkHNZ4uufFGTJQ,follow: Exchange (unnamed),exchange,1797488998,change
 32zJyL9mKbCWpL7XPKBtnBsCSfuGkYSxcV,follow: Exchange (unnamed),exchange,1796614438,spend
 32zK99muj6YwM19VgQXdLFt3V2Xqq9rPht,follow: Exchange (unnamed),exchange,1797043753,spend
 32zKEj7eCUzDoSvEEhPrqLrtByKNTu2CED,follow: Exchange (unnamed),exchange,1796474178,
@@ -158523,7 +158525,7 @@ address,entity,kind,seen,why
 33V5HdpkGh3Yop1VNqAU2NtJrF84ud5zWt,follow: Exchange (unnamed),exchange,1797459391,
 33V5ZNzecdvFKZDYy13mDKY3hLv5YJv97L,follow: Exchange (unnamed),exchange,1797060017,spend
 33V7F4WidbzfRwRMQrKrKwQdUtXAy9etWA,follow: Exchange (unnamed),exchange,1797453694,spend
-33V8P1FoaKZGuq6b4LuVaP63UB3HMpWR68,follow: Exchange (unnamed),exchange,1797487906,change
+33V8P1FoaKZGuq6b4LuVaP63UB3HMpWR68,follow: Exchange (unnamed),exchange,1797488998,change
 33V8vp2Xi2MJYUGtbs7TbJSuJr3YbAwLyo,follow: Exchange (unnamed),exchange,1797254811,spend
 33V9R9hxVazvPEeafnmvnC17Koc5J1phXM,follow: Exchange (unnamed),exchange,1797042176,spend
 33VAAwtonAiFDiAxWAHVv8jY1a9HXjKxWr,follow: Exchange (unnamed),exchange,1797420652,spend
@@ -176231,7 +176233,7 @@ address,entity,kind,seen,why
 37hCBcmKjNxTcdYJp4HKFBw6cH3WFW2kjm,follow: Exchange (unnamed),exchange,1796443233,
 37hCq4csaLsq8ZWtDrEkvAcAynafcczTk9,follow: Exchange (unnamed),exchange,1796631454,spend
 37hCyUVZsB7vDPUMz3K4MaBVhw74A24zCU,follow: Exchange (unnamed),exchange,1796631454,spend
-37hDUXcvgi9UmPFSmGp96rwuaM4gZUtFrc,follow: Exchange (unnamed),exchange,1797490314,change
+37hDUXcvgi9UmPFSmGp96rwuaM4gZUtFrc,follow: Exchange (unnamed),exchange,1797490670,change
 37hE3hGiHe6P62ZobksKrsoR8F4MfkHUqy,follow: Exchange (unnamed),exchange,1796479286,
 37hFMGtSJgdo5pqoqSEkZJW3ajuHNSFj4Y,follow: Exchange (unnamed),exchange,1797329636,
 37hHs9bmSDyqn5kXr6BVj5UjZ3DXQCBcqz,follow: Exchange (unnamed),exchange,1797150160,spend
@@ -199909,6 +199911,7 @@ address,entity,kind,seen,why
 3DJvQa8R8hV6F2kgyc37V9h1EmiqsEA1YG,follow: Exchange (unnamed),exchange,1797484463,spend
 3DJwXh2dmY6GbUzTTcLifPNR5GU7NaskgK,follow: Exchange (unnamed),exchange,1797278482,spend
 3DJxh2zpYmC21DENua3CcgPxCALZpJ4xQr,follow: Exchange (unnamed),exchange,1796521905,spend
+3DJy8NPq8WTA8E2RPEfKLVxhsSL6aq1Q3S,follow: Exchange (unnamed),exchange,1797485310,change
 3DK1np9LDuyDDvNUSc8vfMj2UVu5vG9Vq3,follow: Exchange (unnamed),exchange,1797260674,spend
 3DK23RDtkvYA6YTVnaJoZfV8f5JqwffxBK,follow: Exchange (unnamed),exchange,1797399354,spend
 3DK23yU7n7WVbhoJmcq2fgfsPp2FGiLdQ1,follow: Exchange (unnamed),exchange,1797452571,spend
@@ -214680,7 +214683,7 @@ address,entity,kind,seen,why
 3GrEGtrwKmfgG5Jg8WSigjc7Z6wBYqDXTc,follow: Exchange (unnamed),exchange,1796490288,
 3GrF49UY5tjPJ8rCug8d5zxBTe2dEFZr3z,follow: Exchange (unnamed),exchange,1796494512,
 3GrFNe33jEQjXSb4daU9o9vcRqQsyW8BKU,follow: Exchange (unnamed),exchange,1796487761,
-3GrHzzzPEn6YVJNUrcoHHTQiD4aaMJffhB,follow: Exchange (unnamed),exchange,1797483544,change
+3GrHzzzPEn6YVJNUrcoHHTQiD4aaMJffhB,follow: Exchange (unnamed),exchange,1797485310,change
 3GrK9PhuzqqD36xAHJSXtdVsnctL3dzoi7,follow: Exchange (unnamed),exchange,1797277727,spend
 3GrKTRpQMJg765x78EZqbUuCmfLeSC9pme,follow: Exchange (unnamed),exchange,1796499409,
 3GrKXEtx5mFiyztANLU45BaxKw2UrCiqAR,follow: Exchange (unnamed),exchange,1797187469,spend
@@ -221136,6 +221139,7 @@ address,entity,kind,seen,why
 3JPAExt3KMmU6reYcff62m62haX9VAnANG,follow: Exchange (unnamed),exchange,1796552911,spend
 3JPAXhn2prUvDANhESEet38cAHAHDawvH6,follow: Exchange (unnamed),exchange,1797490314,spend
 3JPBjG6Bq4Fte9f6e88apWr53ZmkQ6Edk3,follow: Exchange (unnamed),exchange,1797354561,spend
+3JPBrqsZ9ZLVeEUim5AT7MSCjyPcChyS2R,follow: Exchange (unnamed),exchange,1797488998,change
 3JPDNV9oWmSoyJMdZpLsMQdyFf6FRqkRZx,follow: Exchange (unnamed),exchange,1797131481,spend
 3JPDdXJeRKhND1NwpHC1QuN6mYMTKR4Pxf,follow: Exchange (unnamed),exchange,1797300305,spend
 3JPE2jDSjtnfXSeMSZ9gbgqmu7wP6TLFUj,follow: Exchange (unnamed),exchange,1797378257,spend
@@ -249405,6 +249409,7 @@ bc1p0fy6nrjjjm9m7c4xafc4vstcuavhknfdvftuuyh2389ghy25y6tsy8fqdq,follow: Exchange 
 bc1p0fymsmwx3h96uhs57y6d9k5s7x7mwmt6wu7xj9nvg4etpmnesrdsgvxe57,follow: Exchange (unnamed),exchange,1797184298,spend
 bc1p0g0up22e7wvasg263wf46xex2e9erulnezh79la98xfrxynwjufq7ydmyc,follow: Exchange (unnamed),exchange,1797408281,spend
 bc1p0g5jwrwgaslnlgsfee07wpk850m93ylhf8ayud76z92pe26ka6gq3ckjyf,follow: Exchange (unnamed),exchange,1797408281,spend
+bc1p0g9ka82svefxvnu3pvkj0lthnknjez2zj9cdrrnkdt7xrh4uh0asun4m8r,follow: Exchange (unnamed),exchange,1797490314,spend
 bc1p0g9xuedtekzm6djt8wu255qhlqryrr4n8ea0nyfjck5cx6vemg2suhyea8,follow: Exchange (unnamed),exchange,1797260096,spend
 bc1p0gact3xvx04p74ec3zzkzn7x6l775rj50aunu494wn786ljdp5dsrjvngy,follow: Exchange (unnamed),exchange,1797466246,spend
 bc1p0gcagqqfqt9pcdntfnj5nj8l77uvk9cuz4eyjqemhw09d423lfdqx684ua,follow: Exchange (unnamed),exchange,1796485148,
@@ -249662,7 +249667,7 @@ bc1p24hhpr2qgvhj0hsq3cavg35xzg8vresg0gsfkc6pdj7crvwet8sq8dhqgf,follow: Exchange 
 bc1p24j3ygkttwljpyz8wzjf5t2x956tku7hhq2ktuuyqf8qk2pd0dkqnr8eft,follow: Exchange (unnamed),exchange,1797224008,spend
 bc1p24lj38ej9yde2vjcdsj5sy6nv42s57w7nepzh5llwaul2qkfk8msfy56cy,follow: Exchange (unnamed),exchange,1797343967,spend
 bc1p24m5h9em6c85efq3r0tnpfswzvfthswlcrn9h4wrspn4sqle7j3sya44fv,follow: Exchange (unnamed),exchange,1797471351,change
-bc1p24ng3d9d3ty0hzngrm0e8s4557yquwj6jc95nz73a53m7y33y25sjydstu,follow: Exchange (unnamed),exchange,1797490314,spend
+bc1p24ng3d9d3ty0hzngrm0e8s4557yquwj6jc95nz73a53m7y33y25sjydstu,follow: Exchange (unnamed),exchange,1797485310,spend
 bc1p24qczp3my2f7cufkv5edtx8sednmkn3y6nwgge85e9skt98rye6s786xau,follow: Exchange (unnamed),exchange,1797326785,
 bc1p24s2mcemhw3man8sa43w02jygp7uxnxdx32qvwjf4yun4u94m2mseujzmv,follow: Exchange (unnamed),exchange,1797408281,spend
 bc1p24v4rmgmvh3562qle9537tazp0sn2364zelh9tjdny06xn9szy2qq4st9l,follow: Exchange (unnamed),exchange,1797478108,
@@ -251248,6 +251253,7 @@ bc1p6chcnesxel8ell79axajw9ze4rrqp9xrf6unla7ljh3kj6085kwqpr6uau,follow: Exchange 
 bc1p6chu9z546gjymx7nyracyxf5s5mxenx728u9vx6kgjxjcasltntq8dvr39,follow: Exchange (unnamed),exchange,1797387920,spend
 bc1p6cj2llltx6jdg4c7qwua79selwcq6u5286ym5r555txynqrx5fms6eqxxz,follow: Exchange (unnamed),exchange,1797195531,
 bc1p6cpvv9dpjms4vsmlpz9w0jced9fwx9zy3yu44aemwzjcfj3lk6vsqahl2q,follow: Exchange (unnamed),exchange,1797261417,spend
+bc1p6ctf6n7xmx9w5wwwt4z8gywzu2qptmqm5x83duk27jqyyvg2x6gs4675qt,follow: Exchange (unnamed),exchange,1797486773,spend
 bc1p6cxqln95e86sg25qzahkrdusv3xes725zmmw2vk3j0as2flyhndq4nvj0c,follow: Exchange (unnamed),exchange,1797097597,spend
 bc1p6cxx96lx2g5e2jjzwx0kcr78azq0dnlw6x8vftkca8ealmt8pykssmjq9g,follow: Exchange (unnamed),exchange,1797490314,spend
 bc1p6czzf56znk0627ntplem5kkewsxr7zvv4d94ztltygq978s7fg2szvv0re,follow: Exchange (unnamed),exchange,1797478108,spend
@@ -255280,7 +255286,7 @@ bc1pj4r7825pd277zw2t2uvrpyc7hkj28zfxws2jx5wa0rhr45wjk4nsjgq9ny,follow: Exchange 
 bc1pj4sh8uck7cudmgenc3t5vm5twth3qmagt63xzd2u7v7rggtessyq9mw562,follow: Exchange (unnamed),exchange,1797292870,spend
 bc1pj4yp6rn86m3nuzzfjht098e0dce59752zpexts7k6kdhmc6cxcrqgngjyj,follow: Exchange (unnamed),exchange,1797324864,change
 bc1pj55d5ly9gfanqjmsk05v6npvtfpnp30st7uznh8xd2c9unn8jj9qtnetql,follow: Exchange (unnamed),exchange,1797217230,spend
-bc1pj55n6rrewqw9hzts8pw0r4qu0nlpyw8x9fean2lgy9jr26pnj45s93z8sx,follow: Exchange (unnamed),exchange,1797485310,spend
+bc1pj55n6rrewqw9hzts8pw0r4qu0nlpyw8x9fean2lgy9jr26pnj45s93z8sx,follow: Exchange (unnamed),exchange,1797485673,spend
 bc1pj56awut6zx70zp65fxncw6amuklync7ztfzxh78ckk2ff4rwwudslpaglt,follow: Exchange (unnamed),exchange,1797261417,spend
 bc1pj572ql2x34x99ce70ard30pyeut72l5mmcwef9h6x2lh45ekuhgqds828t,follow: Exchange (unnamed),exchange,1797463790,spend
 bc1pj5768v74n752sa2g8wfg6rhuega33hfgmgm870rn8yca3qn37fzstu8pc7,follow: Exchange (unnamed),exchange,1797431677,spend
@@ -255376,7 +255382,7 @@ bc1pjctf9svk74zqhj8qlgq4kgk8srz2tkcpz6phmny25h0uamg8dscqv9raa5,follow: Exchange 
 bc1pjcudcl4l0yn85ln82lx2xfrrsntka0dge7xyjc3f4wmlfndktw8q9vhh2e,follow: Exchange (unnamed),exchange,1797046644,
 bc1pjcuem5tz63dmqy9dgv72mkaek7rurcpchtym9n93vf4u6560jczs7flxhh,follow: Exchange (unnamed),exchange,1797058097,spend
 bc1pjcuxng7mlq9drq2zp56uantgwjls4a79ejv7m4622mwfvzd27f7sfje36w,follow: Exchange (unnamed),exchange,1797344125,spend
-bc1pjcwz0p9j08x4zxzg7xfqf5qf6dfgm03p2zq6j7mmgqtrl79td6sqz3gyvw,follow: Exchange (unnamed),exchange,1797488998,spend
+bc1pjcwz0p9j08x4zxzg7xfqf5qf6dfgm03p2zq6j7mmgqtrl79td6sqz3gyvw,follow: Exchange (unnamed),exchange,1797486773,spend
 bc1pjd6nrndyn8cgz46jnc2q9m7s2wf3dd3t2zpnrd8yjlcp8qvf98cqpm6g3u,follow: Exchange (unnamed),exchange,1797195531,spend
 bc1pjda0d8k7ylgt3lvjht95l87dk63mkcwz2g0nwfhnkdnu4ff2ga3qtm2mvv,follow: Exchange (unnamed),exchange,1797476816,spend
 bc1pjdcyljjkrwq9hax0n3ge8t8ur6nmuet0l84l9drelksy5h9hk3pq36s2zd,follow: Exchange (unnamed),exchange,1797219781,spend
@@ -257202,6 +257208,7 @@ bc1pp7l96c7k0agl0praet8egfa5e3a6sy5swgz4f37r6vjpejnxdmqq29dlfx,follow: Exchange 
 bc1pp7n8hhujk0vqalj2ss2xs8zadj83ce5m374c20rv994ked36pjrsh44uak,follow: Exchange (unnamed),exchange,1797481733,spend
 bc1pp7vhhjrqp9x0tvhmsdz392p2xdj7tz4ksyzd8f04v6g909klf5zsj62mrm,follow: Exchange (unnamed),exchange,1797076825,spend
 bc1pp7vkx6e62dpks0vv4a4s7h6nfu0nxnxmskl3tyte80dc86gdsf5sfz3g6g,follow: Exchange (unnamed),exchange,1797346255,spend
+bc1pp7w8lngudjkkwsden28cfuxdn8jn7hmyj5r8376k0c9m25yxyywq3xrafw,follow: Exchange (unnamed),exchange,1797486773,spend
 bc1pp7ysyryh84dmczsxa359eyam6cnhtmscl0h2kq5t93nv3la0rvhsreccxd,follow: Exchange (unnamed),exchange,1797053250,spend
 bc1pp80a6enpls2s368hst40cgsn8f72m7dz35suz52g95nspcl5qhrqnx3uga,follow: Exchange (unnamed),exchange,1797324209,change
 bc1pp839wuav6434t8yar9zmhqcwyvew4ur92mvzd8ck6lm9qdd82h4qkl2xt7,follow: Exchange (unnamed),exchange,1797278482,change
@@ -257555,6 +257562,7 @@ bc1pq6wk5l0v5a9jxge0k8f2gcy3gfaana786jsj23y9t0uvadnp8sksp8rj85,follow: Exchange 
 bc1pq6zal5ha5mn2sx2kvl70v95gk3zu4kec0c2ctq8ltdg0ggpclg7ssgmph8,follow: Exchange (unnamed),exchange,1797184298,spend
 bc1pq70ajvzpxkzqrjnp2h7wan7cljeqjrwvqkys74uj763txk8yq2xsn07v07,follow: Exchange (unnamed),exchange,1797148646,spend
 bc1pq72efcm8urcgrhn20gjqhkcqjhlxy65jj4qsh0swc88dtjcw7afq5tjgh4,follow: Exchange (unnamed),exchange,1797337875,spend
+bc1pq72ldvg74vkx4d3x72mgf2wkh0r7dzgvqkz3e28ryz393vzaadeq25dcmf,follow: Exchange (unnamed),exchange,1797485310,spend
 bc1pq793c3uyjcfduu9y25gppav6kalnwfqanc5yt72aa34tfackgcqsvqyle2,follow: Exchange (unnamed),exchange,1796474109,
 bc1pq7dcy034aja7weyhnauq4m9r9h9vq6utgquljzsl6re3yltkuacq2uduj6,follow: Exchange (unnamed),exchange,1796829325,spend
 bc1pq7fzfc9ntap0kscgaddevxguxrttqr2gz2z3a8l72pggf8mw7ygsguqqnj,follow: Exchange (unnamed),exchange,1797479236,change
@@ -257944,6 +257952,7 @@ bc1pr5tq7lhtrtsmr8kjy864j0p28edhm6n792fw4mkuladsxf0r4wcq0xpee7,follow: Exchange 
 bc1pr5w0s82jpkxhrncfamk49aafpw4zj4756usa92qckzmr8njx833sr7ffhg,follow: Exchange (unnamed),exchange,1797226459,spend
 bc1pr5yfm73hdfp35q3rxrdm9752a8mgvt8xv7nrpwtk3smhqypfmypqrgmfrx,follow: Exchange (unnamed),exchange,1797485310,spend
 bc1pr60gmyr9jhgw7jm83t9uuxmdeplz6qdz6wwxx0q3pw9gq5edwzrqstc7h8,follow: Exchange (unnamed),exchange,1797443022,spend
+bc1pr62htgl3g5zpq9edqdvtqh7uvgtwt4q5p623ryun307ch3p50w5see75h9,follow: Exchange (unnamed),exchange,1797490314,spend
 bc1pr65nuh4wsqyz39f5z33zy22dnwctljd4gzac0q85uq8fk63y8jhsx3fdk8,follow: Exchange (unnamed),exchange,1797400569,spend
 bc1pr68t3htsdphvsd0duhym5ckl8hy5a3r0yyq42xng8vyu257atu8q8k84ux,follow: Exchange (unnamed),exchange,1797418675,spend
 bc1pr6a42rjapht9de55rxhqxes76682nvw2czqn7atmz9erc8s7tv9q6mmqnr,follow: Exchange (unnamed),exchange,1797171261,spend
@@ -258373,7 +258382,7 @@ bc1ps8e9c0yln6g5knhsxsg5mqv5gp770nraenj5zmqxd6tj0suvafzsy4cpks,follow: Exchange 
 bc1ps8q6ny3yw4chc2v33cmwzx0tr2jmmssgngrxjwft7af6z4haj0hsm5te5n,follow: Exchange (unnamed),exchange,1796593930,spend
 bc1ps8vzg7c3a4u563jtrkkgzzavr3qwmj0s5mcu0n8zd2rraj02duzqt3x4tl,follow: Exchange (unnamed),exchange,1797126315,spend
 bc1ps8wv8mwzeksg4np85zvq3rtlr0g67ahsakjflfy98mj6n8su7hes6ggq7h,follow: Exchange (unnamed),exchange,1797030212,spend
-bc1ps8xpjfnrd52zsyhnjwvcnwqqsp5c5ec77hxw4ewdvp4pg03k0a4sd84zkq,follow: Exchange (unnamed),exchange,1797488998,spend
+bc1ps8xpjfnrd52zsyhnjwvcnwqqsp5c5ec77hxw4ewdvp4pg03k0a4sd84zkq,follow: Exchange (unnamed),exchange,1797490670,spend
 bc1ps93aq3hkg3x4s2y73s85quk6rdm5fnhtanl2zns7qt7f73u8r9jqgh4hge,follow: Exchange (unnamed),exchange,1797431053,spend
 bc1ps966th2ysk2vfrk6zsjkxx2zpe8e4dp27m295c3awd4p4qsqux5q0e3z6s,follow: Exchange (unnamed),exchange,1796616724,spend
 bc1ps9c4qk9j9384xy9efcws0udn6lcly2jnk585x5d63un6fl47wwqq9983fd,follow: Exchange (unnamed),exchange,1796942568,spend
@@ -258448,6 +258457,7 @@ bc1psftnghzd0cxkfr7u2wy36k2974dj8k0u3w7a7rylgfx9hfpsklls7u0ed9,follow: Exchange 
 bc1psfzl4eq3vzh82fhj7wsjn96dz3arwv4xkvj25mqm0k2wxz5cwfwqlwvdud,follow: Exchange (unnamed),exchange,1797416571,spend
 bc1psge6mksa864ml3sux5em8wup0ut8j8jm94txthjepc5j8sq0tsssp06c7p,follow: Exchange (unnamed),exchange,1797043753,spend
 bc1psgeg4unx9w3tz8q9s7lrcf43tcw3qmrdlnc8plpjj3fkcm8vag2q34d038,follow: Exchange (unnamed),exchange,1797208578,change
+bc1psgff2hvq0vlnm3wqq2sngvnk0zmrh7fmy827n2rcxn3eyjym6caqjk7nww,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1psghqfu9dkhlpyzww2dvgrsyuww5nmqw2k3n9ua4pjsxlew0q3xzsc8np32,follow: Exchange (unnamed),exchange,1796942568,spend
 bc1psghyjy2q24940t26hun73h3rls4et47fvxg73ag2tatvkq5gdlsqk4uvze,follow: Exchange (unnamed),exchange,1796618527,change
 bc1psgl029czt78djfzmrdlh8upkfu8tq506us8sfsrwk42djqkzjqtsaj056g,follow: Exchange (unnamed),exchange,1797431033,spend
@@ -258647,7 +258657,7 @@ bc1psymc6w9qgx39au6586natsf8p5uy7f7cnxjw9k2nwvmgdexywhdsjrdwqs,follow: Exchange 
 bc1psyp02sxchz77wrjs7j95gklzjlk3xzwky2hn00jrvtul2sm8vpqs09yyye,follow: Exchange (unnamed),exchange,1797184298,spend
 bc1psyrpm0f5d308e55mtye6748rqakfwp97000cev4gvgvnpxqpuu7qrvl3zc,follow: Exchange (unnamed),exchange,1797237635,spend
 bc1psyyhnvjce7f794m0sp70th8d2p0ahaj2zxhlufqfjm6nvazj8vcqfz3sd6,follow: Exchange (unnamed),exchange,1797261417,spend
-bc1psz7e5s25ysuqftvs2e0z7mqqzgqaeper99mfun75f5dzsu44zveqa2h7tl,follow: Exchange (unnamed),exchange,1797490314,spend
+bc1psz7e5s25ysuqftvs2e0z7mqqzgqaeper99mfun75f5dzsu44zveqa2h7tl,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1psz7nytj4uqzdwy8z6hxf32upeq7jk7jcuenmxepl52646pe0ftuqr5ukgt,follow: Exchange (unnamed),exchange,1797478108,spend
 bc1psz7z7wx30unh8q0nrz0ggg4tgp4lzzyr5je3szeyls0hjwmpgyqq40gl40,follow: Exchange (unnamed),exchange,1797103601,spend
 bc1psz8wfk67zufc6atrre3u8xzpe0x0p7jj9x9tnuwmtn002a40up6sgpsax6,follow: Exchange (unnamed),exchange,1796629257,spend
@@ -258808,7 +258818,7 @@ bc1ptc554h2ayy9celrrrddyrrnk528ceem9syjsvp06calzuxxxv7xq3d76l8,follow: Exchange 
 bc1ptcgaxwh3439y06ukm0nawm4a3s443pzwu3yfytsj4pj0sz0qhe0sq3cz4g,follow: Exchange (unnamed),exchange,1797142448,spend
 bc1ptch0vgufxqw38m8fpk8rzgdh5f2wuf722gzauqp50uw4pdpmmspqwdaczu,follow: Exchange (unnamed),exchange,1797396244,spend
 bc1ptcm2tt7regx2a6az843u02h7n6rrakp4w5z8t3fsamgs43dlhgxqj4nsep,follow: Exchange (unnamed),exchange,1797164545,spend
-bc1ptcr9fn2ctk5tg0cjne6wwpr5ge5l0etptm4z8rv79pq68j92r4pqznlhhl,follow: Exchange (unnamed),exchange,1797490314,spend
+bc1ptcr9fn2ctk5tg0cjne6wwpr5ge5l0etptm4z8rv79pq68j92r4pqznlhhl,follow: Exchange (unnamed),exchange,1797490670,spend
 bc1ptcs6248drmx4vac6txjxvz4h9alqlvzdrr86p7ww7rcauxcjgq6s3n6stq,follow: Exchange (unnamed),exchange,1797344115,spend
 bc1ptcs64tzhmgt0ads245m5ppuc2a25zwgqcv4hv43s4fus5yufpnksvdpqsd,follow: Exchange (unnamed),exchange,1797237635,spend
 bc1ptd26e2w8zu2mvps9lkxxhr0havqeumnzm65sqyu0yqxunxwrayzse5209w,follow: Exchange (unnamed),exchange,1797245609,change
@@ -260261,7 +260271,7 @@ bc1pxatq7yrzntgcjldpkuerhze9a0mphj0r9uu4399xq7sjgvzu0trqqa4j6d,follow: Exchange 
 bc1pxavf3h2jcdscd8ffychs4mve2przcy6qlr9vp60wctep8vy6q62sazxeqq,follow: Exchange (unnamed),exchange,1796517161,change
 bc1pxc0pt6yjggfnx3hql6ap683sp2tjranf4fz74qa4u2kt9fv2qg8slqu44r,follow: Exchange (unnamed),exchange,1797146760,spend
 bc1pxc4n86hj99xgjeel546ja0ul025l7r2qakrqc8ygafxf89udvwtqudzta6,follow: Exchange (unnamed),exchange,1797432260,spend
-bc1pxcadda68nuzx22a39mqv3w4avxk92at8vau8n3cyfwc49umxj97shzf3rx,follow: Exchange (unnamed),exchange,1797488998,spend
+bc1pxcadda68nuzx22a39mqv3w4avxk92at8vau8n3cyfwc49umxj97shzf3rx,follow: Exchange (unnamed),exchange,1797490314,spend
 bc1pxcde2cnpnlc0sta24kf7m2rgsm35n7df39cf9zj055tgj3cmtacsas8kdn,follow: Exchange (unnamed),exchange,1797434399,spend
 bc1pxcdmfyp9ku8r0zxr94kvl7vwnfulpe0rl5qvapy3euqdfklm2qzsjqckj5,follow: Exchange (unnamed),exchange,1796481741,
 bc1pxceqd4r4zddkqhchjn729rza8ef6tkuqmk6zqf3c5jd3u58dlq7q77s99y,follow: Exchange (unnamed),exchange,1797408281,spend
@@ -260376,7 +260386,7 @@ bc1pxlflqvpjg04as9hgcu9vqw58gvz76thcncss67vuap2x8z9ddfssszqstj,follow: Exchange 
 bc1pxlh72zx47jjtg3gdlp6qrfzpe3hw5jksp5se8jqg7tkhy8ee8snsqduje3,follow: Exchange (unnamed),exchange,1796640996,spend
 bc1pxlp0g0s6c8a3xqwsjh36hr6mll3neastwmg3kshr5v0pqm8nw5dsq7gs25,follow: Exchange (unnamed),exchange,1796464582,
 bc1pxlqnny0ddd4j2qjgjzw5n72kpsn3jh856evqscq3zq29c9k82fhs5rpdyn,follow: Exchange (unnamed),exchange,1797431053,spend
-bc1pxlrp7e9050d3hlyp57y3stmtnjnsl4prke3y227flc809c2vvt7sj687n9,follow: Exchange (unnamed),exchange,1797488998,spend
+bc1pxlrp7e9050d3hlyp57y3stmtnjnsl4prke3y227flc809c2vvt7sj687n9,follow: Exchange (unnamed),exchange,1797490314,spend
 bc1pxlx2fpesdnqrsw732d8ma5kt9zq6pwn6psgqq7q9d4ky7vdjptasder6sf,follow: Exchange (unnamed),exchange,1797175474,spend
 bc1pxlzzevrsdljj6rn49a6wqwch03l09ks5l87h99rk88rcjq270ajsyr5usa,follow: Exchange (unnamed),exchange,1797131481,spend
 bc1pxm0k53k7vcm3xx3qj25pfeqyhl9qsgxjj7jrzntuznxf0s585qdq29qguc,follow: Exchange (unnamed),exchange,1796503899,
@@ -260625,7 +260635,7 @@ bc1py9lhva64f3xq0xl3pfwwfdpsrp9rx3xltpaw2s3gvkhlpf4nmjhsrycea2,follow: Exchange 
 bc1py9nk6h4xk4c2xsajr9tls89ffd0a5u06dzwd5pmaezar8aylzc4sgcgqeq,follow: Exchange (unnamed),exchange,1797128199,spend
 bc1py9pm93n98t0ny4g4qdkyx048vmsr2ys8t09a3dpjf2pz3u73ammsvqnk0l,follow: Exchange (unnamed),exchange,1797448004,spend
 bc1py9pxr92f8ar7pe0a5z909aut62g57wevvjumd733rjkhgzyl9qrqz244f8,follow: Exchange (unnamed),exchange,1797224008,spend
-bc1py9xflh44azqvcnkeartn344zughc8ey2s57njg92lzsqcpgf7s9sykc263,follow: Exchange (unnamed),exchange,1797487906,spend
+bc1py9xflh44azqvcnkeartn344zughc8ey2s57njg92lzsqcpgf7s9sykc263,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1pya3ahplxrgck84h0wccd4j65rhnydh9x8xu2tnmjtalkkk2nhvts7964na,follow: Exchange (unnamed),exchange,1796557222,spend
 bc1pya82rh3qk59ctu4prvz247smpc6v36x8sn24fdl2xhgslyu5psvqdnrvea,follow: Exchange (unnamed),exchange,1797269561,spend
 bc1pya886xta9qjwhl355vc7f9scamf0crf8ah3r47wyymjhcyrv0zyq6nhwer,follow: Exchange (unnamed),exchange,1797129244,
@@ -261193,7 +261203,7 @@ bc1pzv2vu7jm23qzvw3dwj5syc6j6wpjx5xq2jx2jkd228kaxw6q6enqntg8gg,follow: Exchange 
 bc1pzv36tyxl3wj2ajh5gzfdzwslz62h3empn407p45yhaz20yxzlzhqr2gj6r,follow: Exchange (unnamed),exchange,1797388531,spend
 bc1pzv6qd0qkxa5ejltzhhnysz56npezejkqj5ulzdvc6kpdml3w0f2q59zku3,follow: Exchange (unnamed),exchange,1797070272,change
 bc1pzv76y2v7kujnsunfpsqhg6z0rqje5xajyzegxgeszm2wzplr6czqcncg6v,follow: Exchange (unnamed),exchange,1796507112,spend
-bc1pzvdqlncjsz98gz7lm884ms2ce8jjaz0ewtnh0q2s48ftas7lnycq7hykta,follow: Exchange (unnamed),exchange,1797485310,spend
+bc1pzvdqlncjsz98gz7lm884ms2ce8jjaz0ewtnh0q2s48ftas7lnycq7hykta,follow: Exchange (unnamed),exchange,1797485673,spend
 bc1pzvfyq7v9yz735z80wxncts4c3dlw88acr8yl5mswqfqcan0dwh3qhzcnsg,follow: Exchange (unnamed),exchange,1796944661,spend
 bc1pzvgq7e3e0l3c626zdlw2wuz3u2ktr6lvqfwnu2td6q6l3knlpcwqrjalz4,follow: Exchange (unnamed),exchange,1796470937,
 bc1pzvh2zwxrftrddh5ndhq6wfetaz2j46vuuyrtg66mwg6gwyvj88rs6wawxe,follow: Exchange (unnamed),exchange,1797473914,spend
@@ -263934,7 +263944,7 @@ bc1q05ken4lm9xhmn4u4v5xe80qwwscw2q2ny6sqqa,follow: Exchange (unnamed),exchange,1
 bc1q05knvet97ur4pwpa9s0sq7xnytm5u7z3fj99lr,follow: Exchange (unnamed),exchange,1797079407,spend
 bc1q05kpy30cck7qjl95evmdwy9xq2ldj8qrp7ssqg,follow: Exchange (unnamed),exchange,1797061065,spend
 bc1q05krc2pp2ygegth9d52ka2c22csss44jhpvmtj,follow: Exchange (unnamed),exchange,1797252199,spend
-bc1q05kw39nz8wf4vsuag37uvzjgfavvmpjaa2pm7l,follow: Exchange (unnamed),exchange,1797486339,change
+bc1q05kw39nz8wf4vsuag37uvzjgfavvmpjaa2pm7l,follow: Exchange (unnamed),exchange,1797490670,change
 bc1q05kxzhc0mzgwu2qrm4wwd4repdg8jsjlhd2870,follow: Exchange (unnamed),exchange,1797377426,spend
 bc1q05l0yrxnr0un02pf7cs33vkhdjgccqw6v7ve2f,follow: Exchange (unnamed),exchange,1797154753,change
 bc1q05l5dwdlvqk3qdsgdypgjp4jc08yjk6zjrx9rt,follow: Exchange (unnamed),exchange,1797353912,spend
@@ -266573,6 +266583,7 @@ bc1q0a0kczqr9lgp7lq9f6q2vrslkfp8ayvxpf6s8k,follow: Exchange (unnamed),exchange,1
 bc1q0a0m79jeut4dtf9vv0x8zqufglk7cv63kyhjhq,follow: Exchange (unnamed),exchange,1797384335,spend
 bc1q0a0n5wna0cclwvkeg5la26hsllcy3zulwy7p7y,follow: Exchange (unnamed),exchange,1796443148,
 bc1q0a0raq2hgl2tlvw5xqd9m698vppens642mfrss,follow: Exchange (unnamed),exchange,1797378257,spend
+bc1q0a0t2lqjn7emepactnhhtz82ugegwpm099qhsp,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q0a0tpfkyrzkdg25nsjtggjnexqxht2hpk2fj92,follow: Exchange (unnamed),exchange,1797238986,spend
 bc1q0a0v9wpxmj746vcw7pkg6ncpu5x9d4ym4nx8sr,follow: Exchange (unnamed),exchange,1797463790,spend
 bc1q0a0y4lj0y9uf0ygzpdr484gcle9km3qlpmj69n,follow: Exchange (unnamed),exchange,1797453207,spend
@@ -269806,6 +269817,7 @@ bc1q0ght73xhgrey83e0usfu3h6kxr47rsnwevsxme,follow: Exchange (unnamed),exchange,1
 bc1q0ghueafj2yklsyw8hjxn8ntnaqt0ntwjnt5pth,follow: Exchange (unnamed),exchange,1797273101,spend
 bc1q0ghugsrvwckvxtj2kecvxz2pv69etufsdu43ww,follow: Exchange (unnamed),exchange,1797002075,spend
 bc1q0ghusd36vryekqjqqkgd523tt032vnjs3yndszj47nz555mdx56sur7rqy,follow: Exchange (unnamed),exchange,1797157213,spend
+bc1q0gj2dx6hf97ldtgcr2fkc0j6v94duyvpcjpgvr,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q0gj4p6klykec5pz3d2hpw2pd7s6j20y0r0gm5c,follow: Exchange (unnamed),exchange,1797437909,spend
 bc1q0gj5lgc47lmsdzgdz7argj2vyrj7yka7k40emd,follow: Exchange (unnamed),exchange,1796449534,
 bc1q0gj6uqa0ys09a2sgmqaq5y7nsa9dpl2aw474n8,follow: Exchange (unnamed),exchange,1796703416,spend
@@ -273913,6 +273925,7 @@ bc1q0pd6pxsuh4mng2kf9klruu0x7wg4yy4fdw33ds,follow: Exchange (unnamed),exchange,1
 bc1q0pdak8lmw2qe08txjhfuhms8vcrgrzssc6mg92,follow: Exchange (unnamed),exchange,1797471351,spend
 bc1q0pde3lxar6atra64fvmvqnu6kx22q683rmlpy2,follow: Exchange (unnamed),exchange,1797184298,spend
 bc1q0pdf0gekuq2amncj48ujq2ceafeyzz0cg6ff92,follow: Exchange (unnamed),exchange,1797359917,spend
+bc1q0pdf24av8sjhyjdg6uz8wqaakx9c52hs42nea8,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q0pdjrcmuqgexy4dxmk88nx5rqtzf5hud30tpxn,follow: Exchange (unnamed),exchange,1797437474,spend
 bc1q0pdl9c6mkqpdlsycht775c32hc6mgrhsx6gxwj,follow: Exchange (unnamed),exchange,1797141747,spend
 bc1q0pdmrthnvgvv0h8zdaaeeyt2exvvva84j58q2l,follow: Exchange (unnamed),exchange,1797359917,spend
@@ -277027,7 +277040,7 @@ bc1q0uu7qpznjrlum2ve5qqzmvgd5scvqpxey7aaag,follow: Exchange (unnamed),exchange,1
 bc1q0uu9tsmxfzkkpy09uc9krs94fxu5am6tuesk99,follow: Exchange (unnamed),exchange,1797414365,spend
 bc1q0uu9zpcp9nxnt3233edgeqpv2ypt5jszrwva0h,follow: Exchange (unnamed),exchange,1796524828,spend
 bc1q0uua4w8wyp0ry9usqhvtjvy2wuj69lw090phqh,follow: Exchange (unnamed),exchange,1797189835,spend
-bc1q0uuq9v80yaceyvxrx529etgdm00jd4hg6adcw4,follow: Exchange (unnamed),exchange,1797487906,change
+bc1q0uuq9v80yaceyvxrx529etgdm00jd4hg6adcw4,follow: Exchange (unnamed),exchange,1797488998,change
 bc1q0uur0dqdsxuuqq59ft9vt22tz39lnjfpcturts,follow: Exchange (unnamed),exchange,1797192574,spend
 bc1q0uur7hhj6lwemer7zwwx6ruke678spg9apmdwg,follow: Exchange (unnamed),exchange,1797440370,spend
 bc1q0uurekjfgu389ckyh6snzvdratm3xdvu9lg833,follow: Exchange (unnamed),exchange,1797379367,spend
@@ -278078,6 +278091,7 @@ bc1q0wmrahxc60uuvdemjfym85rv5gjczxpx7jhw9q,follow: Exchange (unnamed),exchange,1
 bc1q0wmsw5xtjhzvtdxgp3tvah3v93hkfjv4ujzpwh,follow: Exchange (unnamed),exchange,1797199696,spend
 bc1q0wmvw3lphtzk0rl2j9swrrwkz8y38armskjlkt,follow: Exchange (unnamed),exchange,1797271774,spend
 bc1q0wmx06n9ffg9xnauv55glr9wyycj3vnjgtt5w9,follow: Exchange (unnamed),exchange,1797164585,change
+bc1q0wmzk4wats9mutgkjwup4fyzjjecz736kdm0yl,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q0wn0nvnxlhv72552k5hzu34jqamqygmnm76kwe,follow: Exchange (unnamed),exchange,1797237635,spend
 bc1q0wn33y6qze5k5gyrws0p4qn4h7jnx8r7mqhc7c,follow: Exchange (unnamed),exchange,1797414074,spend
 bc1q0wn36cqh3q8s4lmvwttpl9f8d4u7whzgng0729,follow: Exchange (unnamed),exchange,1797172213,spend
@@ -280702,6 +280716,7 @@ bc1q22547jaf0t8z4er83lnc6vjp9f2r63vh6hz5tk,follow: Exchange (unnamed),exchange,1
 bc1q2255xgw2wljq729yj5zrkery8e55mx5n68eeya,follow: Exchange (unnamed),exchange,1796438500,
 bc1q2256phtf0dwz0dqmc0epjkzhgz0mkha8aupy85akkusyc5l7utsqtm4xmw,follow: Exchange (unnamed),exchange,1796997460,spend
 bc1q225cqg6vrc3pf9q8jccqadl83h7a25kfddr43cngz65qc7wfvuxs5ac55r,follow: Exchange (unnamed),exchange,1797301314,
+bc1q225e8na2slfpwfhd5rhfltewz79ys3aqdn6u4v,follow: Exchange (unnamed),exchange,1797487906,change
 bc1q225eduy5ndpc88dq22mhyuqzlsd0d4v3j0u5wj,follow: Exchange (unnamed),exchange,1796511862,change
 bc1q225ha3a3dam6usxjqr9m36gelpkt6mnw5yxnt8,follow: Exchange (unnamed),exchange,1797262717,spend
 bc1q225hsktuaezz2nzljk2dl9zst3zzuuqrjxajep,follow: Exchange (unnamed),exchange,1797490314,spend
@@ -283839,6 +283854,7 @@ bc1q27gy828w5nu29m59fqg7ts39wz0n8yw3l4ugctf0ke05ndlyjdms5vxn99,follow: Exchange 
 bc1q27h6gkyfeqzj5y986augrfjz9kfx3n39rlc4zt,follow: Exchange (unnamed),exchange,1797116154,spend
 bc1q27h6mms2gslkff378c69dhp4r78vz5z5yke7ze,follow: Exchange (unnamed),exchange,1797385231,spend
 bc1q27h6sjswchgq57m54afxqe8detfjs9nhfys8rz,follow: Exchange (unnamed),exchange,1796833645,spend
+bc1q27h8ezashqtsw0jgexrdtspuh7cpr5mmhvaqpr,follow: Exchange (unnamed),exchange,1797485310,change
 bc1q27ha6luqts28h2e4wyh35zs8gf4hwsk4hqlean,follow: Exchange (unnamed),exchange,1797212033,spend
 bc1q27hdkr0tjwp8x66lv8n2t27d940nztx07zazjk,follow: Exchange (unnamed),exchange,1796543948,spend
 bc1q27heg693t0vwrpdsyhm2lfchp0s2a3ekpqtl2g,follow: Exchange (unnamed),exchange,1796481194,
@@ -288240,7 +288256,7 @@ bc1q2fwswqu568xksr05t24gnpm0ae8ad8mmyv95w5,follow: Exchange (unnamed),exchange,1
 bc1q2fwsytcplt69y0c6zlpakjfunynh58dxeeceay,follow: Exchange (unnamed),exchange,1797103601,spend
 bc1q2fww6yqnn7lvwvfndxp4n5sfh4s9pmdtxrs4m7qnvke8qjazdmpsfzdcj6,follow: Exchange (unnamed),exchange,1797047174,spend
 bc1q2fww8g9sgf8utgj7cnyptcv6nvajxpq73f2sa2,follow: Exchange (unnamed),exchange,1797485310,spend
-bc1q2fwz405lwhl69a4y8ql9hevty750lkpkjg0kl0,follow: Exchange (unnamed),exchange,1797484463,change
+bc1q2fwz405lwhl69a4y8ql9hevty750lkpkjg0kl0,follow: Exchange (unnamed),exchange,1797485310,change
 bc1q2fx0npeu8ds264kxa48g8ykauwv84fkpkpzxn3,follow: Exchange (unnamed),exchange,1796433738,
 bc1q2fx226p3fpc9zshw4e7rlpv2h0jjrr7qdsa60y,follow: Exchange (unnamed),exchange,1796559247,spend
 bc1q2fx47klhhqduegk9m7vkr0cu0w9qsmyhcsxwg0y7kdrxvyxmuwcq4y74rt,follow: Exchange (unnamed),exchange,1797127796,spend
@@ -290766,6 +290782,7 @@ bc1q2l580ejzckj8w8cldzpqk594w8e76zutz5r6gl,follow: Exchange (unnamed),exchange,1
 bc1q2l5azqa9kalgnl3hjqe30un3vqum0gw8h8f4075fr3fkpgt754xqvdlf89,follow: Exchange (unnamed),exchange,1797262007,spend
 bc1q2l5dljywuvhshqx6h5gcautgew9kfahq5rawa4,follow: Exchange (unnamed),exchange,1796545822,spend
 bc1q2l5e8ffzy9gzedjlmgl77sdz22l9qpv4xd9tpe,follow: Exchange (unnamed),exchange,1797351607,spend
+bc1q2l5eqd40jj7dzx7yegw2ydvurhyuq2p2uhyxxr,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q2l5ktmh5w4pt779dp4lxez243l6n02gl7f50ls,follow: Exchange (unnamed),exchange,1797459550,spend
 bc1q2l5kvy3fequc6k8adwwdl85addskpa79wxrmdm,follow: Exchange (unnamed),exchange,1797438871,spend
 bc1q2l5lkumtnvl00mt5pcx7x6dt29vgrsptld72gp,follow: Exchange (unnamed),exchange,1797271965,spend
@@ -295582,6 +295599,7 @@ bc1q2u9n7d2de6wp6luvhxr0m9l2zu7uttgpc0y4la,follow: Exchange (unnamed),exchange,1
 bc1q2u9nkl0j82e305ydxquawfrpspv4fj82l47e66,follow: Exchange (unnamed),exchange,1797183511,spend
 bc1q2u9qemkh907zcx3txuxvkknhs7cedkr3xw7j8m,follow: Exchange (unnamed),exchange,1796542943,spend
 bc1q2u9r2rx6j8s8jhlfh2dkpxakt58hvpa6vawzu6,follow: Exchange (unnamed),exchange,1797467486,spend
+bc1q2u9tksd87ueghax5rcqvcjttyr9y3385a0qj59,follow: Exchange (unnamed),exchange,1797487906,spend
 bc1q2u9u5r6f5nd3vyfh005h2ve0s7upym9reur89g,follow: Exchange (unnamed),exchange,1796642349,spend
 bc1q2u9ucv6vkyhr8zwhwm4d97ht440tdgeafzcq5z,follow: Exchange (unnamed),exchange,1796614438,spend
 bc1q2u9yt65377anc95qtjt60g0ppy3hel0u8re9q2,follow: Exchange (unnamed),exchange,1796781198,spend
@@ -296132,6 +296150,7 @@ bc1q2v6s7me9je299wf4xlfrgw3we62zve8j6vjh7g,follow: Exchange (unnamed),exchange,1
 bc1q2v6uqfectlgu4ac4ac9lxr6rws6mm0p8mjrujy,follow: Exchange (unnamed),exchange,1797019314,spend
 bc1q2v6xu7845sfwhf53hccaanprj5ek6p20vw92ta,follow: Exchange (unnamed),exchange,1796542131,change
 bc1q2v6zsrjh223sznpm9uny9vaxckgyrr3qnj68s3,follow: Exchange (unnamed),exchange,1797101385,spend
+bc1q2v70y30006wf4lkhkkmwxcued7l0uewmz62zeg,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q2v72afcvgr0k4kqkk4kc4t2h8q38q8cfyzzd8q,follow: Exchange (unnamed),exchange,1797096974,spend
 bc1q2v72p25vamr0luz5w99f39tgactkn5ehwe5u9f,follow: Exchange (unnamed),exchange,1796448192,
 bc1q2v73ukpupslvpe6n70y5sgyyrg6nejrjvn7rgu,follow: Exchange (unnamed),exchange,1796531333,spend
@@ -301389,6 +301408,7 @@ bc1q354qe4hjncfexltsfj3pvld4yqunc626t0rhs9,follow: Exchange (unnamed),exchange,1
 bc1q354t8003fxpcferw7fjgdqu9en02xkwp59t5um,follow: Exchange (unnamed),exchange,1797458981,spend
 bc1q354tsep02xjf4qfnejrhcc5mpkuuzx7rucn4ur,follow: Exchange (unnamed),exchange,1797154753,spend
 bc1q354u9lrkx537dzt0wyuatgcgrn77uxevcqtsvx,follow: Exchange (unnamed),exchange,1797449941,spend
+bc1q354v5ku8nkynhl4wgtfmy4zmhp70nffqthnd82,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q354vj0ppu9y5kfyr0h8kwl9mutw3z6sv3x2p70,follow: Exchange (unnamed),exchange,1797458681,spend
 bc1q354vr3cf5nks4kdww4k6pv5dsjw9ltp2s4e8sw,follow: Exchange (unnamed),exchange,1797319220,spend
 bc1q354y9fqqfs9utnaehfhzacvhkkcnzgrrk77zvm,follow: Exchange (unnamed),exchange,1797217230,spend
@@ -308053,6 +308073,7 @@ bc1q3h927yh2kpfrldayzdya7kqg8q93s9d3pfg3u9,follow: Exchange (unnamed),exchange,1
 bc1q3h92yz4jd66ec85hnw3c8kkmm5n842htq5m9ht,follow: Exchange (unnamed),exchange,1797467733,spend
 bc1q3h95lm5s4lfn0vrvdfyaftyvwqjtcd9zcg4k4c,follow: Exchange (unnamed),exchange,1797152158,spend
 bc1q3h95u3pe4cs90crayrag7y7cr3ue63n4nqjkkj,follow: Exchange (unnamed),exchange,1797481733,spend
+bc1q3h95v0fwpn4dam45g94htxyu6gxfqmtvhyyrvf,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q3h9edxuayq6k7xq2e7dr3qtd9l5el06w9yx8t8,follow: Exchange (unnamed),exchange,1797438871,spend
 bc1q3h9em52cphve9u7ylza4cccg4yss4lp0yufcy2,follow: Exchange (unnamed),exchange,1797412372,spend
 bc1q3h9f7rsnnp5l3hrr2mm7vwj49f36yrzew0xzcr,follow: Exchange (unnamed),exchange,1797414365,spend
@@ -310143,7 +310164,7 @@ bc1q3lwlnuq8tawjyp4e42k7n5n97k2x5gj85dkn0a,follow: Exchange (unnamed),exchange,1
 bc1q3lwnqwwggrjlrn30tvrr8y8hlwwuej3tvw8p25,follow: Exchange (unnamed),exchange,1797115278,spend
 bc1q3lwp2scw4g9t07xm9lwcjqvf8a3udrjghxcy03,follow: Exchange (unnamed),exchange,1797167154,spend
 bc1q3lwpug09erc73yl4p9ptppqmw828kaxxzxcny4,follow: Exchange (unnamed),exchange,1797359917,change
-bc1q3lws2xgsryc90pq7ldx8gkcsg2fkqqa5ym0va7,follow: Exchange (unnamed),exchange,1797490670,change
+bc1q3lws2xgsryc90pq7ldx8gkcsg2fkqqa5ym0va7,follow: Exchange (unnamed),exchange,1797488998,change
 bc1q3lwvpu9hjsgy2xesuppr94udjycl964dpkgevp,follow: Exchange (unnamed),exchange,1796611328,spend
 bc1q3lwwenjq3hewrnxnx98g753zuw499zkkplcs30,follow: Exchange (unnamed),exchange,1797431033,spend
 bc1q3lx0stc0nlek6r23f95j0rclvxj0eq4pv7nl2f,follow: Exchange (unnamed),exchange,1796449454,
@@ -313945,6 +313966,7 @@ bc1q3tgqv4tw45ehgp5nye4w3plfw8ttrnca0nws33,follow: Exchange (unnamed),exchange,1
 bc1q3tgwdmu3cp8fg7tvjlwqsf7nc5h6wyys6mq3lz,follow: Exchange (unnamed),exchange,1796448192,
 bc1q3tgwhf0xkkx4aewxld98k6yu64eja9kwhy3pf8,follow: Exchange (unnamed),exchange,1797277727,spend
 bc1q3tgxuvwxjl8gyxlh8734hsmcuwv6rjq907anfy,follow: Exchange (unnamed),exchange,1797437909,spend
+bc1q3tgy3mk0yhe4p0xmfassphrlcs220ev6st4uc3,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q3tgy5dsjkf6ftm5k7765k2w7mqhy6hh47ayp0e,follow: Exchange (unnamed),exchange,1796701456,
 bc1q3tgyas64hcuekye9erym7rgvu975eu27hd2n4w,follow: Exchange (unnamed),exchange,1797005972,change
 bc1q3th233x6mlyvsm85ewczaty0hfn0uhq8vy69qrwkpfkxfwaz3u9qg5j2gw,follow: Exchange (unnamed),exchange,1797053829,spend
@@ -329948,6 +329970,7 @@ bc1q4nyflc8zunyqz6zjhwz76jq9zs5eag23ukp69f,follow: Exchange (unnamed),exchange,1
 bc1q4nyg4exe3gct4vqfkmrsua5wh9jqk37aa5j5ef,follow: Exchange (unnamed),exchange,1797473914,spend
 bc1q4nyg4qkfku22c222edhx9tv6qqvc0xdwvs0emg,follow: Exchange (unnamed),exchange,1797335824,spend
 bc1q4nygqv68qlphhzq9u4utk0zjvx72zhdcnqw54xhggswjegv2fsss29aemh,follow: Exchange (unnamed),exchange,1797278984,spend
+bc1q4nykvk98zcgryn8duh6255vjylc4aqp7jdxu3r,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q4nyn4h7ze7w838rc4zg37h62l2d5e7gxz6nmke,follow: Exchange (unnamed),exchange,1796703416,spend
 bc1q4nyng6u7sq6zzp765q9fpx0udnnhax5elyxgk4,follow: Exchange (unnamed),exchange,1797069316,change
 bc1q4nyqqgwghyxl2t654aqf6mrr34m2jnftrcgpn4,follow: Exchange (unnamed),exchange,1797335824,change
@@ -338202,6 +338225,7 @@ bc1q53q9quqyjzxmll8rlal5xzet2hnjcvjk9chw7k,follow: Exchange (unnamed),exchange,1
 bc1q53qa39qv5mxy70gr49pq8jas43qsqvn2yhrkx7,follow: Exchange (unnamed),exchange,1797111290,spend
 bc1q53qcl7pcmztaxhqcy36t7q384cp4g8my09mkyj,follow: Exchange (unnamed),exchange,1797076825,spend
 bc1q53qd26j7mhvckll3qcdyg407afuqp5mp6lqhcs,follow: Exchange (unnamed),exchange,1797400430,spend
+bc1q53qd5qdt9x7tuxu9cccux502phtpkcw502kce3,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q53qh3he28zqtz7d2me94vcynp7tpwq4d3265sj,follow: Exchange (unnamed),exchange,1797005390,spend
 bc1q53qm7lk9ycar0e0gezqft5gcds5tu6zcm6pej4,follow: Exchange (unnamed),exchange,1797103601,spend
 bc1q53qngca0cwrl8734ztv8se9rfyl596axtasp3l,follow: Exchange (unnamed),exchange,1796524828,spend
@@ -339277,7 +339301,7 @@ bc1q55j4ahgs32dm99csja3nq3wnhgw5yh7mct962p,follow: Exchange (unnamed),exchange,1
 bc1q55j59j6crg8xyjav96mlkjdxd2jhn5shgqcrya,follow: Exchange (unnamed),exchange,1796614438,spend
 bc1q55j6qw2yccun853pmk2c9np3r07d383hhxwm2f,follow: Exchange (unnamed),exchange,1797420652,spend
 bc1q55j6xt0at4t0fgapeqadm8qlsvttduhm28c45t,follow: Exchange (unnamed),exchange,1797467486,spend
-bc1q55j7l20ezc97gx6hun750634fyccmthge06qx7,follow: Exchange (unnamed),exchange,1797488998,change
+bc1q55j7l20ezc97gx6hun750634fyccmthge06qx7,follow: Exchange (unnamed),exchange,1797490670,change
 bc1q55j7xx9a0ujnklq88akuj5smfqvfjn7yuk267n,follow: Exchange (unnamed),exchange,1797294934,spend
 bc1q55j8jx72dx8wm7dwla53x74p90qpk6a7yszqej,follow: Exchange (unnamed),exchange,1797069316,spend
 bc1q55j8t8yz5k8vddmt22quzgggfdg46sjs0qyute,follow: Exchange (unnamed),exchange,1797455707,spend
@@ -354653,7 +354677,7 @@ bc1q5x9v3sz8n7xlz0warkfkte3psd3gn4h9e6eac2,follow: Exchange (unnamed),exchange,1
 bc1q5x9wtqjgq9c3fv0v3w9fn6gp2ykpttglpvmqjp,follow: Exchange (unnamed),exchange,1797327394,spend
 bc1q5x9xfh0cva735wvwwtdgcr6fq4ej28wxeqejmr,follow: Exchange (unnamed),exchange,1797225676,spend
 bc1q5x9z99jenq75ag69xlqtw07lstx4p98lrw80tf,follow: Exchange (unnamed),exchange,1797320517,spend
-bc1q5x9zs043y6hdd4ms7wy2h80mwfe0mu0mp62s5c,follow: Exchange (unnamed),exchange,1797487906,change
+bc1q5x9zs043y6hdd4ms7wy2h80mwfe0mu0mp62s5c,follow: Exchange (unnamed),exchange,1797488998,change
 bc1q5xa5daweqz8ymkuyeaws9ucw5dhm3cfpyfa8pg,follow: Exchange (unnamed),exchange,1796640433,spend
 bc1q5xa6aclxrc8ns7c37rutxxkvnqr5kpgslc5nxc,follow: Exchange (unnamed),exchange,1797141267,spend
 bc1q5xa840ats4gjn9gnr0eskz5y04n0v2lqkzst7h,follow: Exchange (unnamed),exchange,1797233667,change
@@ -356294,7 +356318,7 @@ bc1q5zyv0e5rmuqf94vujce675akg4hqzhwppvgrgd,follow: Exchange (unnamed),exchange,1
 bc1q5zyv5mz6g232063gtcpt22t8ltrn9aylmsrsm6,follow: Exchange (unnamed),exchange,1797018754,spend
 bc1q5zyvh8lhagynkhrjnzgr6hlu93kn6fsxs7vjx9,follow: Exchange (unnamed),exchange,1797183511,spend
 bc1q5zyvlaf8my7hg7cehtzsl4qwdxf4mje655d4dy,follow: Bitfinex,exchange,1796628688,
-bc1q5zyyujqpqjxh320t47gq3r39qpzn5mqkdglayn,follow: Exchange (unnamed),exchange,1797488998,change
+bc1q5zyyujqpqjxh320t47gq3r39qpzn5mqkdglayn,follow: Exchange (unnamed),exchange,1797490314,change
 bc1q5zz3ka2zhfvnvtj2pahc6llrjq5c63vwv2w6vh,follow: Exchange (unnamed),exchange,1797465015,spend
 bc1q5zz4fksm8ewtwnexpmsg4m7a0gkr5mwta0qa7p,follow: Exchange (unnamed),exchange,1797440200,spend
 bc1q5zz4ts0jefr3uamxj25u0933l4npfsdfst2qkn,follow: Exchange (unnamed),exchange,1797363796,spend
@@ -358088,7 +358112,7 @@ bc1q63tmv92kvstq42xtgupzyer8hnh9tgpkq9jlpp,follow: Exchange (unnamed),exchange,1
 bc1q63trc2htwfdhwdqaax8xhnvusaw5tlt20er696,follow: Exchange (unnamed),exchange,1797030497,spend
 bc1q63ttd7hxhwk2454x75yqkat8gfya77qpu5csxe,follow: Exchange (unnamed),exchange,1797344115,change
 bc1q63ttjzux0clvx6e6flxud4rdm9e9und0vpxwv5,follow: Exchange (unnamed),exchange,1797294934,
-bc1q63twrl9w3l8cd7klfdmjykuwt0g5wn9wp7dapp,follow: Exchange (unnamed),exchange,1797485310,change
+bc1q63twrl9w3l8cd7klfdmjykuwt0g5wn9wp7dapp,follow: Exchange (unnamed),exchange,1797488998,change
 bc1q63txeqfyjjlsuk0grlrhan2l8hkv3uu9n42udd,follow: Exchange (unnamed),exchange,1797465126,spend
 bc1q63txgr7x0cy36z40wlgfj2hlkaz972fwd4u49q,follow: Exchange (unnamed),exchange,1796416696,
 bc1q63txqqqtj9x700kupf66y2xypp94jtp5lls4j9,follow: Exchange (unnamed),exchange,1796525432,spend
@@ -360173,7 +360197,7 @@ bc1q6758kr3yecq7uqf6vwe7ww2a5um53m3q0y2k23,follow: Bitfinex,exchange,1797005293,
 bc1q6759ucwphp24wjx3kplcfygnx85r779cayax75,follow: Exchange (unnamed),exchange,1797456705,change
 bc1q675apuk2euxwc6rkx27dypy9z4rktkt493r5w0,follow: Exchange (unnamed),exchange,1797488998,change
 bc1q675drdmtsq478d2ppwrsyp8rg0t0lqudx396xy,follow: Exchange (unnamed),exchange,1796532989,change
-bc1q675e3pkwhuc7f6czy7th6aflfyjnxtj5s2late,follow: Exchange (unnamed),exchange,1797490314,change
+bc1q675e3pkwhuc7f6czy7th6aflfyjnxtj5s2late,follow: Exchange (unnamed),exchange,1797490670,change
 bc1q675gflrlhvd884c9dh9xamnela5caw4gdg5sqj,follow: Exchange (unnamed),exchange,1797455907,spend
 bc1q675kue98vrg8z6nm0vgef2udwz3r7gz8y63v3q,follow: Exchange (unnamed),exchange,1797414074,spend
 bc1q675mhk7earvsxpt26tpgeecclhgl6ypwhjxltj,follow: Exchange (unnamed),exchange,1797434399,spend
@@ -364000,7 +364024,7 @@ bc1q6ee3al2sqa938da4llm4l4auyj50yyf5j9zc9q,follow: Exchange (unnamed),exchange,1
 bc1q6ee9slwtmr9lasvtuv4szruyawqa3ufthy6c5n,follow: Exchange (unnamed),exchange,1796614580,spend
 bc1q6eecegd6rpcpg370ysecmdwjx8g9vnvkaeqrv4,follow: Exchange (unnamed),exchange,1797374141,spend
 bc1q6eee0v0ygu3z4l8gt0erdup7cwzzsuvht60u8m,follow: Exchange (unnamed),exchange,1797278482,spend
-bc1q6eefm5flzp8pzy9v293adprj2fal54nw5s4ux9,follow: Exchange (unnamed),exchange,1797490314,change
+bc1q6eefm5flzp8pzy9v293adprj2fal54nw5s4ux9,follow: Exchange (unnamed),exchange,1797490670,change
 bc1q6eegcs6q88afhh8z7xgxxs3cx6694rhjgw8rd3,follow: Exchange (unnamed),exchange,1797068855,spend
 bc1q6eegp4jvfvy3g74m7990rd9rv4sgnnmn5hpycn,follow: Exchange (unnamed),exchange,1797169640,change
 bc1q6eegqkpqeum4sq0g7g0ksmjz2gcp24a00e7p8u,follow: Exchange (unnamed),exchange,1797393764,spend
@@ -366525,7 +366549,7 @@ bc1q6jgd8zmz28kds24fpfm6ewucd956q72fmf2h92,follow: Exchange (unnamed),exchange,1
 bc1q6jgde3wnchc7nfl7jaf37unlcjptfy97hckmfp,follow: Exchange (unnamed),exchange,1797094808,spend
 bc1q6jgegkna2gwl30a47ku5euwtdltuquzp8p3894,follow: Exchange (unnamed),exchange,1796697183,spend
 bc1q6jggc4w9pucv7ujl0xqlhpdsgxyr3tlqahx2fj,follow: Exchange (unnamed),exchange,1797404320,spend
-bc1q6jggdvyez9dp4dqucgasm7vtsdrpn9ecvnx2w2,follow: Exchange (unnamed),exchange,1797486773,change
+bc1q6jggdvyez9dp4dqucgasm7vtsdrpn9ecvnx2w2,follow: Exchange (unnamed),exchange,1797487906,change
 bc1q6jggszzgwvv7xseuj0hvpmkmykvaedef3frx27,follow: Exchange (unnamed),exchange,1797460549,spend
 bc1q6jgkkknd4lcr94va4uy87hphng6z6v8thj7cm2,follow: Exchange (unnamed),exchange,1797348726,spend
 bc1q6jgmn6cg5hhxuqmmpqz5205lxuds4nlrfkvcg2,follow: Exchange (unnamed),exchange,1796527884,spend
@@ -374788,7 +374812,7 @@ bc1q6xwetm0h66vjvh8ttgzflx5rxmh3mms3d9wf5j,follow: Exchange (unnamed),exchange,1
 bc1q6xwfjdkm76ghz8kx7p3kj6ec6fnlfrmy9mf652,follow: Exchange (unnamed),exchange,1796697183,spend
 bc1q6xwfld6cggentv29jwewjvz2l9c405hlgn38wn,follow: Exchange (unnamed),exchange,1796437995,
 bc1q6xwhqqvvdysu70haslnlre9gzfly5wz79hteufctcs63dp3euexqpf3swc,follow: Exchange (unnamed),exchange,1796454600,
-bc1q6xwj6kx2mrlr8cg6c4rlwwt3my36z8luac5k0u,follow: Exchange (unnamed),exchange,1797486339,change
+bc1q6xwj6kx2mrlr8cg6c4rlwwt3my36z8luac5k0u,follow: Exchange (unnamed),exchange,1797486773,change
 bc1q6xwk466nd5xua8re99yha5mpuxzk3fc5gvyu49,follow: Exchange (unnamed),exchange,1797301887,spend
 bc1q6xwk960jqfftgkr86l7z0n7l6sxkyqedjhm6ug,follow: Exchange (unnamed),exchange,1796438500,
 bc1q6xwll9pav9arg9jn6mqlc6kktr3ag6uzrmmprg,follow: Exchange (unnamed),exchange,1797008394,spend
@@ -381063,6 +381087,7 @@ bc1q78xr5rp00rdqe3vpuhy3vx3q73hf2v4qufef5a,follow: Exchange (unnamed),exchange,1
 bc1q78xvgcp33nly2zy5cgtg7zvrwadc2vzktyutqu,follow: Exchange (unnamed),exchange,1797270824,spend
 bc1q78xw6g6awtjszp2fg0lyy2edj9sd0cd2hksmes,follow: Exchange (unnamed),exchange,1797081453,spend
 bc1q78xyw3ljfc7y90k5qzf6qm694hy8ftzysrll9y,follow: Exchange (unnamed),exchange,1796618527,spend
+bc1q78y2vuv4n5dq3j8h7tthfceyl3nwuhhz83c7ts,follow: Exchange (unnamed),exchange,1797490670,spend
 bc1q78yf7nvux9g0lhvf6lzsjk3eh9f3ajjpqx73a2pgj26lrjpu8kjs3v3eyv,follow: Exchange (unnamed),exchange,1796533994,
 bc1q78yfm8awu4t2maxe0n8sm2zqtcvpf7fvea789v,follow: Exchange (unnamed),exchange,1797418839,spend
 bc1q78ygts0tcc76u38m68hrzptea75496aa64mcpp,follow: Exchange (unnamed),exchange,1797085522,change
@@ -383497,7 +383522,7 @@ bc1q7dprdwdk4m89yhynnqfmgq4335ppxxuzsesjyc,follow: Exchange (unnamed),exchange,1
 bc1q7dpvdr053tuwcwxqcj679mtyfprpg2lju2curl,follow: Exchange (unnamed),exchange,1797249884,spend
 bc1q7dpxrhmx2cuml0m0wa5246nlr3q4tduewrc4tj,follow: Exchange (unnamed),exchange,1797344125,spend
 bc1q7dpxxhuyeln9ntzcjn47eqnnff07xwxy068ccf,follow: Exchange (unnamed),exchange,1797280077,spend
-bc1q7dpy9crr0q8ckml5j24y6rqu876046qvt4yqey,follow: Exchange (unnamed),exchange,1797487906,change
+bc1q7dpy9crr0q8ckml5j24y6rqu876046qvt4yqey,follow: Exchange (unnamed),exchange,1797488998,change
 bc1q7dpztzegzvudlj2paqml7n3qgvh2ara9ny7uk6,follow: Exchange (unnamed),exchange,1797122520,spend
 bc1q7dq0m2jvdhszj2fu6gmeq6kf9jp9a5ayxaupgt,follow: Exchange (unnamed),exchange,1796701456,spend
 bc1q7dq2p7e8xch5sz0rgce6pzchpyhuapfwj5ljzx,follow: Exchange (unnamed),exchange,1796633514,spend
@@ -386630,7 +386655,7 @@ bc1q7jwqth2f5fkzk9fh2639pjdae2m7j6g95wgtuk,follow: Exchange (unnamed),exchange,1
 bc1q7jwqxfxuhyhnc0gawypr9f3zeljmsrtxprtchl,follow: Exchange (unnamed),exchange,1796542943,spend
 bc1q7jwsfq8y8d5q56uxlaeg9qec393pe3f8lvfmjc,follow: Exchange (unnamed),exchange,1796549369,change
 bc1q7jwx3ygvpwfjuz66ydgdg0c3l3xz944jk6y3gt,follow: Exchange (unnamed),exchange,1797307795,spend
-bc1q7jwxe6c93ghv3dytmace77gmas80q9rdxz4lm3,follow: Exchange (unnamed),exchange,1797490670,spend
+bc1q7jwxe6c93ghv3dytmace77gmas80q9rdxz4lm3,follow: Exchange (unnamed),exchange,1797485673,spend
 bc1q7jwxv8fzkehxs2wx9snq4pgxeejyn9uv662qag,follow: Exchange (unnamed),exchange,1797301887,spend
 bc1q7jwz8929chjq8up26hgcj0l70x37fcawxn7g3y,follow: Exchange (unnamed),exchange,1797387920,spend
 bc1q7jx3dzxtsm7f0hdz9tq58l57pfjjq77xzgt9px,follow: Exchange (unnamed),exchange,1796653432,spend
@@ -396043,6 +396068,7 @@ bc1q80aca6jsx4nhhduksh2elcfy2nfrhjatjr8apq,follow: Exchange (unnamed),exchange,1
 bc1q80acg0ktvjczpwqp08hvpjnw05cu7elcz93pjg,follow: Exchange (unnamed),exchange,1797242860,spend
 bc1q80ae7x89meuessf7suu3a9nunkacxf72dudrud,follow: Exchange (unnamed),exchange,1797224097,spend
 bc1q80agjjfwx7u5tu4rykxlalf729vrw3h3ykp6ex,follow: Exchange (unnamed),exchange,1796537309,spend
+bc1q80amha5fyjjdt8p7jcmc7yvmd6tqwecadlt7wx,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q80amq2nf0hq578k599wqzq8v8v0x7r7xyta4nn,follow: Exchange (unnamed),exchange,1796612380,spend
 bc1q80amvjmwnqstvjx40f57ywfl8k5y59dy2q74rj,follow: Exchange (unnamed),exchange,1796438500,
 bc1q80ap0af9cn2aaw0ads47enhha5q7ljwc42qfzv,follow: Exchange (unnamed),exchange,1796492802,
@@ -402701,7 +402727,7 @@ bc1q8d67p2ul5zk3dydsq6yxkt57k03p44v8zl88aj,follow: Exchange (unnamed),exchange,1
 bc1q8d68qg6vltwn8hnpledp769ztv3lccmuzqwhcs,follow: Exchange (unnamed),exchange,1797138519,spend
 bc1q8d68xasfdy4ck9vcm57eq2tn7xswayjj7xdef0,follow: Exchange (unnamed),exchange,1797301314,spend
 bc1q8d6926fw9rc62pd8nhdjzllafghe8u5e5070xd,follow: Exchange (unnamed),exchange,1796543426,spend
-bc1q8d69mcegw236uvejhsamgx63e0syvtput39kva,follow: Exchange (unnamed),exchange,1797487906,change
+bc1q8d69mcegw236uvejhsamgx63e0syvtput39kva,follow: Exchange (unnamed),exchange,1797490670,change
 bc1q8d6czcvv93n73skfh7f0q6tvhffd7m6t63396v,follow: Exchange (unnamed),exchange,1796633514,spend
 bc1q8d6d9twkedd0lgfqhqqvlt9n42fj0055v3phjj,follow: Exchange (unnamed),exchange,1797411129,spend
 bc1q8d6da2ermhqj5c4ad3zdylp8sv9r2j7cyx29jm,follow: Exchange (unnamed),exchange,1796513351,spend
@@ -405628,6 +405654,7 @@ bc1q8hv3f7s2x5rmhkywf6hk073evgtj23235cz54d,follow: Exchange (unnamed),exchange,1
 bc1q8hv5p43ydnxgjmnjnh3l6sjjekcsxaaj9h2zz9,follow: Exchange (unnamed),exchange,1797400569,spend
 bc1q8hvafztdnlcepadjygtpmmqehk3qud90je5pcm,follow: Exchange (unnamed),exchange,1797043498,spend
 bc1q8hvdww223sfjxy2kmrj57xq224l06as2pgwzxz,follow: Exchange (unnamed),exchange,1797453207,spend
+bc1q8hvgnze5rvjkl8z3j9pyn7v899kl4kfvhrjge7,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q8hvrzfn8u8q4up5qwsmf88qejw033ev80646kx,follow: Exchange (unnamed),exchange,1797110061,spend
 bc1q8hvsj26hgssy8m092ay6xp7cvzk6j4zdefanw0vsmm3cdc9t4tlsgy38w7,follow: Exchange (unnamed),exchange,1797059128,spend
 bc1q8hvv42f2luwhgtfalt6m9qwkglujzkgsujjs4h,follow: Exchange (unnamed),exchange,1797390604,spend
@@ -411825,6 +411852,7 @@ bc1q8u43uh8cj9xyrnejdpkhrt60tmkm4f08tzzacm,follow: Exchange (unnamed),exchange,1
 bc1q8u44earpyqgs7js8n2w664cvphvy69s24zjqsk,follow: Exchange (unnamed),exchange,1796437995,
 bc1q8u46eu23ntfadevww05hlr44v3tav8l3ujuk8t,follow: Exchange (unnamed),exchange,1797490314,spend
 bc1q8u46xuwzkpwec30w8xfjlth2srhmuk4lufmvx0,follow: Exchange (unnamed),exchange,1796534508,spend
+bc1q8u4a2gnczd7nzf3ln925p02rwcs53rvvgvk7sz,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q8u4a7shgmfy9af2tqwdjvwpehne7pq77qxxq7l,follow: Exchange (unnamed),exchange,1797289673,spend
 bc1q8u4awqsxd2x4luyk5xjehuj05r34petd8uajsd,follow: Exchange (unnamed),exchange,1796513351,spend
 bc1q8u4jrsr35ykcq985jvs989h7x89s64ykfcpvnj,follow: Exchange (unnamed),exchange,1797118904,spend
@@ -414453,7 +414481,7 @@ bc1q8y9y7268k6k07g499e2ujsk9kr5uwrw85dr4vp,follow: Exchange (unnamed),exchange,1
 bc1q8ya0e0fv7medrugvx6dx37l0ukss0f5m8y273s,follow: Exchange (unnamed),exchange,1796513351,spend
 bc1q8ya0qv3wfn8w22xu2jhy7marcdq33n07eu5w4n,follow: Exchange (unnamed),exchange,1797412372,spend
 bc1q8ya0ry3zavne66qqdtjt8gq7qchw9wcf3ypvp3,follow: Exchange (unnamed),exchange,1796697183,spend
-bc1q8ya34fnk4hwm3vy88azaxwuktsu0qgd8wza5dj,follow: Exchange (unnamed),exchange,1797486339,change
+bc1q8ya34fnk4hwm3vy88azaxwuktsu0qgd8wza5dj,follow: Exchange (unnamed),exchange,1797488998,change
 bc1q8ya4dghje3m6cnt8krcgdfpydhhw7hsz3gpmsx,follow: Exchange (unnamed),exchange,1796521905,
 bc1q8ya5q7346qgyms02r69xphhjtg3u6ug27kfrkd,follow: Exchange (unnamed),exchange,1797475071,spend
 bc1q8ya5xvqhk49qd9va8nr5vnuhzautvuykl6a4s7,follow: Exchange (unnamed),exchange,1796553067,spend
@@ -415376,7 +415404,7 @@ bc1q8zukx0wxd35x82ajhrxxj3k2qddt3e9evmhdnm,follow: Exchange (unnamed),exchange,1
 bc1q8zum7yws6k36qd4z6a767wqustg7kl2m5l2pqa,follow: Exchange (unnamed),exchange,1797229450,spend
 bc1q8zumrta2ydlgcyrh0kf4q58r42gyyqdazvq04y,follow: Exchange (unnamed),exchange,1796618765,
 bc1q8zumzecn2rk68h39tk9a6egwtrwkmvdndduqv3acx79wkdqukves2uk20x,follow: Exchange (unnamed),exchange,1797080148,spend
-bc1q8zup5fgl9rrxcqs5k7vqxcvfdx5uxgd7cfcdj6,follow: Exchange (unnamed),exchange,1797487906,change
+bc1q8zup5fgl9rrxcqs5k7vqxcvfdx5uxgd7cfcdj6,follow: Exchange (unnamed),exchange,1797488998,change
 bc1q8zupptf0sxs2d0g4h54fhmhn5kfhk3q62yauu2,follow: Exchange (unnamed),exchange,1797167154,spend
 bc1q8zupxjnp85ds68jr4gdguwwkwt3g0mmh3gkxj73nlcwuthk3mmtsw7el6p,follow: Exchange (unnamed),exchange,1796489976,
 bc1q8zursg93tgk9rap8ck95uf3arkm0zfjv7m8ts9,follow: Exchange (unnamed),exchange,1797158053,spend
@@ -428232,6 +428260,7 @@ bc1q9nue96ak0akd343zkwfx25q4lx6k8g85u2n63n,follow: Exchange (unnamed),exchange,1
 bc1q9nuf4aj284jyga38ml6z8frmek3sfd3es5uj2q,follow: Exchange (unnamed),exchange,1797149459,spend
 bc1q9nufweug4dukfx0kfvv555w7vh9q3lsv3kz7wlmln77w6fc9g5sqalrmv2,follow: Exchange (unnamed),exchange,1797382400,spend
 bc1q9nuln4kenll4r2vtf7s2e52zr6gvtzqxxaxxe5,follow: Exchange (unnamed),exchange,1796618527,spend
+bc1q9nuqtqasu39p90rdjl77mp8kqe8x3ughv7pn0f,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q9nusr4cgav26mmyqe5cfzjtuchwkv76l5h7v0d,follow: Exchange (unnamed),exchange,1797418839,change
 bc1q9nuxqdxzlc5sj862tmgjc0nx8v6fnff6506g2x,follow: Exchange (unnamed),exchange,1797348834,spend
 bc1q9nuy2lrjy94ufr9y2nxegr6e0sjmg9c4ryz53g,follow: Exchange (unnamed),exchange,1796392958,
@@ -432015,6 +432044,7 @@ bc1q9v4stcnuymu9sd285asp42p2h4ln00xz7qkan6,follow: Exchange (unnamed),exchange,1
 bc1q9v4y0vx3zxhhtk3kck3cad7l9rrra2dgtr5ed2,follow: Exchange (unnamed),exchange,1797271774,spend
 bc1q9v50utvun9xat0clf5fzc7ukqgumqq2gq5tj7n,follow: Exchange (unnamed),exchange,1797437879,spend
 bc1q9v54rj6c73nq4qp23yletskwev5y9prdfwgacy,follow: Exchange (unnamed),exchange,1797138517,spend
+bc1q9v5648flvjj3gmx52n9d4qglp0szz9e00jg2fy,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1q9v599fuxuglzpe4qkjqcdsm6zqmf505rccfygdl6ny8qrcmtjzyqgtks83,follow: Exchange (unnamed),exchange,1797150160,spend
 bc1q9v59cvcehxemya93te2dtfak525shglxpnpq6e,follow: Bitfinex,exchange,1797428534,change
 bc1q9v5au9f2wrk4jdd34llpv98crm8hd3tchh5fwd,follow: Exchange (unnamed),exchange,1797217230,spend
@@ -458553,6 +458583,7 @@ bc1qc8emx47msleqs7kkrt5efm8png5z87pfpacpwd,follow: Exchange (unnamed),exchange,1
 bc1qc8enm363vn5z3sv6gxqy27c276d8mmjs58gt68,follow: Exchange (unnamed),exchange,1797109190,change
 bc1qc8ett5kjsgme00s3y62ry8r9u2qjdz9s6lsazz,follow: Exchange (unnamed),exchange,1796606535,spend
 bc1qc8f2tytc703hzh5p4hya9axlmjyeu2y2a9zsw9,follow: Exchange (unnamed),exchange,1797314738,spend
+bc1qc8f3ydysj5466pleujej5ks006lf58mftdq85j,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qc8f4ys0fcf8kvw8pg0g259umvfqqh9l0whhw09,follow: Exchange (unnamed),exchange,1796559857,spend
 bc1qc8f7rm3398klg32v0fx4hymxe4salupqd6jevl,follow: Exchange (unnamed),exchange,1797382400,spend
 bc1qc8f7srsrekuacm88xukc4k0fm97qcapgz7e5t6,follow: Exchange (unnamed),exchange,1797042176,spend
@@ -459288,6 +459319,7 @@ bc1qc9nqg8lyzfutl3n6k2q32mx2v3rnzfc20xp83u,follow: Exchange (unnamed),exchange,1
 bc1qc9nrlcurska6uzsa8ue8lheqrhnp42g94t98ft,follow: Exchange (unnamed),exchange,1796448192,
 bc1qc9nsz3cpnfwnjxkxjkrh0lw7pumlka0fqlqc9t,follow: Exchange (unnamed),exchange,1796598432,spend
 bc1qc9nvqy7gnj7wnfac7ezuf3v2d4c8m368z5ggd4,follow: Exchange (unnamed),exchange,1797452571,spend
+bc1qc9nxmfmac8ngwa4t2yqjfqlwxcv5k0m0hfdgta,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qc9ny6mysem2a5w9ht90zy49940flm7g3ydn9f7,follow: Exchange (unnamed),exchange,1796471924,
 bc1qc9nyhjy7mvxf0s74v8sw5vde9zfrjhagx7336u,follow: Exchange (unnamed),exchange,1797041070,spend
 bc1qc9nzk485swglah9nyqqw6g0hwsk9sqphgmxqcl,follow: Exchange (unnamed),exchange,1796701456,spend
@@ -463734,6 +463766,7 @@ bc1qchvnxc0eja83pt662ed0kquc26v7jc2jw27dx3,follow: Exchange (unnamed),exchange,1
 bc1qchvpqaye736r73q9h9rxzwu647z342w3m4pust,follow: Exchange (unnamed),exchange,1797195531,spend
 bc1qchvt5t9q4sheutgj0dg8euhx4ff9d9mld26sm4,follow: Exchange (unnamed),exchange,1797322701,spend
 bc1qchvtckexdhsp8cetmsvxhg565e02ldceqn90ae,follow: Exchange (unnamed),exchange,1797092028,spend
+bc1qchvvhf9vq7gvtazr7873rp7pqn7xyyr465m2ml,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qchvvs5duh8nxrvujkmaej222fk0st2vlhdludg,follow: Exchange (unnamed),exchange,1797212033,spend
 bc1qchvw2n76cl9rt9vtk3csw6suunaslr43mx8v9p,follow: Exchange (unnamed),exchange,1796616724,spend
 bc1qchvw5rr24wf9ngh428rj7nc8u82s7jzc7mkw5y,follow: Exchange (unnamed),exchange,1797463360,spend
@@ -470016,7 +470049,7 @@ bc1qcua5cyjgcvqnnkgwegqvzx6vegnnzhwhtnd5gv,follow: Exchange (unnamed),exchange,1
 bc1qcua7ualjrgruyg8stxyvclhwspfj3sxey9jw8d,follow: Exchange (unnamed),exchange,1797287066,spend
 bc1qcua86tj9azdgshqjjuppjxtvp5dstqgdkwawun,follow: Exchange (unnamed),exchange,1797363796,spend
 bc1qcua8l4aq3kupdz5sg9qh0qt9ny2ut99y28prc6,follow: Exchange (unnamed),exchange,1797053250,spend
-bc1qcuaadd93ujs06ytavmpufg2tq0m3gwm5009js3,follow: Exchange (unnamed),exchange,1797485310,change
+bc1qcuaadd93ujs06ytavmpufg2tq0m3gwm5009js3,follow: Exchange (unnamed),exchange,1797487906,change
 bc1qcuaca5j63l84093sxqs42m4zucgr74u2wq3f3x,follow: Exchange (unnamed),exchange,1797414074,spend
 bc1qcuackwa4df4vay5el3833f4u3kewhhg3u7wd0r,follow: Exchange (unnamed),exchange,1796607476,spend
 bc1qcuaeqhes7zfudun3g3eg56c5ee73gje2u755da,follow: Exchange (unnamed),exchange,1797111102,spend
@@ -472509,6 +472542,7 @@ bc1qcycdy09adx2jv4n2nhdce49zqq8k4f7q9mynul,follow: Exchange (unnamed),exchange,1
 bc1qcyckuu4v8vekj88uv8s5xh4nt7ffuue9myaa6r,follow: Exchange (unnamed),exchange,1796942847,spend
 bc1qcycl2ga48vjprq2v3pk2m37h4kt49xh8grqz20,follow: Exchange (unnamed),exchange,1796438500,
 bc1qcycmw8y8uy6wsmyqu6tulq4gvwwuajygewrz3f,follow: Exchange (unnamed),exchange,1797448004,spend
+bc1qcycnl4dt6rf6lfcdq4etm6sefez0k4x35e89p2,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qcycperf65qe7q4j9uuwmtk9yrmz5hwrxj023rk,follow: Exchange (unnamed),exchange,1797453694,change
 bc1qcycpzepzhnl7xrlvlt8cdsh2kf4wjvj8lsle0q,follow: Exchange (unnamed),exchange,1797096970,spend
 bc1qcycrfrae24eqrkzjlzqqgdpw9uuufy5jl2eddk,follow: Exchange (unnamed),exchange,1797451477,spend
@@ -473942,7 +473976,7 @@ bc1qd0sd2yw69j5n9r95jde02ypltj4s0hr3mhmfgu,follow: Exchange (unnamed),exchange,1
 bc1qd0sd95c8r0s40cy9ymuqz9f2e96xx9ulhtft9q,follow: Exchange (unnamed),exchange,1797485673,spend
 bc1qd0sfxg926dtn2da7h599vz99n2wx04lvap44ss,follow: Exchange (unnamed),exchange,1796611328,spend
 bc1qd0sgmz4sm33qfd8l46r5mlhtyjlwhcw4m4jktg,follow: Exchange (unnamed),exchange,1797011362,spend
-bc1qd0sjymn04pqmujks099egu5n5ykdhjpzm5h3uu,follow: Exchange (unnamed),exchange,1797487906,change
+bc1qd0sjymn04pqmujks099egu5n5ykdhjpzm5h3uu,follow: Exchange (unnamed),exchange,1797488998,change
 bc1qd0skeg9g7ts8v3dy9qrj589twesr9xpcdmhazf,follow: Exchange (unnamed),exchange,1796534508,spend
 bc1qd0sms8x2xw3f328k6vjflffvjcmvun5zw5l368,follow: Exchange (unnamed),exchange,1797122520,spend
 bc1qd0srpk802r5h23xgm5zrpdg2y6n73dxkuh56nq,follow: Exchange (unnamed),exchange,1797431033,spend
@@ -474909,6 +474943,7 @@ bc1qd3eac98yrt92p49m0vq3u0fn66vdy48etuau6v,follow: Exchange (unnamed),exchange,1
 bc1qd3ean6u5l23uu408a8zs3h20gnm0krwkqu3l2j,follow: Exchange (unnamed),exchange,1797400569,spend
 bc1qd3eaq658shymgxvqplmha7rc240fay4lnaqur3,follow: Exchange (unnamed),exchange,1797101016,change
 bc1qd3eavsqntz72usk0fmhtqj979uw77vc8ppdtun,follow: Exchange (unnamed),exchange,1797138737,spend
+bc1qd3ecfna62p37s73yxnygv09xncmrfwzfheuntr,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qd3edzu8z888t9gjtx72emmguwl2ayqayjch7el,follow: Exchange (unnamed),exchange,1797342268,spend
 bc1qd3efzyzsj3u6ql7dpy6790lywycsd50jvvzghk,follow: Exchange (unnamed),exchange,1796701456,spend
 bc1qd3ehraa9nhjx4tr8d898r2xytkty67xwpp95c5,follow: Exchange (unnamed),exchange,1797259915,spend
@@ -479875,6 +479910,7 @@ bc1qdcqnfd8jdetfhd2nctkntgak39zl4sjt6n83zp,follow: Exchange (unnamed),exchange,1
 bc1qdcqnp4unn6mdjxg4zeyfuka89ypwe95lpfxgah,follow: Exchange (unnamed),exchange,1796421590,
 bc1qdcqnx2pmkg99u0tnc6cfu33y5s50gy5l37s95v,follow: Exchange (unnamed),exchange,1797327641,spend
 bc1qdcqtxke6mrxz94365k3g37mpc904wq3qqye9fx,follow: Exchange (unnamed),exchange,1796589518,spend
+bc1qdcqvellyk27tkt2eqhga09y8rjw2zkw64cez25,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qdcqvw07lnfw2rhfasfmlyjv05u0zk7v0rpan83,follow: Exchange (unnamed),exchange,1796479443,
 bc1qdcqxpg2uq2cmymwtfke05g26vnrc0dcm6xt5f8,follow: Exchange (unnamed),exchange,1797094291,spend
 bc1qdcqxrus37h2wysf3zl0m2n259ggv3yk29yzq39,follow: Exchange (unnamed),exchange,1797030497,spend
@@ -503127,6 +503163,7 @@ bc1qejfwh6r37zsmdd574x3feg3yke9fr7ma045n3g,follow: Exchange (unnamed),exchange,1
 bc1qejfzfyg45vmx6hyxsvs2q2pu6fw9j7a7znusz0,follow: Exchange (unnamed),exchange,1796549369,spend
 bc1qejg06en4fvwdvke3vu45x5ccmvcwkfen7q4ljd,follow: Exchange (unnamed),exchange,1797437412,spend
 bc1qejg0732cnzrtckar33ljzx9wv46t4np6lg4d0n,follow: Exchange (unnamed),exchange,1797326785,spend
+bc1qejg2r0gx55hr6am2p4382yg7hz02kalklvvswt,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qejg2ydur2npyacxpqa4zqtpw9cl3em5vxw553y,follow: Exchange (unnamed),exchange,1797330394,spend
 bc1qejg3sdvelcdhs39ys4dgdyaxndv4j3g0gy6h85vahl8rr8uhfrvsh2xx95,follow: Exchange (unnamed),exchange,1797430665,spend
 bc1qejg6hglehawfgymn0lxv2lx36rx9gm96dxa7py,follow: Exchange (unnamed),exchange,1797368605,spend
@@ -509371,7 +509408,7 @@ bc1qeupyxdk03r47ap8p59s8ylh7w3dqlu094lgjqx,follow: Exchange (unnamed),exchange,1
 bc1qeuq3ud8na7527wtln29l94x4sf068fx8ppyu4w,follow: Exchange (unnamed),exchange,1796603720,spend
 bc1qeuq3zy67q0uz9ys0xfq8fawtc33m4pj8h2gjyf,follow: Exchange (unnamed),exchange,1797356753,change
 bc1qeuq5vtck993y5wf7zj42xr8vnk885wdygzy552,follow: Exchange (unnamed),exchange,1797431677,spend
-bc1qeuq6y9vunv9pshpzc3p8t94wvs836e2ahpjd0z,follow: Exchange (unnamed),exchange,1797487906,change
+bc1qeuq6y9vunv9pshpzc3p8t94wvs836e2ahpjd0z,follow: Exchange (unnamed),exchange,1797490314,change
 bc1qeuq9grky3jt33wwuv53y3mdgvagz4dwufukpg5,follow: Exchange (unnamed),exchange,1797451477,spend
 bc1qeuqej6g4h9k3cd237hl423xgwk03l43xfst9ug,follow: Exchange (unnamed),exchange,1796600554,spend
 bc1qeuqf4p2t3s9gn6vea84x44mkg5u8sgs9gad5fu,follow: Exchange (unnamed),exchange,1796614438,spend
@@ -511512,6 +511549,7 @@ bc1qey6mtr4wn8r49ssdalc798fh2qx9ek4ux8g87f,follow: Exchange (unnamed),exchange,1
 bc1qey6nu02ty4mk5e9q705sjduf3darvuh67nmv48,follow: Exchange (unnamed),exchange,1797353130,spend
 bc1qey6pdau8v8djnfm6ss4h9ggknysv0g87z0cdr2,follow: Exchange (unnamed),exchange,1797472962,spend
 bc1qey6q8vwnnl7te923hzaxj754gs7g6r6yk4rt35,follow: Exchange (unnamed),exchange,1796614438,spend
+bc1qey6qqq97sa7cra8a0tj9vs30eve9rq8p8hk8u5,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qey6tfmdw9m76jsj3rn8mzcaew85sarw8cx9z8d,follow: Exchange (unnamed),exchange,1797463790,spend
 bc1qey6wazk6mh5pepxkg8udczqn0s0v7sfj2m0x2r,follow: Exchange (unnamed),exchange,1797182032,spend
 bc1qey6wh4nmzmwnnp3kjl9j4p69kz98damewvvyvz,follow: Exchange (unnamed),exchange,1797463360,spend
@@ -516076,7 +516114,7 @@ bc1qf6ke0aacvm3k2l7e5gunsn80fnxh0juhk7cq8x,follow: Exchange (unnamed),exchange,1
 bc1qf6kex7d3xww89tf8ldfgprtm5q854sscqvt6jl,follow: Exchange (unnamed),exchange,1797363796,spend
 bc1qf6khhutrfujtyujmecp22qf8zaqxjsy2gyhacw,follow: Exchange (unnamed),exchange,1797184671,spend
 bc1qf6kjn3fnffc9mcmjtl9nq0zwmpw6qm6zr49tpj,follow: Exchange (unnamed),exchange,1797459391,spend
-bc1qf6kjw7k0u4dw973wuw5zy75fkmwrhcwrf4zdru,follow: Exchange (unnamed),exchange,1797490314,change
+bc1qf6kjw7k0u4dw973wuw5zy75fkmwrhcwrf4zdru,follow: Exchange (unnamed),exchange,1797490670,change
 bc1qf6kl2j48fgydvz04uvfll57ttry37hgygscrnljsynqg3hsmu5gsvd0xug,follow: Exchange (unnamed),exchange,1797314738,spend
 bc1qf6klmrxyqzeskk63uhg88a6t8gwagdsl9vrlfe,follow: Exchange (unnamed),exchange,1797324209,spend
 bc1qf6kq382502vhgwvy9e98kvurzrsvl2dhes6ewz,follow: Exchange (unnamed),exchange,1797269561,spend
@@ -523883,6 +523921,7 @@ bc1qfl5yugclcjv37488vxauy8plascp8uq28c5cu40awt976dy7e3qsdtkrfu,follow: Exchange 
 bc1qfl64zasl0qnjvmc8xu7n2jhtudf2vn4wdvfhgm,follow: Exchange (unnamed),exchange,1797267799,spend
 bc1qfl67l2wfzracask2cnvnr7calg24jd77vjne7m,follow: Exchange (unnamed),exchange,1797122520,spend
 bc1qfl6c6kqzzvgtfp5rwce0qkvupcnmgjhnp8p8h6,follow: Exchange (unnamed),exchange,1796640433,spend
+bc1qfl6ctzwtefer2heugctge5f68zvcgsyvkshcd4,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qfl6d9j7pq0tnuxqthkfypdaa0njxp049w5e5rq,follow: Exchange (unnamed),exchange,1797269561,spend
 bc1qfl6eym8292r4vt7pp5tzwmuq9y5m8lxaal67nx,follow: Exchange (unnamed),exchange,1796559247,spend
 bc1qfl6jpfkqzrum73wka4c59cpzev3w62y0u602g4,follow: Exchange (unnamed),exchange,1796882612,spend
@@ -545746,6 +545785,7 @@ bc1qgpm8er93py3j9vjqz75lzkqh2ql220z25u5vat,follow: Exchange (unnamed),exchange,1
 bc1qgpm9qswdtg6z42wah85s48wpa989hs0sezu84l,follow: Exchange (unnamed),exchange,1796604921,spend
 bc1qgpmccacsazpxx08ngdmel7r7xk6mf577um88ve,follow: Exchange (unnamed),exchange,1796495829,
 bc1qgpmhp9089jsmhkauet5x6rwcfft0way5t007v0,follow: Exchange (unnamed),exchange,1796597311,spend
+bc1qgpmpaknzcd52nn7swmhlpqgwza4u2uaqf7v4mp,follow: Exchange (unnamed),exchange,1797490670,spend
 bc1qgpmrhe6m0h46w4kl3d9rxvupq9df59q7vy2wrc,follow: Exchange (unnamed),exchange,1796438500,
 bc1qgpmttz3qm05uqwdxz6k8k7ckpnavxgcf9ddeuk,follow: Exchange (unnamed),exchange,1797478388,spend
 bc1qgpmufcvyp7l74uyk0naw6x22uj9c3vmzjxvfv7,follow: Exchange (unnamed),exchange,1797343027,spend
@@ -550662,6 +550702,7 @@ bc1qgxqlgj4da6hs593mtvjlmqp8lz0psgrdsucl657u9kawamlsfthslw5kql,follow: Exchange 
 bc1qgxqm00xt6wryq4r4tsc85kg5a4lf83ee25jhyr,follow: Exchange (unnamed),exchange,1797405346,spend
 bc1qgxqnjaghe5d94wcv47hrmkeyugncwaw2ds8hrt,follow: Exchange (unnamed),exchange,1796520846,spend
 bc1qgxqtujxmdh0f9ev0mk58hjtlrcaclk7rm7zj90,follow: Exchange (unnamed),exchange,1796622252,spend
+bc1qgxr0gkv8kjev6c0svq6j8jkcj5pud3lz2w8nn7,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qgxr37g8dgz2mqq7adgy2s27j94lfx87dc0gg8y,follow: Exchange (unnamed),exchange,1796697447,spend
 bc1qgxr6r9j8e35yfsc2vch6sultepfv3gnvafg6gs,follow: Exchange (unnamed),exchange,1797351336,spend
 bc1qgxraf05wzxsrq74fdcavcu2scla8r4qaqlpdlf,follow: Exchange (unnamed),exchange,1797128363,spend
@@ -551826,6 +551867,7 @@ bc1qgzp0a2qavp99qsah5r6k2yerafcuzhftj03rtn,follow: Exchange (unnamed),exchange,1
 bc1qgzp2358fgl6jteaygewq8f7rretjg5j2gnjlh5,follow: Exchange (unnamed),exchange,1797237635,change
 bc1qgzp3mv2jtyudusrn4mpyj8dgsn5ywwlf9r8fge,follow: Exchange (unnamed),exchange,1796527452,spend
 bc1qgzp6mfuxs73fpr2vvqq37th9zhcgpvhpj4lkrp3nd3kjy5zt7p7q2sxd9p,follow: Exchange (unnamed),exchange,1797460773,spend
+bc1qgzpa05u60z8avas7gk3q797xcrwzehq7kenyzw,follow: Exchange (unnamed),exchange,1797486339,change
 bc1qgzpa8h69ym7genv6ev9qv2ldlvvh0hasdkslfs,follow: Exchange (unnamed),exchange,1797249081,spend
 bc1qgzpfqcd6jumpsfjj0vltc65hgll09z8u6f9zn4,follow: Exchange (unnamed),exchange,1797289673,spend
 bc1qgzpgklcpsss6jw3ur5g0e6kkkqymc5hgnalhkx,follow: Exchange (unnamed),exchange,1796633514,spend
@@ -557265,6 +557307,7 @@ bc1qh9pq0y4lsg0wacuhhyt8v555sfjp9yqszf0lsp,follow: Exchange (unnamed),exchange,1
 bc1qh9prf6yfkqf9xa3un2reuk4xx6w0047qxa5739,follow: Exchange (unnamed),exchange,1797438871,spend
 bc1qh9prglmx5rjfmq4f60yjajfh757j54p564m6pa,follow: Exchange (unnamed),exchange,1797423672,spend
 bc1qh9prlzsmyzxgadvqhsyktzzsvcew7cgz67630h,follow: Exchange (unnamed),exchange,1796614438,spend
+bc1qh9ptfhk90wcnc4g6xvp5kcqq2wevv2dxd56f72,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qh9pvag3mly88v0rxl8dwzmf32ma7jfzcdk99lg,follow: Exchange (unnamed),exchange,1796640433,spend
 bc1qh9pvnnljgzaxj63dw2tkl57synt9f956e20ynl,follow: Exchange (unnamed),exchange,1797464630,spend
 bc1qh9pw37qsuyl4adz0rkyjq5fp5nhx8ed785hfzw,follow: Exchange (unnamed),exchange,1797224097,spend
@@ -558474,7 +558517,7 @@ bc1qhcjm7u2qsv0rsr8pvsw4pt9zep2hqgtzckdtc7,follow: Exchange (unnamed),exchange,1
 bc1qhcjpe6t2rprucxsdqwyl4g6q6akk0xpc34gpy2,follow: Exchange (unnamed),exchange,1797299780,spend
 bc1qhcjrxhrv60xcczrtt35akmqnx9a9d4238gdxvp,follow: Exchange (unnamed),exchange,1797431677,spend
 bc1qhcjum6uf8pqzguct8pu0yl4k435x2zyjqch80e,follow: Exchange (unnamed),exchange,1796448192,
-bc1qhcjuxnww9cujre5g4clhmq2d9vrhmvky6k23aw,follow: Exchange (unnamed),exchange,1797486773,change
+bc1qhcjuxnww9cujre5g4clhmq2d9vrhmvky6k23aw,follow: Exchange (unnamed),exchange,1797487906,change
 bc1qhcjuy9t937zt90fqh6vyhq3yq5a7ypt09sr7lr,follow: Exchange (unnamed),exchange,1797172769,spend
 bc1qhcjvchdpeltqkemeuvek5cgdcx3lxf6yg6vhxk,follow: Exchange (unnamed),exchange,1797414365,spend
 bc1qhcjy8dkrzguskwmjvlq0uglnpjeqrkkxceu9j5,follow: Exchange (unnamed),exchange,1796833945,spend
@@ -562622,7 +562665,7 @@ bc1qhk9872sltu4alqwys5hxh4yt9cn8fg4l6c9d6p,follow: Exchange (unnamed),exchange,1
 bc1qhk99kvy7u6x2nc72ptfl7dlmx7q59qmuvdjsv0,follow: Exchange (unnamed),exchange,1797163130,spend
 bc1qhk9adcmvazl7syd4uf8y6ja23wmek2nznp2x3f,follow: Exchange (unnamed),exchange,1797490670,spend
 bc1qhk9aw0xnsqqwwlv9jdp7ezdpr5czf89d6ydfxp,follow: Exchange (unnamed),exchange,1796618765,spend
-bc1qhk9awx0fw9e85e0x449jqcpczke9pq7fj2urtp,follow: Exchange (unnamed),exchange,1797482140,change
+bc1qhk9awx0fw9e85e0x449jqcpczke9pq7fj2urtp,follow: Exchange (unnamed),exchange,1797487906,change
 bc1qhk9faa0jhf0kyl5pyuj9ych2dc32jexz4fsmmk,follow: Exchange (unnamed),exchange,1797163130,spend
 bc1qhk9fpgewpktehzqmexfktksvk5refeuhg3p44x,follow: Exchange (unnamed),exchange,1797467733,spend
 bc1qhk9jrevm2k578d5vtd2zv5ntfd2sq5z4c6sn49,follow: Exchange (unnamed),exchange,1797094951,spend
@@ -568577,7 +568620,7 @@ bc1qhv3m74mp52t5u5p6ajltw5wyswgssw8a780ap6,follow: Exchange (unnamed),exchange,1
 bc1qhv3nc9g5gxw8vtes84e9pffrcm0qlqaqjqa4h9,follow: Exchange (unnamed),exchange,1797230024,spend
 bc1qhv3nlzak5q2hcxr280du4ax9np7zx3uqa22afk,follow: Exchange (unnamed),exchange,1796534508,spend
 bc1qhv3qxa2q3v0skg5uhfyx2vamjcw59hn3d0n4xg,follow: Exchange (unnamed),exchange,1797322701,spend
-bc1qhv3s2emxjpdssj7ml5mzlz4d0unq2ggzepqfml,follow: Exchange (unnamed),exchange,1797484463,change
+bc1qhv3s2emxjpdssj7ml5mzlz4d0unq2ggzepqfml,follow: Exchange (unnamed),exchange,1797487906,change
 bc1qhv3ufkj5hx3avqka7hcme2tw0q45x0y8u227e5x2jy8t74ac3czsns59hx,follow: Exchange (unnamed),exchange,1796430052,
 bc1qhv3v2dtt4vw6y77wvqc09rk9hdyfj0rgl76p5t,follow: Exchange (unnamed),exchange,1797367730,spend
 bc1qhv3vf5tg7pxvhg62pe0ffmexja4r7cv6xt6jmt,follow: Exchange (unnamed),exchange,1797476816,spend
@@ -573517,6 +573560,7 @@ bc1qj47dsung5hhcsdhkwz9xqcpgn9xup3tajw6zx3,follow: Exchange (unnamed),exchange,1
 bc1qj47ekgr89fhkqyen67wmj4wj5cu43jzlhtngx0,follow: Exchange (unnamed),exchange,1797267799,spend
 bc1qj47gvdgrrfz4r5arwpar2xekjyexsz2whcmuap,follow: Exchange (unnamed),exchange,1797385231,spend
 bc1qj47hp8pjldcuphy3zej2fw7x2u2gxjf89yq5ht,follow: Exchange (unnamed),exchange,1796649854,spend
+bc1qj47je22lh53nmyj8k4j5zau72ua6k987h83gp7,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qj47ksw66028ng083ses8ut9dqq04klsuvtllej,follow: Exchange (unnamed),exchange,1796448192,
 bc1qj47n2fwkju98wkkjmch48ge7fqfvkvh7xexktfmt5d8ve3tda0xqk8swsd,follow: Exchange (unnamed),exchange,1796623123,change
 bc1qj47nf3htme7a2xpmy7qanm3srtdh6ldsz9gkl7,follow: Exchange (unnamed),exchange,1796614438,spend
@@ -576635,7 +576679,7 @@ bc1qj98xzs3p47zeejt7533sl64a9qql2ja8vzty3q,follow: Exchange (unnamed),exchange,1
 bc1qj9906yxyx8hu5gg0qcjljsr9qdwa3x2ghqvn6t,follow: Exchange (unnamed),exchange,1797270824,spend
 bc1qj993yqzglc3sg3ac8tlyjm9t0tr5wjs075m3t8,follow: Exchange (unnamed),exchange,1797396244,spend
 bc1qj996cafgghgjuf3mhkcanpk2wzr6nup3w3atwz,follow: Exchange (unnamed),exchange,1797431053,spend
-bc1qj997heglnu0rxuzpentxj9eawaw9wfku3hdnq0,follow: Exchange (unnamed),exchange,1797487906,change
+bc1qj997heglnu0rxuzpentxj9eawaw9wfku3hdnq0,follow: Exchange (unnamed),exchange,1797488998,change
 bc1qj998esu37v9jfywqrjmrmnge0peffpzmjcwptx,follow: Exchange (unnamed),exchange,1797054599,spend
 bc1qj999annm4hhj700dcwrxstsv5dhqtyzgxut7r0,follow: Exchange (unnamed),exchange,1797387920,change
 bc1qj999c0pqgqx9qkvlkg083s5jfl828qs6gnn22s,follow: Exchange (unnamed),exchange,1796701456,spend
@@ -578073,6 +578117,7 @@ bc1qjcqy5unnlq3hhyhwr74hlnxesvwnmxzkp39yk8,follow: Exchange (unnamed),exchange,1
 bc1qjcqz6tx2fs3e7yq53q7sl9w4upclpu9zvjf8km,follow: Exchange (unnamed),exchange,1797053656,spend
 bc1qjcqz7qmx85e4zythmf8xsczsnqqc7l3ahhcpqm,follow: Exchange (unnamed),exchange,1797364637,spend
 bc1qjcr044fxhrzj6ekjz9qgnn4vsks3c06spzw4kv,follow: Exchange (unnamed),exchange,1797372810,spend
+bc1qjcr0t8qlgz36d2nex5hrh04j3gh8jd9yyek5a8,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qjcr294sn0guaphcaxlxp56m4pfw7enx7veaedt,follow: Exchange (unnamed),exchange,1797320517,spend
 bc1qjcr3vwlhk0etcvsncn6r792n9mwql2z9t727uc,follow: Exchange (unnamed),exchange,1797317442,spend
 bc1qjcr4uvclzn9urmkwujeh434nnj7v6fmpxmmewh,follow: Exchange (unnamed),exchange,1796434592,
@@ -581139,7 +581184,7 @@ bc1qjhttcp8a0r5mswkdz9rql2zsfnx2mcemk6fnq9,follow: Exchange (unnamed),exchange,1
 bc1qjhtwtg6c07xpz9cxza8970umcmp9m8xzrw454z,follow: Exchange (unnamed),exchange,1797181994,spend
 bc1qjhtys0qtnw8ejn54dsz667q4njrgd50ydm007h,follow: Exchange (unnamed),exchange,1797203981,spend
 bc1qjhu2kygy5aalgq7mhp42svxelwvvpja4da5w4d,follow: Exchange (unnamed),exchange,1796633514,spend
-bc1qjhu3sywjcwhnuf7gy4n73lmf07tmqcvfpq2q0r,follow: Exchange (unnamed),exchange,1797486773,change
+bc1qjhu3sywjcwhnuf7gy4n73lmf07tmqcvfpq2q0r,follow: Exchange (unnamed),exchange,1797487906,change
 bc1qjhu5nekrlh6jy0zqq3g8c76g4a80w53xkmgks0,follow: Exchange (unnamed),exchange,1796478301,
 bc1qjhud8uw90utxh9uyurrcw9njnlq9pxwh488euu,follow: Exchange (unnamed),exchange,1797105544,spend
 bc1qjhudddrqyn2hj4k2u2azuh52an0aud4eufn5uz,follow: Exchange (unnamed),exchange,1797061065,spend
@@ -582226,7 +582271,7 @@ bc1qjknwwyu7fmf5egxr6cppxrcnddwqxy3msyemud,follow: Exchange (unnamed),exchange,1
 bc1qjknx75tkr80gtymmn7xgyamcnlk80zuphe73n9,follow: Exchange (unnamed),exchange,1797400569,spend
 bc1qjknxvje09juy75f3dkynz25h3u3ul7mefshu7p,follow: Exchange (unnamed),exchange,1797452747,spend
 bc1qjkny6wxlhxll3dpq4wntzkkjtknx8jzyeh0cxf,follow: Exchange (unnamed),exchange,1796700356,spend
-bc1qjknyxjx6yys3h82tq2l9dzw5q039wxgjtm449m,follow: Exchange (unnamed),exchange,1797488998,change
+bc1qjknyxjx6yys3h82tq2l9dzw5q039wxgjtm449m,follow: Exchange (unnamed),exchange,1797490670,change
 bc1qjkp24h9kqmzwq0kn0gnj2wvf7s873z5st74vw03mpcmy32m2vras3ksmxr,follow: Exchange (unnamed),exchange,1797396767,spend
 bc1qjkp4kza8wleaw9ek5pjjex90q8pa2n3lmelhxe,follow: Exchange (unnamed),exchange,1797344125,spend
 bc1qjkp5d22wwn6utx60xayzyj7nkxlr3f4h6d4g0v,follow: Exchange (unnamed),exchange,1797085522,spend
@@ -590962,6 +591007,7 @@ bc1qk0chg3scruaak0jcne6wg4dmpak59mc2pakkex,follow: Exchange (unnamed),exchange,1
 bc1qk0cqq3lvh3rexp7kp6wke6nt9kxvahpe9gtgwr,follow: Exchange (unnamed),exchange,1796782823,spend
 bc1qk0cr6832mjvd0ecjd4w4swr9uz0rl54tdeu7ty,follow: Exchange (unnamed),exchange,1797254282,spend
 bc1qk0cryr8zlzvwca4r4yuhe7qk7xjg5gxzkzzg6u,follow: Exchange (unnamed),exchange,1797369276,spend
+bc1qk0cs2nwe2mukwkxl9qycecnldkhh0rxvgrtgpn,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qk0cswyhg23pu5gsrqlf33mupag6j89d8kw36p9,follow: Exchange (unnamed),exchange,1797055213,spend
 bc1qk0ct8yaf2nfcg492vtw54h4xnn7uk3uqt3acj6,follow: Exchange (unnamed),exchange,1796642349,spend
 bc1qk0ct9m6mrpj0xnfyqesa6qgeenfq3m66t6554d,follow: Exchange (unnamed),exchange,1797463790,spend
@@ -593521,6 +593567,7 @@ bc1qk5l0t6x5jcszh4p3e7awmwfjpy93q02602rpax,follow: Exchange (unnamed),exchange,1
 bc1qk5l0wh0maqfwfwpktqvnmmy6j4n5498cpgqxz4,follow: Exchange (unnamed),exchange,1797403789,spend
 bc1qk5l2jagecewccjhpd00cgrvwuz6r45l3rrhh89,follow: Exchange (unnamed),exchange,1797354558,spend
 bc1qk5l2le2gckrey7l7j0neftcpuxaaqm3djdesfkxtxn6qephtsauq3vctvq,follow: Exchange (unnamed),exchange,1796560982,spend
+bc1qk5l40flj9h7x5c5fx9yvpshzlsg50zvcawjqds,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qk5l4txevm5sr7rpu47heuw59l79txdrnd3wsaw,follow: Exchange (unnamed),exchange,1796697183,spend
 bc1qk5l4yxe4tu2dp2kdzvezagxrwj8dwl3czr6jgy,follow: Exchange (unnamed),exchange,1796552911,spend
 bc1qk5l8qmyqwu2yhjvrl0qrmhmz3ycc7acmdgy5xa,follow: Exchange (unnamed),exchange,1796833645,spend
@@ -594423,6 +594470,7 @@ bc1qk736sz8umw74xwcupjkw5vq978j5xw9lur2y25,follow: Exchange (unnamed),exchange,1
 bc1qk738z33uj4csuy8v7h4pk5r6rwnz984w6m69vh,follow: Exchange (unnamed),exchange,1797330394,spend
 bc1qk738zd4dlk4ya9q56nazjd997yafxpsaqlx685,follow: Exchange (unnamed),exchange,1797216618,spend
 bc1qk73a0ru62vtj6uq3ts6fclcy0kx7xvjf7dczdh,follow: Exchange (unnamed),exchange,1797416571,spend
+bc1qk73dvuhkjp06ul8enz0w0xxewz4j9alryerdhq,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qk73f70zppfm6f80av5m7tgmz7lfh603keg0fqw,follow: Exchange (unnamed),exchange,1797338493,spend
 bc1qk73fl0wx5d4aezamamadgac8hznysmqlfrfrqr,follow: Exchange (unnamed),exchange,1796449454,
 bc1qk73g4ra2yjq2cuydg0a770e6jrjh5mdjc38s6g,follow: Exchange (unnamed),exchange,1797194505,spend
@@ -594504,6 +594552,7 @@ bc1qk77dla2z9d7jved24duy2jxa9wyx2gwgcuxghm,follow: Exchange (unnamed),exchange,1
 bc1qk77hdfv0sjx2v83n4wahy2th3vtzh4ycc3l5kd,follow: Exchange (unnamed),exchange,1797382400,spend
 bc1qk77hfudgkt7gtlk9x0xhay52ehkpxf8w2rp67f,follow: Exchange (unnamed),exchange,1797009892,spend
 bc1qk77jf28smmz324dmr343whz6253jmnak5860dl,follow: Exchange (unnamed),exchange,1797008887,spend
+bc1qk77ld4wp6r9yypz7mzr88wl8u6ts3le0rhj2aa,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qk77ppmmmrz6rxxggah6e3ez6ad5z3zavp46qr4,follow: Exchange (unnamed),exchange,1797455707,spend
 bc1qk77qye5tleauag7wuzk59aw0q7mgf29wq3axdh,follow: Exchange (unnamed),exchange,1797294934,spend
 bc1qk77t6t0k7mktrq7sqf0dwmz9wukyaym9qd9n94,follow: Exchange (unnamed),exchange,1796622008,spend
@@ -594974,6 +595023,7 @@ bc1qk7y2e4vlz3kfcsf820svh9cgu3sgpjetmj35s7,follow: Exchange (unnamed),exchange,1
 bc1qk7y3a7a6m5tszajkdhkgenskk56csdhsqwaqgu,follow: Exchange (unnamed),exchange,1796534508,spend
 bc1qk7y675ernjawywse293qdxugj4qy426waevkc5cv3azcy4zgyrhqtx5gx2,follow: Exchange (unnamed),exchange,1797484463,spend
 bc1qk7y6sddyy28z6wjv740xv42nlrw65svl7ez4jt,follow: Exchange (unnamed),exchange,1797127796,spend
+bc1qk7ydka7vsunm8dm5x54r58pap5nacg8z496cf7,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qk7yesakq5g7lla705lty3u9m3m3mzarvr2umrf,follow: Exchange (unnamed),exchange,1796622008,spend
 bc1qk7yg52t68ndveep23nx5vhatsypw0fvvr9c2l6,follow: Exchange (unnamed),exchange,1797031116,spend
 bc1qk7yhnjhqmjfgzr00n39lyysm87vrrrm8rhag46,follow: Exchange (unnamed),exchange,1796649854,spend
@@ -600867,6 +600917,7 @@ bc1qkjrhlvnqcmmxmxhetj9w6j4vlawmauhnf6eydx,follow: Exchange (unnamed),exchange,1
 bc1qkjrjxz965j8pglncd0ngaulglgl573xw2xhqn542dk6l5nwuhawqyfejrl,follow: Exchange (unnamed),exchange,1796829189,spend
 bc1qkjrksdkdxa8kplgesd80jsdqhez693tgtaw6as,follow: Exchange (unnamed),exchange,1796448192,
 bc1qkjrl5snkv90449kzha0wh43e2uv5csmf207hwn,follow: Exchange (unnamed),exchange,1797458981,spend
+bc1qkjrm702p7hyzn4e36nvry96dcz9gth7kadmx2f,follow: Exchange (unnamed),exchange,1797488998,change
 bc1qkjrnsu2nywu2txuhug4z0uck5edv374dyakv9p,follow: Exchange (unnamed),exchange,1797319220,spend
 bc1qkjrqd20wl2nhpcmuyvydkdswsyamlg6r72y54g,follow: Exchange (unnamed),exchange,1797036267,spend
 bc1qkjrrfpd2p88xlcv236m3u0nswsy9j3ljsss4fp,follow: Exchange (unnamed),exchange,1797455907,spend
@@ -608389,6 +608440,7 @@ bc1qkx4hdp2pjwk7975a29j4l5j79jh98unlxcgs2a,follow: Exchange (unnamed),exchange,1
 bc1qkx4jyq5f4s2608y8vsp7vj6ukqc5v79nprqdrp,follow: Exchange (unnamed),exchange,1797249884,spend
 bc1qkx4k0yvy9v0a0mcv5avrqpl5x9kv7c5ws2qcrm,follow: Exchange (unnamed),exchange,1797248768,spend
 bc1qkx4kd8w6v2ckxdumrehhs8dxnra38htg54l5rk,follow: Exchange (unnamed),exchange,1796527884,spend
+bc1qkx4kdv03fqmzznyw0egh04jna8j4jq6h6z47xp,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qkx4m8ydktxwevwagj87eskl4jkr2r0cjdaq8n0,follow: Exchange (unnamed),exchange,1797356753,spend
 bc1qkx4qcn68cafss2pryhd8e235hnm6wumhq5jwyp,follow: Exchange (unnamed),exchange,1797219115,spend
 bc1qkx4ra0rvz7qzy5svfs7e66n5lsvuydy4jnvefv,follow: Exchange (unnamed),exchange,1796606535,spend
@@ -620406,6 +620458,7 @@ bc1qljv086x4nexjm8vhpw0emezjlj4npn5nsujc3g,follow: Exchange (unnamed),exchange,1
 bc1qljv2har38yfejnf76zxwjl3tsse4zh3w5wl028,follow: Exchange (unnamed),exchange,1797483544,spend
 bc1qljv6h074fznju9h53mrs8cytfk60d642klpxtd,follow: Exchange (unnamed),exchange,1797182032,spend
 bc1qljvcftqhgt6dgqnn9npcyj0fezef3ds6q37nkd,follow: Exchange (unnamed),exchange,1797216618,spend
+bc1qljvdc0gkw3tg6qjh9z9hj9dhh8m20dkghhy2tm,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qljvefrlklda0ls0g0hjg5nwxduv9kvaahmaevg,follow: Exchange (unnamed),exchange,1796622008,spend
 bc1qljvgjtw4lnl8r34dxfu5myu5fgg3e7cjyvfdl9,follow: Exchange (unnamed),exchange,1796501764,
 bc1qljvh4uda5xgzyr22lak3xjkcjl6qdau7r4zyjy,follow: Exchange (unnamed),exchange,1797094951,spend
@@ -626241,6 +626294,7 @@ bc1qluljvec2v6gkwht5csutqmkzzcmnem6tc0qxee,follow: Exchange (unnamed),exchange,1
 bc1qlulljf20u6qrg44dfew00487t3y74wqflnuluy,follow: Exchange (unnamed),exchange,1797403789,spend
 bc1qlulrfxqx095nsvyuhv4km72jpv4ulfevh3e8lv,follow: Exchange (unnamed),exchange,1796778072,spend
 bc1qlulrjcpq74hy083j7vwcc9des5qlnca5p0sgxg,follow: Exchange (unnamed),exchange,1797111102,spend
+bc1qlulwdfr7nqaxqfhjy8394vtd5h6n7jhzpffxx6,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qlulwjsckw45esz9mzgyle407zx5sh82k7mwnqk,follow: Exchange (unnamed),exchange,1797291857,spend
 bc1qlulxaulr8qwdk3sf2cjjg0ewnktq4xhzhz2f3e,follow: Exchange (unnamed),exchange,1797280846,spend
 bc1qlum36qksj40mctlcaqghlcm9f5r28t8lr9xyg5,follow: Exchange (unnamed),exchange,1796448192,
@@ -629192,6 +629246,7 @@ bc1qlzkh7r3fkz3wszkf6m66uhz895me5g57m9hj4f,follow: Exchange (unnamed),exchange,1
 bc1qlzkj28jt7uk26dzqpze2qm6lnhmntjmea2hzaj,follow: Exchange (unnamed),exchange,1796517050,change
 bc1qlzkklwqke8sxllamzjx09qvvwe29z98kes5ljj,follow: Exchange (unnamed),exchange,1797005390,spend
 bc1qlzklex4qfxm0vu80lly2zrswjcdfhycje43xcx,follow: Exchange (unnamed),exchange,1796524828,spend
+bc1qlzkmvwe2rvj0kwgwhhgnqdyhyh7vx3dve5w2c8,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qlzkn5fq2gyjfygsuz5uk53jxjyyfnwwu425naa,follow: Exchange (unnamed),exchange,1796512746,spend
 bc1qlzkp7n9hyg0wxk0ghkwpfku65dl465js66cfjl,follow: Exchange (unnamed),exchange,1797082962,spend
 bc1qlzkpmpd5juucn07sf05fkrhpg7ucmzctu9e6xn0s9qncnfr36egqqjq99m,follow: Exchange (unnamed),exchange,1796433544,
@@ -629460,6 +629515,7 @@ bc1qlzzvms9za8pcw6c90vnt4l7tqam9evreszzp8w,follow: Exchange (unnamed),exchange,1
 bc1qlzzvwwddjc3rf3h8mda89h40ury3tge5m0qlaf,follow: Exchange (unnamed),exchange,1796527795,spend
 bc1qlzzyjjgf5a9nxefxw2yf09jv89g7hgwl76zaze,follow: Exchange (unnamed),exchange,1796516498,change
 bc1qm000kz6rz9edr6308mp5sqyrcnjrx9m8mq0ccq,follow: Exchange (unnamed),exchange,1796747316,change
+bc1qm00288excerfptcxv8zk20qz2ng2xfludtp8vm,follow: Exchange (unnamed),exchange,1797487906,spend
 bc1qm002hjdlyxe7ck3a3a8sucsw2ewjv29gjl9ktk,follow: Exchange (unnamed),exchange,1796542131,spend
 bc1qm006k2u3edv623atsyuge49wwxyngmm4ak36eq,follow: Exchange (unnamed),exchange,1796620065,spend
 bc1qm0075zgang7ejcq8aum90stnjprspu6wqxaaew,follow: Exchange (unnamed),exchange,1796618527,spend
@@ -629973,7 +630029,7 @@ bc1qm0teqrw7rurp8jfa47e36v2f6sqjh8qpl2waqq,follow: Exchange (unnamed),exchange,1
 bc1qm0tftvmuuw9j9wj00qcug53gypwmwajqgg5laq,follow: Exchange (unnamed),exchange,1797351336,spend
 bc1qm0thsah9mxae4qh7tvcvv3au3n9vrjp59hg38e,follow: Exchange (unnamed),exchange,1797242254,spend
 bc1qm0tjsc4t3qtpa6pqquz7hp06qg94hnq3qq8knu,follow: Exchange (unnamed),exchange,1797084796,spend
-bc1qm0tlqx2jttedz4m9k7yedjymuj4kl87nr304ns,follow: Exchange (unnamed),exchange,1797490670,spend
+bc1qm0tlqx2jttedz4m9k7yedjymuj4kl87nr304ns,follow: Exchange (unnamed),exchange,1797487906,spend
 bc1qm0tpcgx35yum47k3kc6f4nj580dpsdcthq09lm,follow: Exchange (unnamed),exchange,1797472962,spend
 bc1qm0tpude8y49k9wh5yv7jx5h5hz7plwt9y40tsasc7vglnyqp56xqt7txzn,follow: Exchange (unnamed),exchange,1796431915,
 bc1qm0tpvt3cm36t5ypmqu853g6u7uwssq6uknaexc,follow: Exchange (unnamed),exchange,1797465758,spend
@@ -630814,6 +630870,7 @@ bc1qm399mgkpldvepv9guvf54rgkghge4vpt9fa4dl,follow: Exchange (unnamed),exchange,1
 bc1qm399upjkn7a4q5d962z7u5rjhldy7xtgqnkwkp,follow: Exchange (unnamed),exchange,1796648027,spend
 bc1qm39akendfnqwzlw2tll870aleaj5s5vz79lxrj,follow: Exchange (unnamed),exchange,1797323735,spend
 bc1qm39csd08d633mw7r9wyk6sycpl8x273eapmwpf,follow: Exchange (unnamed),exchange,1797418401,spend
+bc1qm39d6dlv7tvlxn0hvf6xw3w95ggrpptgqq6h8e,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qm39f2sgjrp8y5s3td325ulgq93qdc3nas0shxz,follow: Exchange (unnamed),exchange,1796640996,spend
 bc1qm39gls87prxpep0ng6mltjyapahxn0mggf9av5,follow: Exchange (unnamed),exchange,1797205468,spend
 bc1qm39nf68es5sqjn9qq82crn6zfhn697azvafwcq,follow: Exchange (unnamed),exchange,1797467486,spend
@@ -658562,6 +658619,7 @@ bc1qnj78qeshw33mmpksnza8l580daxrde77d503vs,follow: Exchange (unnamed),exchange,1
 bc1qnj7c9h7mjczsx0v8tv3czduaqmrvjsxghyv6hm,follow: Exchange (unnamed),exchange,1797224097,spend
 bc1qnj7cwwtaj6ma60awyzcy7xcv8esqr0ggx5e3n5,follow: Exchange (unnamed),exchange,1797437879,spend
 bc1qnj7dkfxmu6tn386ayj9sfphfx62nfywckafy8l,follow: Exchange (unnamed),exchange,1797166786,spend
+bc1qnj7e3ze7zpmy6npn0rxq5t0vjepzrp44dh839l,follow: Exchange (unnamed),exchange,1797487906,change
 bc1qnj7g3w0p2m4q4xnnmzmgf73vtvqaan0n6yg32c,follow: Exchange (unnamed),exchange,1797385231,spend
 bc1qnj7hdjyjfeacnlqrcg6dnvwz34thu3q9enuvek,follow: Exchange (unnamed),exchange,1797121010,spend
 bc1qnj7hmdn9kzu72tsu07aqavaggkgn8gjzwhfvnl,follow: Exchange (unnamed),exchange,1797464702,spend
@@ -663438,7 +663496,7 @@ bc1qns9ntcaa3ynjweee8ltd49sq0at0yuz9nuxz3f,follow: Exchange (unnamed),exchange,1
 bc1qns9p0c7cqadyaes78ntzx3gkeq9dq7rut64pve,follow: Exchange (unnamed),exchange,1797286033,spend
 bc1qns9p6gja7prjs06g6pyucm3yk6hxk0hu56yxf8,follow: Exchange (unnamed),exchange,1797005390,spend
 bc1qns9p7t3aqdf7dzjtu3mqyyxa9up9tmsr6xw9cr,follow: Exchange (unnamed),exchange,1797134790,spend
-bc1qns9quspe2wt2q4xymmj59pxpz4ysjhafs3xzqy,follow: Exchange (unnamed),exchange,1797486773,change
+bc1qns9quspe2wt2q4xymmj59pxpz4ysjhafs3xzqy,follow: Exchange (unnamed),exchange,1797487906,change
 bc1qns9r2ayuh3gu3x9xhcakcy2fpldrv6d705ppwaec66yhvtqvxktq6zf46t,follow: Exchange (unnamed),exchange,1797047143,spend
 bc1qns9v96lzyvy9cpl5xp480fl0g3y6ekc7p03zv7,follow: Exchange (unnamed),exchange,1797270502,change
 bc1qnsa2z9jj6xeujs3dw3z638hr5emcxr45hv5p4t,follow: Exchange (unnamed),exchange,1797418675,spend
@@ -676385,6 +676443,7 @@ bc1qpfjuemy0hyqw6qkz90u5z5w2aumdjpv5p8x7fw,follow: Exchange (unnamed),exchange,1
 bc1qpfjwn7m4ltvfn600rzv60rt83guaj2c2a35ky4,follow: Exchange (unnamed),exchange,1797105544,change
 bc1qpfk0w79jezehw6kxl48rk459asj693dmgpu0wf,follow: Exchange (unnamed),exchange,1797210354,spend
 bc1qpfk3aw3e50uf7zuahvsrux0htdded4kcajyztn,follow: Exchange (unnamed),exchange,1797383001,spend
+bc1qpfk4r5cenapd27f4k4slealqgzm7z86lez82th,follow: Exchange (unnamed),exchange,1797487906,spend
 bc1qpfk52r6lf92wxy0vfdw2zslmam274p3r35mnww,follow: Exchange (unnamed),exchange,1797071275,spend
 bc1qpfk6nsm9073ajrjgxhgft0laa5q20a4kvqj25f,follow: Exchange (unnamed),exchange,1797172213,spend
 bc1qpfk7kxuvtf7njemgu6xdhet76982rfp882zt7g,follow: Exchange (unnamed),exchange,1796831690,spend
@@ -677114,7 +677173,7 @@ bc1qpgt73w3gays0cqc98z5vzzn0ekr64lgvaydaam,follow: Exchange (unnamed),exchange,1
 bc1qpgt84090gej2xulxsfu69udqywmgx0mrttm95w,follow: Exchange (unnamed),exchange,1797129067,spend
 bc1qpgt8dvegpncsuvy38x84lmx2x6cxu3z96p3lx9,follow: Exchange (unnamed),exchange,1797379367,change
 bc1qpgtd37q9wz8hmc8ncj566zekl8vn5f32c8xcp3,follow: Exchange (unnamed),exchange,1797126742,spend
-bc1qpgtdfen5f9jarq2kzfnelfut2nyt8vyp5sv5qt,follow: Exchange (unnamed),exchange,1797486773,change
+bc1qpgtdfen5f9jarq2kzfnelfut2nyt8vyp5sv5qt,follow: Exchange (unnamed),exchange,1797490670,change
 bc1qpgthwzfa975d8yf68697w6yyrccm0833vf495w,follow: Exchange (unnamed),exchange,1796495829,
 bc1qpgtkt9e2jdz0y6tn9z9mm9y7fyhqzrx6sg5g3s,follow: Exchange (unnamed),exchange,1797174366,spend
 bc1qpgtlf2ztz4g2v2gps5tgfc6excsgn06r43uts8,follow: Exchange (unnamed),exchange,1797000783,spend
@@ -680820,6 +680879,7 @@ bc1qpnxajr65zw8jkju4p8wtv6sppvn2ndaen9x4q5,follow: Exchange (unnamed),exchange,1
 bc1qpnxawnhuzvzdladffqa2tfd7cgs5lcjj8wdy2n,follow: Exchange (unnamed),exchange,1797455907,spend
 bc1qpnxdgf5wtlysze6epxf0hvded8mxykwlxe0gyk,follow: Exchange (unnamed),exchange,1797343027,spend
 bc1qpnxedn5s78kfnlkapmp8fk5ts7zwxda2nzagpk,follow: Exchange (unnamed),exchange,1797418401,spend
+bc1qpnxfrg9xk8d28zjr7qt4kgr3545f534jjtyvpw,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qpnxfsn8y8dqqrmawn495sm3z5e4ffu8zfq0997,follow: Exchange (unnamed),exchange,1797245609,change
 bc1qpnxg6zk0x25pd626z9yxl3n25upzznh6pn4v7w,follow: Exchange (unnamed),exchange,1797351336,change
 bc1qpnxgnnugn9apzwtvaehv8m5zhfpqpuwy030uv8,follow: Exchange (unnamed),exchange,1796633514,spend
@@ -694065,6 +694125,7 @@ bc1qqct40t00a562tlm2nuxcvg9h9snmtq5umaz8h9,follow: Exchange (unnamed),exchange,1
 bc1qqct7xnqdhgdm9f260v7qxdddfqjtkwpx30j88y,follow: Exchange (unnamed),exchange,1797475071,spend
 bc1qqct8k3qup27h59jxsn2e2hhpsjwc6xr2ww0r8f,follow: Exchange (unnamed),exchange,1796700668,spend
 bc1qqct95x86zxfzkhxg3zqr7tlhglpz3twztftvup,follow: Exchange (unnamed),exchange,1797072769,spend
+bc1qqcta2lk3ehgya50agqg5nj95pfycn90mq366e6,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qqctas5768hck7d6m3pe3v67xephlp2qhkc3e7n,follow: Exchange (unnamed),exchange,1797364637,spend
 bc1qqctau75v9yv8d3u8ha3lqa4r5k7ln3xa36c3un,follow: Exchange (unnamed),exchange,1796618527,spend
 bc1qqctavhlks6svnxzmcq20lsuwrxdrd03r0sxufd,follow: Exchange (unnamed),exchange,1797440200,spend
@@ -699873,6 +699934,7 @@ bc1qqncndah6jelhm800wauzcmaqc2us6c32k7ufyp,follow: Exchange (unnamed),exchange,1
 bc1qqncp6ag2ccg2r9zghffnrqgygswp3pwpe3vnsu,follow: Exchange (unnamed),exchange,1797464351,spend
 bc1qqncql3xetxh4fufzjvfecc39dlvdwgdj690gql,follow: Exchange (unnamed),exchange,1797443022,spend
 bc1qqncu74cptwkj308k97ymxp9e357jx66w3ee5w5,follow: Exchange (unnamed),exchange,1797163130,spend
+bc1qqncuv34j92kg0c92n9qh7hsmlc20vautn5fpnn,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qqncxmc0z7x8ezhtkr64x33mka4ju79hk82vnmw,follow: Exchange (unnamed),exchange,1797337789,spend
 bc1qqnczvrg66m0zw20xf26jyyjkr6e7gglvtzc73g,follow: Exchange (unnamed),exchange,1797273101,spend
 bc1qqnd20hfdvzplarf5x3una8fd3rpy4trpvylffv,follow: Exchange (unnamed),exchange,1797216618,spend
@@ -707144,7 +707206,7 @@ bc1qr0acde867lqzhg92haczx0k36zprjgr8xqsxhu9mlwerpsj5enzqhvueas,follow: Exchange 
 bc1qr0adevhr04zsqzamjc8v5jh6cq90fc37as5rzq,follow: Exchange (unnamed),exchange,1796548052,change
 bc1qr0aflrhtd8lrwudq4c3zlzkh8gq04lk47a5ky0,follow: Exchange (unnamed),exchange,1797156025,spend
 bc1qr0aht2cdnya9r0r4tmskvylel5wxmmyj07j6ut,follow: Exchange (unnamed),exchange,1797027617,spend
-bc1qr0aje55laczey6cx0hv58mkr7un2j9a0s3tttc,follow: Exchange (unnamed),exchange,1797487906,change
+bc1qr0aje55laczey6cx0hv58mkr7un2j9a0s3tttc,follow: Exchange (unnamed),exchange,1797490314,change
 bc1qr0amq08mp7qvhphy7g8l0p078luye0nmegxgse,follow: Exchange (unnamed),exchange,1797330860,change
 bc1qr0arlfahgl7pprz2m78ww46lsr3up06kpmrjr5,follow: Exchange (unnamed),exchange,1796521905,spend
 bc1qr0auh9t5f76033es3z9st7e9m9han29s5wac86,follow: Exchange (unnamed),exchange,1797288741,spend
@@ -714827,6 +714889,7 @@ bc1qrey0wvl68xfw7vxs477h39jqjscv6wfppaq9y6,follow: Exchange (unnamed),exchange,1
 bc1qrey24fnq3e49z85pae27ejgjf8gmy35rqwyta0,follow: Exchange (unnamed),exchange,1797364637,spend
 bc1qrey2yfk7l2dq9gq7gedvwk0yqx6x63k5z0xlk2,follow: Exchange (unnamed),exchange,1797446374,spend
 bc1qrey65dlytkjcr5h3sh8uyr6x97d3ukkssk9zlx,follow: Exchange (unnamed),exchange,1796653432,spend
+bc1qrey7a0nzw3r700zdsn0tze5grn6v8gf0wa99xvc23xz43ml9qfaqzwhhzs,follow: Exchange (unnamed),exchange,1797487906,change
 bc1qrey8cu9eut9m8up6f8rewy2egawylvhpufp90u,follow: Exchange (unnamed),exchange,1797058199,spend
 bc1qrey98as4c2pj3w2axamxr695x94q74x9lk760r,follow: Exchange (unnamed),exchange,1797367730,change
 bc1qreya5s4e5ca38vzjycxx5rrcys6qykqyanyaaw,follow: Exchange (unnamed),exchange,1796638755,spend
@@ -715661,7 +715724,7 @@ bc1qrgewym6w8rrncre2t30d8ugnaapufjkvp7ryza,follow: Exchange (unnamed),exchange,1
 bc1qrgex2g52xvzfmm38llt7ugul62cm4wqfs8f4p2,follow: Exchange (unnamed),exchange,1796606535,spend
 bc1qrgf0zgtkspwgp8uyrvh5wyg644h8vqnduqc6zv,follow: Exchange (unnamed),exchange,1797218169,spend
 bc1qrgf2atyulw5n2nme5kvsvs3qvd45u9x9zm3xgc,follow: Exchange (unnamed),exchange,1797156480,spend
-bc1qrgf5770ep7k7a075a9ylz6gyh5847fzajhgkkl,follow: Exchange (unnamed),exchange,1797485673,change
+bc1qrgf5770ep7k7a075a9ylz6gyh5847fzajhgkkl,follow: Exchange (unnamed),exchange,1797486339,change
 bc1qrgf6rtvfc0qulh6trtx9uj0htywfqe373mu85w,follow: Exchange (unnamed),exchange,1797322795,spend
 bc1qrgf73yh0m0r5g42urr44wuvpxfa3eemmd7x2cy,follow: Exchange (unnamed),exchange,1797047143,spend
 bc1qrgf8kl9r70egjmlv2an79kyjaxlm2a8f2jxy9a,follow: Exchange (unnamed),exchange,1796610037,spend
@@ -718774,6 +718837,7 @@ bc1qrml9gaqg4jxqsv2ywukm74hmh4ttz8hxhv4u8w,follow: Exchange (unnamed),exchange,1
 bc1qrml9q5ue5ddhmytskcawwmrmh9x02euxgmznw7,follow: Exchange (unnamed),exchange,1797385231,spend
 bc1qrmlch2wflke9hfcw9zj8lj33rawtyu0f2gv0ec,follow: Exchange (unnamed),exchange,1797272579,spend
 bc1qrmldmmdkk3x0wygc8vcxd37sxl8reqwnz3h504q9atpqhevaj2ls7vnmcm,follow: Exchange (unnamed),exchange,1796449798,
+bc1qrmleyk0zhtgn9qf67cqrlcwfgmr94sx9v7lar6,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qrmlgmyg2c3dunnkz48gh28purxg6c68zcq36fl,follow: Exchange (unnamed),exchange,1797320517,spend
 bc1qrmlhuds0z0nc5pmmm08ccmjvsau6xe6vmqmxhc,follow: Exchange (unnamed),exchange,1797131481,spend
 bc1qrmlhxqaenfras9nkdjvh2t0l6ec5d3ychp06wz,follow: Exchange (unnamed),exchange,1796520846,spend
@@ -718863,6 +718927,7 @@ bc1qrmqkens3kcg3w9lcanc05clx7675z6yzeluqsv5fuuu0exm99j0s4hq3aw,follow: Exchange 
 bc1qrmql4k8xawpq9xjtv6le0v7vx7egnv8w7p2qqx7wk8ggcykz9rzqlcg3y9,follow: Exchange (unnamed),exchange,1797355587,spend
 bc1qrmqm90lxpsr3kdcpnfcnr75r5s8lcvpeg5nfc7,follow: Exchange (unnamed),exchange,1797149459,spend
 bc1qrmqmjehcp0s69w99754sjx3nvamvnqhwm7ynve,follow: Exchange (unnamed),exchange,1797456705,spend
+bc1qrmqmrsx2kgj40j9jq5fp85ysggntl4uwu4lmlk,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qrmqpdjk0pr6e8w3mqhq7ydqmgq5csv5quwc8y5,follow: Exchange (unnamed),exchange,1796513438,spend
 bc1qrmqphq9gedl98ff04ze4qcapg74gkg3nyzjxxq,follow: Exchange (unnamed),exchange,1797455707,spend
 bc1qrmqqynpq8a0988erlqrauzyq3tzydrszsrn6q9,follow: Exchange (unnamed),exchange,1797242860,spend
@@ -719267,6 +719332,7 @@ bc1qrne2j2nxxwys3um5zdsrh9pcgyqu88tenvnmnc,follow: Exchange (unnamed),exchange,1
 bc1qrne2sl7h44umfr7cy5ggxlns7eyw5f9nk49nc3,follow: Exchange (unnamed),exchange,1796606630,spend
 bc1qrne4euh8v47c8lgmuqv5vls6p3v3parc52pvan,follow: Exchange (unnamed),exchange,1796701456,
 bc1qrne6k2gkvmdf3phghu3379lzf5a4llxnsg3mtd,follow: Exchange (unnamed),exchange,1797433531,spend
+bc1qrne7d2ty93csxm63mnhs3muu6vum4epxwne3jf,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qrne7srq0n279ghhldzaydft9tufa3582kk5q593afyg9f9yt55rsx9yevm,follow: Exchange (unnamed),exchange,1797439991,
 bc1qrne833thma9y556kfdnlpgvpjmk3e3etexvw8q,follow: Exchange (unnamed),exchange,1796701456,
 bc1qrneauv4yaj2qcjs4cyemruvgp96xj9vnaq6wqn,follow: Exchange (unnamed),exchange,1797083647,spend
@@ -721171,7 +721237,7 @@ bc1qrrn9wcf2gtlwvvuk6gfjdyul99n9vz44cjnfhc,follow: Exchange (unnamed),exchange,1
 bc1qrrnaac8fvjjgd6v0tpk9dvdf9zkfs907mfy6cf,follow: Exchange (unnamed),exchange,1797005972,spend
 bc1qrrndmn28hgt06vsj2a9k7ddawr80nm46w4a04z,follow: Exchange (unnamed),exchange,1797018997,spend
 bc1qrrnenggekp4rrvtpsekl2m67a592fmx9vq54dv,follow: Exchange (unnamed),exchange,1797341038,spend
-bc1qrrneuzyxvszj0yqd73ywgjc5s6taqxln2pvd5e,follow: Exchange (unnamed),exchange,1797486339,change
+bc1qrrneuzyxvszj0yqd73ywgjc5s6taqxln2pvd5e,follow: Exchange (unnamed),exchange,1797487906,change
 bc1qrrnhgywqzfzxnyad9ahtxxe4ms7htx2hyapy7z,follow: Exchange (unnamed),exchange,1796511046,change
 bc1qrrnhnugvf7njml5q02dvvrw6r0e50k0dn52q89,follow: Exchange (unnamed),exchange,1796611299,
 bc1qrrnk9zc73tp36cxljlhye2fdjg9vy2sw4gyh7t,follow: Exchange (unnamed),exchange,1797414365,spend
@@ -725909,6 +725975,7 @@ bc1qrzjjrqqehy65ddaaua9l0p4r8u4p490ckw5q5h,follow: Exchange (unnamed),exchange,1
 bc1qrzjm7rjqtj6jjmnnnu6vcfx6wtvz29l6w9qtqf,follow: Exchange (unnamed),exchange,1797235526,spend
 bc1qrzjpmknuvxcvmm08uyep5ruv02246f5gfttd63rw7lvs2s3fhhwqnu7gsy,follow: Exchange (unnamed),exchange,1796647271,spend
 bc1qrzjqfcl45ukap0tu7pt3ggqql6jpntq30z4sal,follow: Exchange (unnamed),exchange,1796589969,spend
+bc1qrzjur9vpe4vqt8rw5f72asev3juq7gpmqlfv5w,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qrzjwctmuc75aldh9we37g6xejrc8ktvhc07h8d,follow: Exchange (unnamed),exchange,1797379367,spend
 bc1qrzjwk8xxfg293gkjfmtrgz3jgtlhgup6jn26y3,follow: Exchange (unnamed),exchange,1797310756,change
 bc1qrzjxt65kq620c0mll9ja4ansexl84rrtpgmn3k,follow: Exchange (unnamed),exchange,1797114261,spend
@@ -729505,6 +729572,7 @@ bc1qs6jtp06guel5gjsclsrdyh8lssss6zvtpl8v7g,follow: Exchange (unnamed),exchange,1
 bc1qs6jttjl2swfshnzk0jr9edal5vp2sj2rhs3pjk,follow: Exchange (unnamed),exchange,1796589518,
 bc1qs6jufztjp392g2andnjnm3725hlnu7v8z0fdx4,follow: Exchange (unnamed),exchange,1797268213,spend
 bc1qs6jvxx8dghvyraj20gffx0e5dd52q72y2x6uf6,follow: Exchange (unnamed),exchange,1797005577,spend
+bc1qs6jynp6k6uulsvntp07fgyyps74sygff2eqr3x,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qs6k36rywscex2cha5h5jq8aj3fzx37y2wewy99,follow: Exchange (unnamed),exchange,1796642349,spend
 bc1qs6k5cntp9jr8xcvfz65pl8x6rdcelzw5hy9xj6,follow: Exchange (unnamed),exchange,1797081453,spend
 bc1qs6k7ak5a53ecyj0sfl2w0qlkjsrhzd35hmgdv0,follow: Exchange (unnamed),exchange,1797372673,spend
@@ -730852,6 +730920,7 @@ bc1qs8su0kxh42hu65f4gnvrxlzq34r2sutlctq0he,follow: Exchange (unnamed),exchange,1
 bc1qs8sw26gqgtqyl894fdgqh2e30923wmczy28wz9,follow: Exchange (unnamed),exchange,1796614438,spend
 bc1qs8sw7fvd23cv630qalhn40tygapda935hnycpw,follow: Exchange (unnamed),exchange,1796474109,
 bc1qs8syxjn3c6t238mdh8jvqkw62y8phxfe2y6gr4,follow: Exchange (unnamed),exchange,1796829325,spend
+bc1qs8t36ztqm0v0mnq2u3427ehplqd8efrpvqmm80,follow: Exchange (unnamed),exchange,1797488998,change
 bc1qs8t4zcmkd6p8ectlkm2dwx924pkmx3elw5vf69,follow: Exchange (unnamed),exchange,1797419517,spend
 bc1qs8t5hvatsxsq4shtfx2ne7sdk5am57cxj79vyz,follow: Exchange (unnamed),exchange,1796942515,spend
 bc1qs8t64zmv4t9qkuq6nwvpyf9s7ghmnea0ryzhal,follow: Exchange (unnamed),exchange,1797353912,spend
@@ -736568,6 +736637,7 @@ bc1qsk5gzxncupdn4pttxdtvqmuly9t8zchz477ash,follow: Exchange (unnamed),exchange,1
 bc1qsk5hld559leqt9v5mfxrrtkwewyxtq6e5at5u5,follow: Exchange (unnamed),exchange,1797174449,spend
 bc1qsk5j7y9wnckhexck4k3wxekd3dzd8vs7eqfz6d,follow: Exchange (unnamed),exchange,1797110061,spend
 bc1qsk5jxu49a0kq3dpjyjyegd3wap6z0jfms6dy9v,follow: Exchange (unnamed),exchange,1796602028,spend
+bc1qsk5k38xm7j4eznka8ppqhygsdtu2qn64edqgww,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qsk5kdcaxnxrjlvsz84q5xa44vqhr9ne397xf78,follow: Exchange (unnamed),exchange,1796697183,spend
 bc1qsk5mgymgar75r6mzerxmlxy7zc94wys3k733nc,follow: Exchange (unnamed),exchange,1797343027,spend
 bc1qsk5mhygvrvfwpfa27030mcpaf5utlp0lh9kjq7,follow: Exchange (unnamed),exchange,1796531333,
@@ -743730,6 +743800,7 @@ bc1qsxaefmfru62c379qf84pjs4urskxc8dml5635c,follow: Exchange (unnamed),exchange,1
 bc1qsxalssh6lj2ma0mqcdlrtvjuw89k5sxzv7j2vr,follow: Exchange (unnamed),exchange,1796614580,spend
 bc1qsxap69y4gdpmgrv74ewnt53pn67kgvedza7y5p,follow: Exchange (unnamed),exchange,1797110061,spend
 bc1qsxaqekucs7kr6zg3hx3j8p6gkuynxqz7vz5ync,follow: Exchange (unnamed),exchange,1797420652,spend
+bc1qsxayru6tpxa62yryvlvl7zypff8egu0e722gk7,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qsxc28z84ncj43etave6y7swd2nggdtqxrnxnv3,follow: Exchange (unnamed),exchange,1797053656,spend
 bc1qsxc39s8lpjl6qwc6yjdqdcf3mqqqx6drvdm02l,follow: Exchange (unnamed),exchange,1797061799,change
 bc1qsxc3qm5z3xpa24h763ktyf5zl88jgzg0cm3cr4,follow: Exchange (unnamed),exchange,1796524828,spend
@@ -743748,6 +743819,7 @@ bc1qsxd03veygkc0vmu5t7vf67vu5rwekmlsk0v5x2,follow: Exchange (unnamed),exchange,1
 bc1qsxd0c2685xahvuspvqqvul49gjqw0z0xq5pm7h,follow: Exchange (unnamed),exchange,1797400740,spend
 bc1qsxd6n7nwj2tf0krgf9qu50ppd2x79v654d9cnf,follow: Exchange (unnamed),exchange,1797138517,spend
 bc1qsxd72238z6uklgqtawzt6vrzn2yg5yp4p7ulp2,follow: Exchange (unnamed),exchange,1796543948,spend
+bc1qsxdc99skulvxul8aph3myv8kvtn99vpx8rez88,follow: Exchange (unnamed),exchange,1797490670,spend
 bc1qsxde9ljhuhrrkp5yeaagp2ehuaku6jg4cmwtcz,follow: Exchange (unnamed),exchange,1797194990,spend
 bc1qsxdeea6sd2q57jt365qz2m753e45l6gjca5x62,follow: Exchange (unnamed),exchange,1797386262,spend
 bc1qsxdlhywazeul4ch6wvwnj2y6u06wslfkluc25a,follow: Exchange (unnamed),exchange,1796642349,spend
@@ -745753,6 +745825,7 @@ bc1qt0mlcnlers637ct7sylccyp7ylsxp50ftfulfe,follow: Exchange (unnamed),exchange,1
 bc1qt0mmp4efqg3qsv2gzgayf0ke4zstnglfy3hdpa,follow: Exchange (unnamed),exchange,1797237635,spend
 bc1qt0mpgzn5mgu0gdnh0g32j02rauvwdkr2k8v4ujq686yguhkncy8s923y0z,follow: Exchange (unnamed),exchange,1797137197,spend
 bc1qt0mrdtemjsald5ley8dld7hrwrvlz4duu86kpq,follow: Exchange (unnamed),exchange,1797410058,spend
+bc1qt0mt9f70ckmd2hpqhrpkw93mlq36pklwv68t4e,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qt0mu2geltvpcwrc24l9dnd09g4hj2d33z0ekv0,follow: Exchange (unnamed),exchange,1797052197,spend
 bc1qt0mv2j004gk3yux3y60vw4s3kpq59x5pn344de,follow: Exchange (unnamed),exchange,1797250531,change
 bc1qt0mxpr7kkp4vjs2jq0dwhnd87456nhtjqkz6v5,follow: Exchange (unnamed),exchange,1797328029,spend
@@ -755771,7 +755844,7 @@ bc1qtjzm5330ukz0qqqyxvfxu75jecvey5q4mkfspj,follow: Exchange (unnamed),exchange,1
 bc1qtjznscm3x4c73sql9tghd3muk2tt66yx2wq29n,follow: Exchange (unnamed),exchange,1797134790,spend
 bc1qtjzq0pmqqpwc5j9nr076d602nt9cgjyflfu2r4gcwts7gpqatzws8mqdln,follow: Exchange (unnamed),exchange,1797217230,spend
 bc1qtjzq7gkeagn0h23kkvrkm3t8a0twz488adr2xy,follow: Exchange (unnamed),exchange,1797058879,change
-bc1qtjzsssnge0dtj8ewj7rsyuxtvfm8cafscskr7a,follow: Exchange (unnamed),exchange,1797485673,change
+bc1qtjzsssnge0dtj8ewj7rsyuxtvfm8cafscskr7a,follow: Exchange (unnamed),exchange,1797487906,change
 bc1qtjztazf8kvauz0p287kwv6dccqzyrg409hemkw,follow: Exchange (unnamed),exchange,1797458981,spend
 bc1qtjzy8wrjk8wewg3m2kyd2qr7qdvnnu06kcjpum,follow: Exchange (unnamed),exchange,1796781549,spend
 bc1qtk03zhmzyk0mgalz36jw6zg8pd6pteggkwarfueqs4vk94uea7msh3qyw7,follow: Exchange (unnamed),exchange,1796512746,spend
@@ -759972,7 +760045,7 @@ bc1qts3k94gn286gh6s7dznzhaspul87khwefmpyg3,follow: Exchange (unnamed),exchange,1
 bc1qts3nyd0g9kw509wj3g9d74hvh9ghx9tre90ux8,follow: Exchange (unnamed),exchange,1797425101,spend
 bc1qts3pkffasgew7t83rgslhmmt70r2qxuvservjp,follow: Exchange (unnamed),exchange,1797235526,spend
 bc1qts3q6ckn07xv7kxdvu3n4jljah3j0lp90kn9gz,follow: Exchange (unnamed),exchange,1796942847,spend
-bc1qts3rm8gljfefa32nzpljjhqxhm6r8eh24g4tfr,follow: Exchange (unnamed),exchange,1797490314,change
+bc1qts3rm8gljfefa32nzpljjhqxhm6r8eh24g4tfr,follow: Exchange (unnamed),exchange,1797490670,change
 bc1qts3sqpgs04s2gm8px4xc2y9d6l8zk4jqf0x27s,follow: Exchange (unnamed),exchange,1797460374,spend
 bc1qts3xy5ankyqh2qja4aqg0fhwmra2z8qfwmlj3k,follow: Exchange (unnamed),exchange,1797208360,spend
 bc1qts3y92wn4eztjqtx29tlkvkypseg2tn4jps3ch,follow: Exchange (unnamed),exchange,1797291097,spend
@@ -770324,7 +770397,7 @@ bc1quakr4f2uu9msh38c94p7ddd9g6zp3qqtr22tue,follow: Exchange (unnamed),exchange,1
 bc1quakv6kuv0jm7rt2kxgmgp29t7kycv9ef6aawz0,follow: Exchange (unnamed),exchange,1797472962,spend
 bc1quakvr6dkuk3hheqq80wn44nrcfd0kk2vqcf8yy,follow: Exchange (unnamed),exchange,1797260096,spend
 bc1quakvx0u9vrjz0f3cjrfz3z2g2uqdc97pjj4w7f,follow: Exchange (unnamed),exchange,1796632710,spend
-bc1quakwfufl4n4gg7zlrqk3fjghq4vlekndrp420t,follow: Exchange (unnamed),exchange,1797485310,change
+bc1quakwfufl4n4gg7zlrqk3fjghq4vlekndrp420t,follow: Exchange (unnamed),exchange,1797490670,change
 bc1quakwyf0t5uzax5ujzj4vus7r52ref7sgrh4kp8,follow: Exchange (unnamed),exchange,1797321298,spend
 bc1qual0p0rez7jlejfj38zckg8wypx4vtyafknwrq,follow: Exchange (unnamed),exchange,1796829325,spend
 bc1qual0wjzg8fayduz7dedgwzyw04n0xt9l4ldm7c,follow: Exchange (unnamed),exchange,1797472962,spend
@@ -773352,6 +773425,7 @@ bc1qugmesptxvweudtjkkkfjxxtusgt05a7j7lf7cq,follow: Exchange (unnamed),exchange,1
 bc1qugmjyz559dxufyy5muzcvg0qu0l9enczpks7hd9rw7qlfwr645sszrjhqe,follow: Exchange (unnamed),exchange,1797055213,spend
 bc1qugmpx7j7hkq074nlyvpvatcsqz58dttst0xjll,follow: Exchange (unnamed),exchange,1796436588,
 bc1qugmqavx39rynglxr8mu3z0n2ztnqhj25sld7mp,follow: Exchange (unnamed),exchange,1797344115,spend
+bc1qugmrndqss7zl8mnqckje4sh2ryez9x59enw76m,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qugms0s8hd0usx8357a8v7ys2wdtsdq2nh8afa2,follow: Exchange (unnamed),exchange,1797151161,spend
 bc1qugmtccvuk0fxx78kg5mqx38v49ullnfp42l6cd,follow: Exchange (unnamed),exchange,1796648675,spend
 bc1qugmvjf78wmgvg875nyhza98qpycu6swytydd6l,follow: Exchange (unnamed),exchange,1797460374,spend
@@ -777843,6 +777917,7 @@ bc1qupy2x39tjwqepkjvrglhnf5jdd9ke7mezegv65,follow: Exchange (unnamed),exchange,1
 bc1qupy4lgtqp9fyd89d4z4v4h25as85fzent0sa5v,follow: Exchange (unnamed),exchange,1796648405,change
 bc1qupy7j9ysued6lhmk47qvwh08ufffmvzjj0ph4z,follow: Exchange (unnamed),exchange,1797440200,spend
 bc1qupy886ml6gj8s2nhs7a6nhfeq9k59mpxprkvpl,follow: Exchange (unnamed),exchange,1797348726,spend
+bc1qupyf3ezr6xhp3v7tjypx22t5c8krzptly9tc04,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qupyfvztjsuxj536djectt88rufu46a68gyayvl,follow: Exchange (unnamed),exchange,1797322701,spend
 bc1qupygwvjnppkhfj5gmereh4kt6phv72mg8r0gn3,follow: Exchange (unnamed),exchange,1796829189,spend
 bc1qupyjl346p3eeedc0g6upvr3673nsar8rypvktc,follow: Exchange (unnamed),exchange,1797166557,spend
@@ -777915,6 +777990,7 @@ bc1quq3j2qnkkjn9u6493ya5mdukayyhujhl468wse,follow: Exchange (unnamed),exchange,1
 bc1quq3k5p2sgg8pkm9nlkuv3xey8a9r3ujznqy8cx,follow: Exchange (unnamed),exchange,1796469448,
 bc1quq3lp3d5qxmy63w3l4uwx5k0l3hcnq35evvfu9,follow: Exchange (unnamed),exchange,1797217230,spend
 bc1quq3lu5ks3syk36x3h798nhve6f8w3zt9edvw2n,follow: Exchange (unnamed),exchange,1796622356,spend
+bc1quq3mtzz8a38ayuc8rt7643s9akul0qxxtmp2nf,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1quq3p2wrmtvhjrk48tvxh0jktmc2ucwr2dlx6f0,follow: Exchange (unnamed),exchange,1797120350,change
 bc1quq3psd7cjyjzjuj6agaj2m5prahjxzkzahplet,follow: Exchange (unnamed),exchange,1796454050,
 bc1quq3s4x48cluqcpwlwxxjvj59zk7ndpmqqe7g5d,follow: Exchange (unnamed),exchange,1797171261,spend
@@ -779971,6 +780047,7 @@ bc1quth3us77ndrwdt7afp6twyzwvkjjtxwq3eh9fn,follow: Exchange (unnamed),exchange,1
 bc1quth4js3cwfv42z4rvsqd52dfut0ya2yuggex5j,follow: Exchange (unnamed),exchange,1796537309,spend
 bc1quth5a4xdm67dry8940zamhrhah5643m8ekvam0,follow: Exchange (unnamed),exchange,1796467780,
 bc1quth7r3zqn6wlthxdheyjlwe7q4g6kq8zll33fu,follow: Exchange (unnamed),exchange,1797481733,spend
+bc1quth86wf0gelmaxsnhvzfjpuv6m32f0mq36hesf,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1quth8u43zucrcqke9g5gyf8er4q7zxjgfxfptqg,follow: Exchange (unnamed),exchange,1797086379,spend
 bc1quthd328gsf53frzu59g68054ux7fjm4qgxgj3s,follow: Exchange (unnamed),exchange,1796622356,
 bc1quthggt5j8uplv09yfkzgrx7fdgd7hd7e2deevr,follow: Exchange (unnamed),exchange,1797243607,spend
@@ -783597,6 +783674,7 @@ bc1quzhstdluqdhkxjxle9vh7g93dy6xwjul9zg230,follow: Exchange (unnamed),exchange,1
 bc1quzht7gzmdmu4cnyqjzgpt20ccgkymssdul3h9y,follow: Exchange (unnamed),exchange,1796622252,spend
 bc1quzht804q2eh6x6cq9mynnw4s6k3pqfnrmmftyk,follow: Exchange (unnamed),exchange,1797454726,spend
 bc1quzhx2n6xleaxglf8vp9afl0mlec77nysttrs2r,follow: Exchange (unnamed),exchange,1797328029,change
+bc1quzhxtvtfy8yktuv8yx6mxac7yq0xnxx2smk4mm,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1quzhxzjnd39rzh0wgrrsfj585l7gdhneyc5leve,follow: Exchange (unnamed),exchange,1797344125,spend
 bc1quzhy7u9se6063zny2fc0gp9en6j6ragcytqhyd,follow: Exchange (unnamed),exchange,1797342268,spend
 bc1quzhz5ywcm2h9f5qw6kdnppa7n0defr28fnd0xz,follow: Exchange (unnamed),exchange,1797255122,spend
@@ -788009,6 +788087,7 @@ bc1qv7zu8zx3cah66du2uerrclcmxvd38nwecq68tm,follow: Exchange (unnamed),exchange,1
 bc1qv7zy3c565vmyu63elkyk4nf7sn30xxy2fplzf4,follow: Exchange (unnamed),exchange,1797257300,spend
 bc1qv7zy6a0hppz2auc7qj0y505nmd98xptafpg4yh,follow: Exchange (unnamed),exchange,1797118904,spend
 bc1qv800kycwwkdp65rcmrmnfgqxtknl7y3wpz5ydc,follow: Exchange (unnamed),exchange,1796527884,spend
+bc1qv800x4qcv304pfk459r85ck738j9v4jw66tqfh,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qv804rt94gufm3f3p2jm7yrsyrkknhp00ztscnx,follow: Exchange (unnamed),exchange,1797120361,spend
 bc1qv805c65hxymtphd4l9glnu58467z7s58ghfxrd,follow: Exchange (unnamed),exchange,1797091676,spend
 bc1qv807fe0rp62tc5l0clqlztdcy4pc820ed7er3s,follow: Exchange (unnamed),exchange,1797219115,spend
@@ -792343,6 +792422,7 @@ bc1qvg4cxg54jhndpavzc4cl6edl26f3x3rt3kllhy,follow: Exchange (unnamed),exchange,1
 bc1qvg4ee4afrpee3afrjz654c59d28dv0vts6h7w9,follow: Exchange (unnamed),exchange,1797235978,spend
 bc1qvg4hugmwvrk5tglw5hf67ywtaeyuppf0tyggms,follow: Exchange (unnamed),exchange,1796512746,spend
 bc1qvg4ktetl3679stlq8hqedn4s3h9gyvt87avcgh,follow: Exchange (unnamed),exchange,1797260570,spend
+bc1qvg4l5d25xcenpnuer3ahwfat6j72crew9t8t5d,follow: Exchange (unnamed),exchange,1797488998,change
 bc1qvg4m5pwessjrs6c7ah8l2ad7r4ae8csg6xweyd,follow: Exchange (unnamed),exchange,1796512746,spend
 bc1qvg4s0cwdddk9szfnk39cmt79asww5a7vmljuqtde3l3jdgez0r7qns478c,follow: Exchange (unnamed),exchange,1797285120,
 bc1qvg4t9yvcsczayhet3mwsder2z4hcql7rwjr8mk,follow: Exchange (unnamed),exchange,1796742143,spend
@@ -796502,6 +796582,7 @@ bc1qvp2kkqmdj0vhzvf6jjls9zvxhpafnjxypn9g73,follow: Exchange (unnamed),exchange,1
 bc1qvp2uyt0jwlpxxd6em5vhra07vc7ufqzkdx0tpq,follow: Exchange (unnamed),exchange,1796619036,
 bc1qvp2y058g7lx4u8dlryaqnlluquyua8q36qljcf,follow: Exchange (unnamed),exchange,1797069316,spend
 bc1qvp2za3acv0tyqvq4dhdrf2svzwq5t0uadt9z7p,follow: Exchange (unnamed),exchange,1796414853,
+bc1qvp32l3v8flehqkh008keut6fu8ddsxyuw6al39,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qvp3429gl6v8u9tt8kzkp2ne0n0r8w0rd088eu4,follow: Exchange (unnamed),exchange,1796560364,spend
 bc1qvp353dy4s9kp4gh8ayxjx07kahk8kcz3lvpnly,follow: Exchange (unnamed),exchange,1797414365,spend
 bc1qvp38glhkau4ugmwtny80mtdlrp55rvvaxu0zjy,follow: Exchange (unnamed),exchange,1797234997,spend
@@ -800095,7 +800176,7 @@ bc1qvv2grtxaj3zsdaa3h2839jzagahmnv8ts6q227,follow: Exchange (unnamed),exchange,1
 bc1qvv2j4ehy3fs8ny8qyhrdj0hxts895jqlu0dvhq,follow: Exchange (unnamed),exchange,1797161120,change
 bc1qvv2j7x6q5jchv5vzqwenylv7jk0wnrukgw5len,follow: Exchange (unnamed),exchange,1797056289,spend
 bc1qvv2k8d0rkr9xzlqy0farfm59c7fkgfj5e2w3wy,follow: Exchange (unnamed),exchange,1796625259,spend
-bc1qvv2k9mcjlyzrsctuttx8j99jn8zm0mn8hu8xjz,follow: Exchange (unnamed),exchange,1797487906,change
+bc1qvv2k9mcjlyzrsctuttx8j99jn8zm0mn8hu8xjz,follow: Exchange (unnamed),exchange,1797488998,change
 bc1qvv2kakn8x7p4nru0cfqptl7y0j20ey9295a0up,follow: Exchange (unnamed),exchange,1797253645,spend
 bc1qvv2mc4hy06z4g2vg445zc2swv4zmq3xpn5ux88,follow: Exchange (unnamed),exchange,1797482140,spend
 bc1qvv2unfylteeae20nzalrzdzscvh75p2ll6pn33nq0zyyk78400tshar2rl,follow: Exchange (unnamed),exchange,1797363069,spend
@@ -802278,6 +802359,7 @@ bc1qvyrt0fdpw9vfsu3muq522kdvh98hu9nrwtf2ux,follow: Exchange (unnamed),exchange,1
 bc1qvyrurfw9x4dfvxzvdgk00hqm5hlmr3wlkw95v7,follow: Bitfinex,exchange,1796520846,
 bc1qvyruu46kd85pj99xaaf90wfs5mrewzmlxuyfv7,follow: Exchange (unnamed),exchange,1796833945,spend
 bc1qvyrv6dwt0jsjdpp775cnmqves8t9jqlwcgpmpz,follow: Exchange (unnamed),exchange,1796479286,
+bc1qvyrw2x8zf4frn0vge65u8tf8apq9jz70htww2e,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qvyrylva533lj4jzwa9qryf8zftkk68npf4ntrm,follow: Exchange (unnamed),exchange,1797478108,
 bc1qvys0t5uptwcvrnd83lkkne6utcptrrrw6wqy3m,follow: Exchange (unnamed),exchange,1797355587,spend
 bc1qvys2m35v530u08x6x3cvre8edawkuv8fsvgl0x2ge3czsqc28pjsxlhasc,follow: Exchange (unnamed),exchange,1797215178,spend
@@ -811751,6 +811833,7 @@ bc1qwgqpfw63esffnq58sstfpt2flaadwmy3j46kdg,follow: Exchange (unnamed),exchange,1
 bc1qwgqrhd25ysgrlhhk7khmdcne52y7vfevt6gn56,follow: Exchange (unnamed),exchange,1797427149,spend
 bc1qwgqu3y2przvlnl09x9nggz5n8f7gflkxds5j90,follow: Exchange (unnamed),exchange,1797118904,spend
 bc1qwgqu7wtz0n48hnznj4s6335wprs9gxe046c63g,follow: Exchange (unnamed),exchange,1796545270,spend
+bc1qwgqu9v0mdr4r92edef7fn8nkwrz5k8aet7pjru,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qwgqw2terk8wdth4txelwqlzh9hzecawx6a4xtw,follow: Exchange (unnamed),exchange,1797271774,spend
 bc1qwgqw6yyxwcs5z7qjwsqfeua2nxal3j96mvagf6,follow: Exchange (unnamed),exchange,1796602732,spend
 bc1qwgqyqpkjj2vja9zrj5ugzx3jcx3xz9h5a8edag,follow: Exchange (unnamed),exchange,1796697447,spend
@@ -812142,6 +812225,7 @@ bc1qwhdr4th3w8w7kxk3ucgnxp8a5d8fl4j3f2zwkx,follow: Exchange (unnamed),exchange,1
 bc1qwhdrz5vysrrxppt0qd97z380zvp7ngcuasvmzc,follow: Exchange (unnamed),exchange,1797355587,spend
 bc1qwhdu0tv348frztvprmvmym27m99v9tu8wxyxue,follow: Exchange (unnamed),exchange,1797337914,spend
 bc1qwhdurc2r2jsn58xuvdv7et64k05dqw0uqmme34,follow: Exchange (unnamed),exchange,1797352932,spend
+bc1qwhdv4lszldn4d2a4zfnk0pn72kc7fz73xzf0nr,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qwhdwl699krcmehwpxnl8wxd8dy5r8e6k8w2swf,follow: Exchange (unnamed),exchange,1796781198,spend
 bc1qwhdxd305xjv3x8hq2w67kwfzvdeanq8s6rkmue,follow: Exchange (unnamed),exchange,1796484906,
 bc1qwhdz6v3d9lrvrpgec7sjsaa36vj4wx5mcaq9xt,follow: Exchange (unnamed),exchange,1797161809,spend
@@ -817630,6 +817714,7 @@ bc1qwskagchjsyskunncdtncfkx96xwmpj4a2t4aha,follow: Exchange (unnamed),exchange,1
 bc1qwskcjzmvym5vk2wksgaj9clgjafu7ee0rh3hdp,follow: Exchange (unnamed),exchange,1796640996,spend
 bc1qwskcxlkmsxf04juvlsf37rhtflttmyapc7ln4j,follow: Exchange (unnamed),exchange,1797359917,spend
 bc1qwskegp6ha57a3etsayy4mmrujqqym42xrv33xd,follow: Exchange (unnamed),exchange,1796616724,spend
+bc1qwskfx30h72paxnx67uxfc8lahpq48zv3z0a4v2,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qwskfzk6zyvdglm5c5fc4u7uakrjsr9znuf65we,follow: Exchange (unnamed),exchange,1797430665,spend
 bc1qwskgdp0qr0gfleag9ezerdnrfzw0vzsytvjytr,follow: Exchange (unnamed),exchange,1797440200,spend
 bc1qwskjw36ypxfughpqjqqgsencxs0g3nyv4kgt97,follow: Exchange (unnamed),exchange,1797140288,spend
@@ -822863,6 +822948,7 @@ bc1qx25sau97lxhz02uxcmrccke7crdd30e8wzfsmt,follow: Exchange (unnamed),exchange,1
 bc1qx25vnesznqyv92zjtetyjnxhnchlvms2srvrjv,follow: Exchange (unnamed),exchange,1796527795,spend
 bc1qx25x677u24g4ljq2uhk4px2rp08n05x6um8ywk,follow: Exchange (unnamed),exchange,1797472962,spend
 bc1qx25zqmc45wvktla3kv2tjj49varnvd9xmucsxx,follow: Exchange (unnamed),exchange,1796434592,
+bc1qx260yvtzg4mnu5l3dwdgxgv2ut7lf0nv5cvl0y,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qx262r0j9730l70ms0kchg8cctlm6zleksntnmv,follow: Exchange (unnamed),exchange,1796625259,spend
 bc1qx264nt7mrjetmfhytellfham73ndvukrk94j50,follow: Exchange (unnamed),exchange,1797318991,spend
 bc1qx26967r3f5fut66d4p5zsnea43cx8r0sx7qswg,follow: Exchange (unnamed),exchange,1797036267,spend
@@ -826939,7 +827025,7 @@ bc1qx8xc28kpcw3uh43rjzs9x0h4uxw7he9m93zxxf,follow: Exchange (unnamed),exchange,1
 bc1qx8xd920qzcwdwkh7j0lzp0gdfs4eyh26yjptj0,follow: Exchange (unnamed),exchange,1797270824,spend
 bc1qx8xdw4g3r7vl433jas4ltv0q48zf5c3sweq0nw,follow: Exchange (unnamed),exchange,1797197047,spend
 bc1qx8xe5msamgseracne3050z37mdlmsf34g3gq6z,follow: Exchange (unnamed),exchange,1796434592,
-bc1qx8xhhsjpsvhcemhjkcfdtn3asra0t8y3nc7pqu,follow: Bitfinex,exchange,1797485673,change
+bc1qx8xhhsjpsvhcemhjkcfdtn3asra0t8y3nc7pqu,follow: Bitfinex,exchange,1797486339,change
 bc1qx8xhyyurh4hysvrecm75qat6f6h5jured4nh0j,follow: Exchange (unnamed),exchange,1796945121,spend
 bc1qx8xk3upeg3gdp8pjnc0zlwfudm6837j4rcspp6,follow: Exchange (unnamed),exchange,1796781198,spend
 bc1qx8xktmtwxkxjac3cval6rtxhtxplx6ye3yfyj0,follow: Exchange (unnamed),exchange,1797319852,spend
@@ -827455,7 +827541,7 @@ bc1qx9u6lglsku6kr6zc4pwghh3q38qhudnjqu8w8k,follow: Exchange (unnamed),exchange,1
 bc1qx9u7p0mtsrtkh5afyecyhpe6pg7yh96jafjnnt,follow: Exchange (unnamed),exchange,1797338924,spend
 bc1qx9u86qe206r8et2779pvcuzrr6zq7qz969m2uu,follow: Exchange (unnamed),exchange,1797117809,spend
 bc1qx9u8r93klv0hkddfc8nlc7cx0vn7ugt9qvx85j,follow: Exchange (unnamed),exchange,1797181994,spend
-bc1qx9u9yvwzy35hwyfhjzwryjqdx2hhvpr8nd9m75,follow: Exchange (unnamed),exchange,1797487906,change
+bc1qx9u9yvwzy35hwyfhjzwryjqdx2hhvpr8nd9m75,follow: Exchange (unnamed),exchange,1797488998,change
 bc1qx9uamuket7dhna2dz6hc6dfdnzsrrpfswxm4m0,follow: Exchange (unnamed),exchange,1797266608,spend
 bc1qx9ueentcyqcz5puxuxp22474rkjmm60nwxgqdv,follow: Exchange (unnamed),exchange,1796484906,
 bc1qx9ug5h7wkasjq3ewpxdcwhd8q887lje3x9zchj,follow: Exchange (unnamed),exchange,1797031116,spend
@@ -829827,7 +829913,7 @@ bc1qxewkn2mhsv6c2n23kwcc75l96utr6m3l43yksn,follow: Exchange (unnamed),exchange,1
 bc1qxewmzs0ehy35y6h0lhz0dhddtxvhkqystsslgq,follow: Exchange (unnamed),exchange,1797368605,spend
 bc1qxewnhzp9v5dv7wf8q49p6se55dxv6hrfnvdhpf,follow: Exchange (unnamed),exchange,1797437474,spend
 bc1qxewprcxu74vmccgumsyzejxpmagnz269f2myhy,follow: Exchange (unnamed),exchange,1797475071,spend
-bc1qxewt22pn8l0d4uhv44dpyx0ya75x6ffwyv3zd7,follow: Exchange (unnamed),exchange,1797488998,change
+bc1qxewt22pn8l0d4uhv44dpyx0ya75x6ffwyv3zd7,follow: Exchange (unnamed),exchange,1797490314,change
 bc1qxewuk0tpen6l2ptdm5ja8lfzq80cwmr70ssz94,follow: Exchange (unnamed),exchange,1797330860,spend
 bc1qxewvpyc3jvqz86yqem3w2mf9cyney3nj2xrvu3,follow: Bitfinex,exchange,1797418401,spend
 bc1qxex0mrqe2vkmuyvx34a2z8gv52afs6auw4x5ts,follow: Exchange (unnamed),exchange,1797481733,spend
@@ -832041,6 +832127,7 @@ bc1qxjk8rvn48ad4zqjdz5pdk34pkk5plj6elr0ckv,follow: Exchange (unnamed),exchange,1
 bc1qxjk9wryggt4wle8shh22ea9jxtqc0e0k6ja5hu,follow: Exchange (unnamed),exchange,1797237635,spend
 bc1qxjkc97juhrrfhcjj3w7v7gxt52px9h24urnnex,follow: Exchange (unnamed),exchange,1797269561,spend
 bc1qxjkd24x8shn4ye7pw6ffjwjvyezmt85d3qq6sm,follow: Exchange (unnamed),exchange,1796442978,
+bc1qxjkd65xjn572ws67tg49fa75ttfy8gr5zd0x0m,follow: Exchange (unnamed),exchange,1797485310,change
 bc1qxjkdl3hdquqar8qkpq8tp0rsz0w3num2tcvk7y,follow: Exchange (unnamed),exchange,1797385231,spend
 bc1qxjkdvutgna2dw72mw7c3kqtwhh9tarefcaprpk,follow: Exchange (unnamed),exchange,1796559857,spend
 bc1qxjkey38jdr757rnr0scqfhzd4gvdh028rtyq2m,follow: Exchange (unnamed),exchange,1797212033,spend
@@ -842123,7 +842210,7 @@ bc1qy25tcmg3f0jlc2wlg5ld93dhp29zq3ys7uxsxd,follow: Bitfinex,exchange,1797216618,
 bc1qy25twfng3048razqrlrvegtq5c8uwzhzwuj88u,follow: Exchange (unnamed),exchange,1797237635,spend
 bc1qy25wy2gf8qe9ryrwmu3kuyapdm5ml0e2wq2wl8,follow: Exchange (unnamed),exchange,1797161809,spend
 bc1qy25yt86r953y4nvdsl3z5ukmrs5l60qsjtn9a9,follow: Exchange (unnamed),exchange,1797412372,spend
-bc1qy2607nw45ewkslk2ceel2dx69c2jgpfstmc64p,follow: Exchange (unnamed),exchange,1797485310,change
+bc1qy2607nw45ewkslk2ceel2dx69c2jgpfstmc64p,follow: Exchange (unnamed),exchange,1797485673,change
 bc1qy2640u5w2f9hj646tsl0r373rhe4sapwujqpac,follow: Exchange (unnamed),exchange,1797166557,change
 bc1qy2676e0fzgj2lywngssmvv9apywzvx078uasav,follow: Exchange (unnamed),exchange,1797290865,spend
 bc1qy26m58fulznj44an7x66u0xkfj85jhx4uncmu2xfjfcyuh3gtw0qyce0h8,follow: Exchange (unnamed),exchange,1796436860,
@@ -849279,6 +849366,7 @@ bc1qyfe7735ct54t6pfqg7u8469ttun3p78hdgunzn,follow: Exchange (unnamed),exchange,1
 bc1qyfe887ulj2f4ey0yljw8rq426wsa794tz4afl7,follow: Exchange (unnamed),exchange,1797048726,spend
 bc1qyfe8z5200rf5k0xpnm4scwg0zcfzq4mvdqf3jr,follow: Exchange (unnamed),exchange,1797006509,spend
 bc1qyfedqrtcrdwnnrvm2pjff6gcy0023784p4ncup,follow: Exchange (unnamed),exchange,1796527452,spend
+bc1qyfedv99fv7p7wsg065euekpmmdjlw2d7ate04y,follow: Exchange (unnamed),exchange,1797490670,change
 bc1qyfefp7exytqshehr9n27xda2gznp5eykn7e484,follow: Exchange (unnamed),exchange,1797455907,spend
 bc1qyfel3vg0v8wtntvdls589em5cjv78yghnxew0e,follow: Exchange (unnamed),exchange,1796622008,spend
 bc1qyfelfw4sw93v4rxxmew8p9hnpp334kckdgfevr,follow: Exchange (unnamed),exchange,1797312816,spend
@@ -854961,6 +855049,7 @@ bc1qyr0e4crlqezmjkprxe2vue5dhdzda6lt7gdaxe,follow: Exchange (unnamed),exchange,1
 bc1qyr0j43tctw5ca5gp7tpqyc8qyrc5l28dkkemgu,follow: Exchange (unnamed),exchange,1797180399,spend
 bc1qyr0lrltu2qdyhe30202pj0ksqcgx4hdnnu4jy9,follow: Exchange (unnamed),exchange,1796553067,spend
 bc1qyr0nawydwajte6a82zpx4csgmd8kufprh0ptza,follow: Exchange (unnamed),exchange,1797473312,spend
+bc1qyr0pdr62c5t9utudftgcssxxwl272mw26fv544,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qyr0q8yvc85kwp0qlp98dvu6426zez2yawratlg,follow: Exchange (unnamed),exchange,1796533326,spend
 bc1qyr0w0ewhvz03j57q9gyaj9axy8pxk5ejklvlvh,follow: Exchange (unnamed),exchange,1796622356,spend
 bc1qyr0wpps4hx62v0t847qctatesxqxddvsldazec,follow: Exchange (unnamed),exchange,1797204912,spend
@@ -857677,6 +857766,7 @@ bc1qyvfxcajwmcrm60883w53k227mqaff2c3868yxg,follow: Exchange (unnamed),exchange,1
 bc1qyvg0lrksmu9rsqsp5nf92gkugfa0gj3uxkjzmm,follow: Exchange (unnamed),exchange,1796542283,spend
 bc1qyvg23vmvdrfnfh22q6rzqa8pm6ql3jnwjyekf6,follow: Exchange (unnamed),exchange,1797219115,spend
 bc1qyvg2kx02k2m4ztazd8vld8a5ct68pd60adr5sa,follow: Exchange (unnamed),exchange,1796622008,spend
+bc1qyvg4fwl45d0kxv0scg89p45yhpd6kwy2em7hlf,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qyvg606xvj6500xx0g7xv47u6qz73vfjxjsqquv,follow: Exchange (unnamed),exchange,1797104140,spend
 bc1qyvg8cxkutg83dl89ss9h6qjkrclwfr88slymzs,follow: Exchange (unnamed),exchange,1797368605,
 bc1qyvg9amrlhcg7tjmft5quqllkcw7new48vld0ly,follow: Exchange (unnamed),exchange,1797235526,spend
@@ -866828,7 +866918,7 @@ bc1qzcrkgs8qle6u6wqe7vy4hdtajgfackj2shkgq4,follow: Exchange (unnamed),exchange,1
 bc1qzcrlcjd5dpgjemprzse2wkhm9kpplwpezwq2ef,follow: Exchange (unnamed),exchange,1797076825,spend
 bc1qzcrljn33f832uu39uj3tr73w7ayzqsszllewn0,follow: Exchange (unnamed),exchange,1797479236,spend
 bc1qzcrm7zu8ny9zm758j5kmtuhf62wg0e23nctq6h,follow: Exchange (unnamed),exchange,1797178588,spend
-bc1qzcrmhvgkyjx569gf2d827z8vuhsw294h040qmt,follow: Exchange (unnamed),exchange,1797490670,change
+bc1qzcrmhvgkyjx569gf2d827z8vuhsw294h040qmt,follow: Exchange (unnamed),exchange,1797487906,change
 bc1qzcrngzv0w2ps2y86vene8a05jeeycf293tl8fx,follow: Exchange (unnamed),exchange,1797317442,spend
 bc1qzcrpcsp3t8ku94cge047f7z88adv0rnaulrqdp,follow: Exchange (unnamed),exchange,1797186692,spend
 bc1qzcrrlf5m2xm2n86d9nvyvv7efert9yhjmd6q6u,follow: Exchange (unnamed),exchange,1797258941,spend
@@ -867445,6 +867535,7 @@ bc1qzdsa35vxegtnacuyxapasp7e2muzkmrf8y5dyz,follow: Exchange (unnamed),exchange,1
 bc1qzdsdg9vcecgp9v4uq0sq8pm89xecwuslsfm0p8,follow: Exchange (unnamed),exchange,1796632710,spend
 bc1qzdsh0fkw5yxgw8hkl6svu787cgdnq23wz9ah3pzf83u40twtgyyq4p082k,follow: Exchange (unnamed),exchange,1797341038,spend
 bc1qzdsj9fqfypew39eu8al4chkpwn2lngl3kdtsfs5pmmg2mmkdhles9gk0ul,follow: Exchange (unnamed),exchange,1796633514,spend
+bc1qzdsjsfvsevg9qnt9dwvr4hpwegy250tg2m7ggf,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qzdskpxh9vcuwt6kllcx8ga8grxm3tcywerukxa,follow: Exchange (unnamed),exchange,1797036132,spend
 bc1qzdslzh608emll2f0zh9c4gxff660y9d76ypala,follow: Exchange (unnamed),exchange,1797437909,spend
 bc1qzdsmwgcc6jjewk6kw3p69hp0eff7txq2qpvfje,follow: Exchange (unnamed),exchange,1797019314,spend
@@ -869706,6 +869797,7 @@ bc1qzhmd2u7xhupu26vusrwlcm0n0xvgcgu3kx8t7z,follow: Exchange (unnamed),exchange,1
 bc1qzhmf2v7xnl5yfm92g994fee948xfm5zt685e2u,follow: Exchange (unnamed),exchange,1797293364,spend
 bc1qzhmkuvcq9lg9fhvvzmmdfx046y0eclq7f3g2l2,follow: Exchange (unnamed),exchange,1797269561,spend
 bc1qzhmlgan6dhenu7d388hpef9vu0v4uf02x222hf,follow: Exchange (unnamed),exchange,1796438500,
+bc1qzhmp7r3kq6nzd0wf6zncndchvejfwj3qdcnz9n,follow: Exchange (unnamed),exchange,1797488998,spend
 bc1qzhmq3ptgw7a49c3gesp6vy96lnv3jc36hekuwg,follow: Exchange (unnamed),exchange,1797289673,spend
 bc1qzhmvr04w42nv647d84lkn2prqfmgv6m8eqxdmh,follow: Exchange (unnamed),exchange,1796449798,
 bc1qzhmvrjtx0qalt25lja4svs7dssmqk5rdku4lte,follow: Exchange (unnamed),exchange,1797338924,spend
