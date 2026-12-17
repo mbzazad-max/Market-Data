@@ -1,8 +1,8 @@
 {
- "fetched_at": 1797475520,
+ "fetched_at": 1797497272,
  "id": "snap/etf_flows",
  "payload": {
-  "as_of": "2026-12-17T02:45:20Z",
+  "as_of": "2026-12-17T08:47:52Z",
   "assets": {
    "AVAX": {
     "days": [
@@ -133,9 +133,13 @@
      [
       "2026-12-15",
       0.0
+     ],
+     [
+      "2026-12-16",
+      0.0
      ]
     ],
-    "net_assets_musd": 30.92,
+    "net_assets_musd": 30.93,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "BTC": {
@@ -3143,9 +3147,13 @@
      [
       "2026-12-15",
       -250.8042
+     ],
+     [
+      "2026-12-16",
+      -281.6306
      ]
     ],
-    "net_assets_musd": 52619.95,
+    "net_assets_musd": 50469.02,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "DOGE": {
@@ -3677,9 +3685,13 @@
      [
       "2026-12-15",
       13.9909
+     ],
+     [
+      "2026-12-16",
+      -11.961
      ]
     ],
-    "net_assets_musd": 6960.29,
+    "net_assets_musd": 6684.77,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "HBAR": {
@@ -3815,9 +3827,13 @@
      [
       "2026-12-15",
       0.0
+     ],
+     [
+      "2026-12-16",
+      0.0
      ]
     ],
-    "net_assets_musd": 36.28,
+    "net_assets_musd": 35.33,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "HYPE": {
@@ -4145,9 +4161,13 @@
      [
       "2026-12-15",
       0.3931
+     ],
+     [
+      "2026-12-16",
+      0.0
      ]
     ],
-    "net_assets_musd": 8.94,
+    "net_assets_musd": 9.04,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "SOL": {
@@ -4283,9 +4303,13 @@
      [
       "2026-12-15",
       0.0
+     ],
+     [
+      "2026-12-16",
+      0.0
      ]
     ],
-    "net_assets_musd": 778.64,
+    "net_assets_musd": 748.95,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "XRP": {
@@ -4421,9 +4445,13 @@
      [
       "2026-12-15",
       0.0
+     ],
+     [
+      "2026-12-16",
+      0.0
      ]
     ],
-    "net_assets_musd": 811.1,
+    "net_assets_musd": 785.26,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "ZEC": {
