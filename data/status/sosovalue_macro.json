@@ -1,25 +1,24 @@
 {
- "fetched_at": 1797475552,
- "time_utc": "2026-12-17 02:45",
+ "fetched_at": 1797497303,
+ "time_utc": "2026-12-17 08:48",
  "fomc": {
   "ok": true,
-  "ranges": 7,
+  "ranges": 6,
   "meetings": 7,
   "current_range": "400-425",
   "next": {
    "meeting_date": "2027-01-27",
    "probabilities": [
     0.0,
-    0.0,
-    19.6,
-    80.4,
+    17.3,
+    82.7,
     0.0,
     0.0,
     0.0
    ],
    "p_cut": 0.0,
-   "p_hold": 19.6,
-   "p_hike": 80.4
+   "p_hold": 17.3,
+   "p_hike": 82.7
   }
  },
  "treasuries": {
