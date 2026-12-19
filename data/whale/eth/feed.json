@@ -14650,23 +14650,5 @@
 "from": "Gate",
 "to": "Gate",
 "old": false
-},
-{
-"h": "0x54218641ef2101addd59a3d9e13fa8029ab039b140fc79f01df9c80625ccebba",
-"t": 1797048059,
-"btc": 1603.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x660d6999efef44398fe5f1a29a59c5a854afdfb293f1e8364f67a9a6e1fb9534",
-"t": 1797047603,
-"btc": 1498.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
 }
 ]
