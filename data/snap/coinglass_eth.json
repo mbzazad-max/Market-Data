@@ -1,8 +1,8 @@
 {
- "fetched_at": 1797552678,
+ "fetched_at": 1797638766,
  "id": "snap/coinglass_eth",
  "payload": {
-  "as_of": "2026-12-18T11:11:00+11:00",
+  "as_of": "2026-12-19T11:06:00+11:00",
   "rows": [
    {
     "group": "Snapshot",
@@ -11,82 +11,82 @@
     "note": "Read from coinglass.com/FundingRate, /LiquidationData and /open-interest/ETH. Loaded by load_readings.py (manual run).",
     "num": null,
     "signal": "\u2014",
-    "value": "18 Dec 2026, 11:11 AEDT"
+    "value": "19 Dec 2026, 11:06 AEDT"
    },
    {
     "group": "Funding",
     "id": "funding_oiw",
     "metric": "ETH OI-weighted funding (8h)",
     "note": "Slightly positive, near zero; no long crowding.",
-    "num": 0.0084,
+    "num": 0.0077,
     "signal": "Positive",
-    "value": "0.0084%"
+    "value": "0.0077%"
    },
    {
     "group": "Funding",
     "id": "funding_vw",
     "metric": "ETH volume-weighted funding (8h)",
-    "note": "Binance +0.0100%, OKX +0.0048%, Bybit +0.0049%, KuCoin +0.0100%, MEXC +0.0100%, BingX +0.0100%, Gate +0.0056%, Bitunix +0.0100%, Bitget +0.0077%, WhiteBIT +0.0100%, LBank +0.0100%.",
-    "num": 0.0074,
+    "note": "Binance +0.0100%, OKX +0.0023%, Bybit +0.0059%, KuCoin +0.0100%, MEXC +0.0100%, BingX +0.0100%, Gate \u22120.0015%, Bitunix +0.0100%, Bitget +0.0100%, WhiteBIT +0.0100%, LBank +0.0100%.",
+    "num": 0.0056,
     "signal": "Positive",
-    "value": "0.0074%"
+    "value": "0.0056%"
    },
    {
     "group": "Open interest",
     "id": "oi_total",
     "metric": "ETH futures open interest",
-    "note": "1h \u22120.86%, 4h \u22120.75%, 24h +1.47%; OI/24h volume 2.17. Binance 4.59M ETH (24h +0.11%), CME 1.24M ETH (+6.68%), Bybit 956.05K ETH (+7.53%), OKX 907.12K ETH (+3.73%).",
-    "num": -0.75,
+    "note": "1h +0.22%, 4h \u22120.11%, 24h +0.74%; OI/24h volume 1.98. Binance 4.70M ETH (24h +2.28%), CME 1.14M ETH (\u22128.35%), Bybit 963.89K ETH (+0.33%), OKX 890.86K ETH (\u22121.38%).",
+    "num": -0.11,
     "num_note": "4h OI change, %",
-    "oi_chg_1h": -0.86,
-    "oi_chg_24h": 1.47,
-    "oi_usd": 19340000000.0,
+    "oi_chg_1h": 0.22,
+    "oi_chg_24h": 0.74,
+    "oi_usd": 20490000000.0,
     "signal": "Flat",
-    "value": "13.34M ETH ($19.34B)"
+    "value": "13.45M ETH ($20.49B)"
    },
    {
     "group": "Liquidations",
     "id": "liq_btc_24h",
-    "long_1h": 18290000.0,
-    "long_24h": 47560000.0,
-    "long_4h": 22350000.0,
+    "long_1h": 11890.0,
+    "long_24h": 28060000.0,
+    "long_4h": 4340000.0,
     "metric": "ETH liquidations, 24h",
-    "note": "Longs $47.56M vs shorts $116.63M; last 4h longs $22.35M vs shorts $2.27M, last hour $18.29M vs $929.00K; 12h longs $38.21M vs shorts $82.35M; ETH $1449.31, +6.67% on the day.",
-    "num": 0.7103,
-    "price": 1449.31,
-    "price_chg_24h": 6.67,
-    "short_1h": 929000.0,
-    "short_24h": 116630000.0,
-    "short_4h": 2270000.0,
+    "note": "Longs $28.06M vs shorts $94.87M; last 4h longs $4.34M vs shorts $34.61M, last hour $11.89K vs $321.48K; 12h longs $17.83M vs shorts $86.79M; ETH $1523.82, +5.16% on the day.",
+    "num": 0.7717,
+    "price": 1523.82,
+    "price_chg_24h": 5.16,
+    "short_1h": 321480.0,
+    "short_24h": 94870000.0,
+    "short_4h": 34610000.0,
     "signal": "Shorts squeezed",
-    "value": "$164.19M (29.0% longs)"
+    "value": "$122.93M (22.8% longs)"
    },
    {
     "group": "Liquidations",
     "id": "liq_mkt_24h",
-    "long_1h": 65190000.0,
-    "long_24h": 167390000.0,
-    "long_4h": 89480000.0,
-    "long_ratio": 50.1,
+    "long_1h": 440490.0,
+    "long_24h": 153680000.0,
+    "long_4h": 10550000.0,
+    "long_ratio": 50.41,
     "metric": "All-market liquidations, 24h",
-    "note": "95,361 traders liquidated; longs $167.39M vs shorts $381.98M (4h: longs $89.48M vs shorts $14.44M; 1h: $65.19M vs $3.84M; 12h: longs $141.90M vs shorts $211.77M); market-wide OI $94.16B (+2.57% 24h); long/short 50.10/49.90. Largest order: $8.61M BTC-USD short on Hyperliquid.",
-    "num": 0.6953,
-    "oi_chg_24h": 2.57,
-    "oi_usd": 94160496772.0,
-    "short_1h": 3840000.0,
-    "short_24h": 381980000.0,
-    "short_4h": 14440000.0,
+    "note": "79,986 traders liquidated; longs $153.68M vs shorts $301.51M (4h: longs $10.55M vs shorts $92.64M; 1h: $440.49K vs $1.70M; 12h: longs $88.00M vs shorts $263.98M); market-wide OI $96.94B (+3.11% 24h); long/short 50.41/49.59. Largest order: $11.90M ETHUSDT short on Binance.",
+    "num": 0.6624,
+    "oi_chg_24h": 3.11,
+    "oi_usd": 96937529642.0,
+    "short_1h": 1700000.0,
+    "short_24h": 301510000.0,
+    "short_4h": 92640000.0,
     "signal": "Shorts squeezed",
-    "value": "$549.37M (30.5% longs)"
+    "value": "$455.19M (33.8% longs)"
    },
    {
     "group": "Read",
     "id": "read",
     "metric": "What it means",
-    "note": "ETH is up 6.67% on the day at about $1.4K. Most of the day's ETH liquidations were shorts (71%), and $18.29M of longs went in the last hour, so a long flush is happening now. Open interest is down 0.8% over 4h and 1.5% higher on the day, with funding positive. For spot buyers: leverage is being cleared out, but the flush is still in progress; waiting for a 4H close that holds support would be safer.",
+    "note": "ETH is up 5.16% on the day at about $1.5K. Most of the day's ETH liquidations were shorts (77%). Open interest is down 0.1% over 4h and 0.7% higher on the day, with funding positive. For spot buyers: no forced selling is under way right now; the derivatives side is not pushing price either way.",
     "num": null,
-    "signal": "Flushing",
-    "value": "Long flush under way"
+    "signal": "Calm",
+    "value": "No forced selling"
    }
   ]
  }
