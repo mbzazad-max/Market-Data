@@ -26809,14 +26809,5 @@
 "from": "Exchange (unnamed)",
 "to": "Unknown wallet",
 "old": false
-},
-{
-"h": "b5752bb8efca3cea7d3a45691bb497d966a8bd264b51a08fa17d382fdc8c2c76",
-"t": 1797187210,
-"btc": 150.0,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
 }
 ]
