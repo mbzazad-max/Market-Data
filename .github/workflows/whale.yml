@@ -4,6 +4,7 @@ name: Whale pipeline
 # mode=probe:  free dry runs of the planned queries + newest block time -> data/whale/probe.json
 # mode=hourly: every hour at :20: BTC 100+ BTC transfers + exchange flows + taker (hourly.py), then ETH 1,000+ ETH (hourly_eth.py)
 # mode=daily:  every day 00:30 UTC: balances to today 00:00 UTC, tiers_daily.csv (+ weekly files on Mondays), ~0.15 GB
+#              The daily run also commits the hourly state (labels_follow/, seen.json), which hourly runs keep in the Actions cache.
 # mode=dailyback: one-off daily tier history for the last 37 days (~5 GB)
 # mode=weekly: every Monday 00:30 UTC (11:30 Sydney summer): flows of the past week, ~1 GB
 # mode=recent: last 13 weeks only (~15 GB): 90-day activity labels + weekly balances rebuilt backwards
@@ -45,6 +46,18 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -q google-cloud-bigquery==3.27.0
+      # The hourly job's working state (labels_follow/ ~100 MB, seen.json 17 MB, eth/seen.json 4 MB) is rewritten
+      # every hour. Committing it hourly grew the repo ~10 MB a day, so between runs it lives in the Actions cache
+      # and is committed to git once a day (daily run). If the cache is missing, the copy in git is used.
+      - name: Restore hourly state
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/whale/labels_follow
+            data/whale/seen.json
+            data/whale/eth/seen.json
+          key: whale-state-${{ github.run_id }}
+          restore-keys: whale-state-
       - name: Run
         env:
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
@@ -57,6 +70,15 @@ jobs:
           echo "MODE=$mode" >> "$GITHUB_ENV"
           cd tools/whale
           case "$mode" in probe|probe_eth|usage) python3 "$mode.py" ;; hourly) python3 hourly.py; s=$?; python3 hourly_eth.py || echo "::warning::ETH hourly failed (BTC kept)"; exit $s ;; eth_balances) python3 eth_balances.py ;; daily) python3 snapshot.py daily; s=$?; python3 eth_balances.py || echo "::warning::ETH balances failed (BTC kept)"; exit $s ;; *) python3 snapshot.py "$mode" ;; esac
+      - name: Save hourly state
+        if: env.MODE == 'hourly'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/whale/labels_follow
+            data/whale/seen.json
+            data/whale/eth/seen.json
+          key: whale-state-${{ github.run_id }}
       - name: Commit results
         shell: bash
         run: |
@@ -68,6 +90,13 @@ jobs:
           huge=$(find data/whale -type f -size +99M -printf '%p\n')
           [ -n "$huge" ] && { echo "::error::Over GitHub's 100 MB file limit, push would be refused: $huge"; exit 1; }
           git add data/whale
+          if [ "$MODE" = "hourly" ]; then
+            # Big state files go to git once a day only (the daily run); hourly they are kept in the Actions cache.
+            state="data/whale/labels_follow data/whale/seen.json data/whale/eth/seen.json"
+            git reset -q -- $state
+            git checkout -q HEAD -- $state 2>/dev/null || true
+            git clean -fdq -- data/whale/labels_follow
+          fi
           git diff --cached --quiet && { echo "Nothing new."; exit 0; }
           git commit -q -m "Whale pipeline: $MODE"
           for attempt in 1 2 3 4 5 6; do
