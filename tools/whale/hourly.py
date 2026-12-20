@@ -27,9 +27,11 @@ count as exchanges. labels_follow.csv grows every hour from two standard chain-a
     and not a round amount (payments tend to be round). An output to a labelled exchange wallet is never
     treated as someone else's change. Change of an exchange wallet inherits the exchange label.
 Follow labels expire after 30 days without use; labels_follow.csv records why (spend / change).
+labels_follow.csv is stored split into labels_follow/0.csv .. f.csv (by the first hex digit of the address's MD5),
+because one file passed GitHub's 100 MB file limit on 19 Dec 2026 and every push was refused.
 Wallets with 100+ BTC linked by shared spending are promoted to labels_auto.csv (sticky) for the tiers.
 """
-import csv, datetime as dt, json, os, sys, time, urllib.request
+import csv, datetime as dt, hashlib, json, os, sys, time, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "..", "data", "whale")
@@ -136,7 +138,18 @@ from google.oauth2 import service_account
 info = json.loads(os.environ["GCP_SA_KEY"])
 bq = bigquery.Client(credentials=service_account.Credentials.from_service_account_info(info), project=info["project_id"])
 
-follow = {r["address"]: r for r in read_csv("labels_follow.csv")}
+FOLLOW_DIR = "labels_follow"
+FOLLOW_SHARDS = "0123456789abcdef"
+def follow_shard(a):
+    return hashlib.md5(a.encode()).hexdigest()[0]
+def read_follow():
+    rows = []
+    for k in FOLLOW_SHARDS:
+        rows += read_csv(os.path.join(FOLLOW_DIR, k + ".csv"))
+    if not rows:                                 # first run after the split: read the old single file
+        rows = read_csv("labels_follow.csv")
+    return rows
+follow = {r["address"]: r for r in read_follow()}
 lab = dict(follow)
 lab.update({r["address"]: r for r in read_csv("labels_auto.csv")})
 lab.update({r["address"]: r for r in read_csv("labels.csv")})
@@ -311,9 +324,16 @@ for t in sorted(txs, key=lambda x: x.ts):
 
 cut30 = now.timestamp() - 30 * 86400
 keep = sorted((r for r in follow.values() if int(r["seen"]) >= cut30), key=lambda r: r["address"])
-with open(P("labels_follow.csv"), "w", newline="") as f:
-    w = csv.writer(f, lineterminator="\n"); w.writerow(["address", "entity", "kind", "seen", "why"])
-    w.writerows([[r["address"], r["entity"], r["kind"], r["seen"], r.get("why", "")] for r in keep])
+os.makedirs(P(FOLLOW_DIR), exist_ok=True)
+parts = {k: [] for k in FOLLOW_SHARDS}
+for r in keep:
+    parts[follow_shard(r["address"])].append(r)
+for k, rows in parts.items():
+    with open(P(os.path.join(FOLLOW_DIR, k + ".csv")), "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["address", "entity", "kind", "seen", "why"])
+        w.writerows([[r["address"], r["entity"], r["kind"], r["seen"], r.get("why", "")] for r in rows])
+if os.path.exists(P("labels_follow.csv")):
+    os.remove(P("labels_follow.csv"))          # replaced by the split files above
 
 # Wallets holding 100+ BTC that shared spending ties to an exchange join the tier labels for good
 # (labels_auto.csv is sticky), so the weekly/daily tiers count them as exchanges, not whales.
