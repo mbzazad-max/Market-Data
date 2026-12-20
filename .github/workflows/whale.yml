@@ -62,6 +62,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # GitHub refuses any file over 100 MB, which blocks the whole push. Warn early, stop with a clear message.
+          big=$(find data/whale -type f -size +80M -printf '%p %s\n')
+          [ -n "$big" ] && echo "::warning::Whale files over 80 MB (GitHub limit 100 MB): $big"
+          huge=$(find data/whale -type f -size +99M -printf '%p\n')
+          [ -n "$huge" ] && { echo "::error::Over GitHub's 100 MB file limit, push would be refused: $huge"; exit 1; }
           git add data/whale
           git diff --cached --quiet && { echo "Nothing new."; exit 0; }
           git commit -q -m "Whale pipeline: $MODE"
