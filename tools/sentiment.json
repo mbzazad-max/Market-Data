@@ -1,0 +1,178 @@
+{
+ "_about": "Coins for tools/fetch_sentiment.py. futures = Binance USD-M symbol in the data.binance.vision archive (bookDepth, metrics). wiki = candidate English Wikipedia article titles for page views (search signal); the fetcher uses the one with the most views in the last 90 days (a redirect title gets almost none). Coins with no article of their own have no wiki entry.",
+ "coins": [
+  {
+   "sym": "BTC",
+   "futures": "BTCUSDT",
+   "wiki": ["Bitcoin"]
+  },
+  {
+   "sym": "ETH",
+   "futures": "ETHUSDT",
+   "wiki": ["Ethereum"]
+  },
+  {
+   "sym": "SOL",
+   "futures": "SOLUSDT",
+   "wiki": ["Solana (blockchain platform)", "Solana (cryptocurrency)", "Solana (blockchain)"]
+  },
+  {
+   "sym": "BNB",
+   "futures": "BNBUSDT",
+   "wiki": ["BNB (cryptocurrency)", "Binance Coin", "BNB Chain"]
+  },
+  {
+   "sym": "XRP",
+   "futures": "XRPUSDT",
+   "wiki": ["XRP Ledger", "Ripple (payment protocol)"]
+  },
+  {
+   "sym": "ADA",
+   "futures": "ADAUSDT",
+   "wiki": ["Cardano (blockchain platform)", "Cardano (cryptocurrency)"]
+  },
+  {
+   "sym": "DOGE",
+   "futures": "DOGEUSDT",
+   "wiki": ["Dogecoin"]
+  },
+  {
+   "sym": "AVAX",
+   "futures": "AVAXUSDT",
+   "wiki": ["Avalanche (blockchain platform)"]
+  },
+  {
+   "sym": "LINK",
+   "futures": "LINKUSDT",
+   "wiki": ["Chainlink (blockchain)", "Chainlink"]
+  },
+  {
+   "sym": "LTC",
+   "futures": "LTCUSDT",
+   "wiki": ["Litecoin"]
+  },
+  {
+   "sym": "XLM",
+   "futures": "XLMUSDT",
+   "wiki": ["Stellar (payment network)"]
+  },
+  {
+   "sym": "TRX",
+   "futures": "TRXUSDT",
+   "wiki": ["Tron (cryptocurrency)", "TRON (blockchain)"]
+  },
+  {
+   "sym": "SHIB",
+   "futures": "1000SHIBUSDT",
+   "wiki": ["Shiba Inu (cryptocurrency)"]
+  },
+  {
+   "sym": "SUI",
+   "futures": "SUIUSDT",
+   "wiki": ["Sui (blockchain)"]
+  },
+  {
+   "sym": "NEAR",
+   "futures": "NEARUSDT",
+   "wiki": ["Near Protocol", "NEAR Protocol"]
+  },
+  {
+   "sym": "ICP",
+   "futures": "ICPUSDT",
+   "wiki": ["Internet Computer"]
+  },
+  {
+   "sym": "AAVE",
+   "futures": "AAVEUSDT",
+   "wiki": ["Aave"]
+  },
+  {
+   "sym": "UNI",
+   "futures": "UNIUSDT",
+   "wiki": ["Uniswap"]
+  },
+  {
+   "sym": "ENA",
+   "futures": "ENAUSDT"
+  },
+  {
+   "sym": "TAO",
+   "futures": "TAOUSDT",
+   "wiki": ["Bittensor"]
+  },
+  {
+   "sym": "RENDER",
+   "futures": "RENDERUSDT"
+  },
+  {
+   "sym": "FET",
+   "futures": "FETUSDT",
+   "wiki": ["Fetch.ai"]
+  },
+  {
+   "sym": "ONDO",
+   "futures": "ONDOUSDT"
+  },
+  {
+   "sym": "JUP",
+   "futures": "JUPUSDT"
+  },
+  {
+   "sym": "RAY",
+   "futures": "RAYUSDT"
+  },
+  {
+   "sym": "PEPE",
+   "futures": "1000PEPEUSDT",
+   "wiki": ["Pepe (cryptocurrency)"]
+  },
+  {
+   "sym": "WIF",
+   "futures": "WIFUSDT",
+   "wiki": ["Dogwifhat"]
+  },
+  {
+   "sym": "ARB",
+   "futures": "ARBUSDT",
+   "wiki": ["Arbitrum"]
+  },
+  {
+   "sym": "LDO",
+   "futures": "LDOUSDT",
+   "wiki": ["Lido Finance"]
+  },
+  {
+   "sym": "INJ",
+   "futures": "INJUSDT",
+   "wiki": ["Injective (blockchain)"]
+  },
+  {
+   "sym": "WLD",
+   "futures": "WLDUSDT",
+   "wiki": ["World (blockchain)", "Worldcoin"]
+  },
+  {
+   "sym": "ZEC",
+   "futures": "ZECUSDT",
+   "wiki": ["Zcash"]
+  },
+  {
+   "sym": "PUMP",
+   "futures": "PUMPUSDT",
+   "wiki": ["Pump.fun"]
+  },
+  {
+   "sym": "ASTER",
+   "futures": "ASTERUSDT"
+  },
+  {
+   "sym": "GRAM",
+   "futures": "GRAMUSDT"
+  },
+  {
+   "sym": "HYPE",
+   "futures": "HYPEUSDT",
+   "wiki": ["Hyperliquid"]
+  }
+ ]
+}

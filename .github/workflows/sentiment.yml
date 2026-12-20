@@ -1,0 +1,44 @@
+name: Fetch Fear & Greed inputs
+# Order book (Binance futures bookDepth), whale positioning (Binance futures top-trader ratios) and search interest
+# (Wikipedia page views) for the CFGI-style Fear & Greed index in Structure Shift (tools/fetch_sentiment.py,
+# writes data/sentiment/). Binance publishes each day's archive file the next morning UTC, so this runs daily at
+# 09:20 UTC (20:20 Sydney summer time); Structure Shift picks the new rows up on its next board build.
+on:
+  schedule:
+    - cron: '20 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, 'claude/**']   # a claude/ branch run commits back to that branch (backfill and test before merge)
+    paths: ['.github/workflows/sentiment.yml', 'tools/fetch_sentiment.py', 'tools/sentiment.json']
+permissions:
+  contents: write
+concurrency:
+  group: market-data-sentiment
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch new days and commit if changed
+        shell: bash
+        run: |
+          set -uo pipefail
+          status=0; python3 -I tools/fetch_sentiment.py --workers 8 || status=$?
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sentiment
+          if git diff --cached --quiet; then echo "Fear & Greed inputs already current."; exit $status; fi
+          git commit -q -m "Fetch Fear & Greed inputs (order book, whale, search)"
+          for attempt in 1 2 3 4 5; do
+            if git push -q origin HEAD:${{ github.ref_name }}; then echo "Published."; exit $status; fi
+            sleep $((attempt * 3))
+            git fetch --depth 50 origin ${{ github.ref_name }} -q && git rebase -q origin/${{ github.ref_name }} || { echo "::error::Rebase failed"; exit 1; }
+          done
+          echo "::error::Could not publish after 5 attempts"; exit 1

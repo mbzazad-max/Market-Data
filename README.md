@@ -31,6 +31,17 @@ columns `time,open,high,low,close,volume`, time = candle open in unix seconds UT
 Closed candles only: a candle is kept only if it had closed by the data's own fetch time (never the time the import runs).
 A Binance candle that already exists must never change; if it does, that upload is rejected and the last good data stays.
 
+## Fear & Greed inputs (`data/sentiment/`, since 19 Dec 2026)
+Daily inputs for three signals of the CFGI-style Fear & Greed index in Structure Shift (`build/cfgi.js`), fetched by
+`sentiment.yml` (09:20 UTC daily, `tools/fetch_sentiment.py`, coins in `tools/sentiment.json`). One CSV per coin, time = UTC midnight:
+- `orderbook/<SYM>.csv` `time,imb1,imb2,imb5,snaps`: mean (bid - ask) / (bid + ask) notional within 1%, 2% and 5% of price, from the
+  Binance USD-M futures `bookDepth` archive (data.binance.vision, from 2023-01-01).
+- `whale/<SYM>.csv` `time,top_pos,top_acc,all_acc,oi_usd,rows`: daily mean of the Binance futures top-trader long/short ratio by position
+  and by account, and the all-account ratio (`metrics` archive, from 2020-09 for BTC, 2021-12 for most coins), and the day's last open interest.
+- `search/<SYM>.csv` `time,views`: English Wikipedia page views of the coin's article (Wikimedia API, from 2015-07-01), the free stand-in
+  for Google Trends. Rewritten in full each run; coins without an article of their own have none.
+Order book and whale only append new days. Social has no free history and is not collected.
+
 ## Check dashboards (on demand)
 Actions → **Check dashboards** → **Run workflow**. It compares every dashboard in `dashboards.json` with `manifest.json`: last closed candle and row count per series, reading times, the dashboard's last build, and the live page (`site`) against its repo. The report is on the run's **Summary** page; the run turns red when something needs attention. Tick "rebuild" to also restart every dashboard that is behind or failed. Script: `tools/check_dashboards.py`.
 
