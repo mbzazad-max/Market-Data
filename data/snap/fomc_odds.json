@@ -1,8 +1,8 @@
 {
- "fetched_at": 1797722478,
+ "fetched_at": 1797729858,
  "id": "snap/fomc_odds",
  "payload": {
-  "as_of_ms": 1797722251320,
+  "as_of_ms": 1797729712342,
   "current_range": "400-425",
   "meetings": [
    {
