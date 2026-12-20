@@ -14893,14 +14893,5 @@
 "from": "Top 788",
 "to": "Unknown wallet",
 "old": false
-},
-{
-"h": "0x76c21575ae16d9ab28902c9aa0f53082507d597c835d662297bca9dfaa47f14b",
-"t": 1797196343,
-"btc": 1474.87,
-"kind": "internal",
-"from": "OKX",
-"to": "OKX",
-"old": false
 }
 ]
