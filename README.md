@@ -25,6 +25,9 @@ columns `time,open,high,low,close,volume`, time = candle open in unix seconds UT
   (daily only; the 4-hourly gauge run skips them). 1D time = 00:00 UTC of the trading date (TradingView stamps the bar at the
   22:00/23:00 UTC session open the evening before; the uploader moves it). Closed Friday ~22:00 to Sunday ~23:00 UTC, so the check
   flags them only after 4 days with nothing new. Used by the Metal Cycle dashboard (repo `metal`, `/metal/`).
+- **Before Binance** (frozen, loaded once on 23 Dec 2026): `tv/OKX_GRAMUSDT/1D` (GRAM, Toncoin before the rename), `tv/KUCOIN_HYPEUSDT/1D`,
+  `tv/KUCOIN_TAOUSDT/1D`, `tv/KUCOIN_ONDOUSDT/1D` and `tv/GATE_RENDERUSDT/1D`. Daily candles for the days before Binance listed the coin, used by the
+  lowest / highest prices on the Fear & Greed Structure tab. Daily closes are within 0.5% of Binance on every shared day.
 - `.github/workflows/import.yml` merges `incoming/` into `data/`, updates the manifest and asks the dashboards in
   `dashboards.json` that use a changed series to rebuild. Other workflows: `binance.yml` (above), `check.yml` (Check dashboards), `fng.yml`.
 
