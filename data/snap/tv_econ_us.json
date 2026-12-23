@@ -1,5 +1,5 @@
 {
- "fetched_at": 1797912783,
+ "fetched_at": 1797984645,
  "id": "snap/tv_econ_us",
  "payload": {
   "result": [
@@ -162,6 +162,27 @@
     "source_url": "https://www.ismworld.org",
     "ticker": "ECONOMICS:USBCOI",
     "title": "ISM Manufacturing PMI"
+   },
+   {
+    "actual": null,
+    "actualRaw": null,
+    "category": "bsnss",
+    "country": "US",
+    "currency": "USD",
+    "date": "2027-01-07T15:00:00.000Z",
+    "forecast": 55.2,
+    "forecastRaw": 55.2,
+    "id": "1001701199203",
+    "importance": 1,
+    "indicator": "ISM N-Mfg PMI",
+    "period": "Dec. 2026",
+    "previous": 55.8,
+    "previousRaw": 55.8,
+    "referenceDate": "2026-12-31T00:00:00Z",
+    "referencePeriod": "Dec 2026",
+    "source": "Institute for Supply Management",
+    "source_url": "https://www.ismworld.org",
+    "title": "ISM Services PMI"
    }
   ],
   "status": "ok"

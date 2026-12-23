@@ -1,6 +1,6 @@
 {
  "errors_last_import": [],
- "generated_at": 1797984606,
+ "generated_at": 1797984688,
  "series": {
   "binance/AAVEUSDT/1D": {
    "added_last_import": 1,
@@ -2677,9 +2677,9 @@
    "kind": "fomc_odds"
   },
   "snap/tv_econ_us": {
-   "bytes": 4453,
-   "fetched_at": 1797912783,
-   "imported_at": 1797912819,
+   "bytes": 5026,
+   "fetched_at": 1797984645,
+   "imported_at": 1797984688,
    "kind": "tv_econ"
   }
  }
