@@ -326,6 +326,14 @@
         "tv/TVC_US02Y/",
         "tv/FRED_DFII10/"
       ]
+    },
+    {
+      "repo": "mbzazad-max/dip-buy",
+      "workflow": "build.yml",
+      "site": "https://dashboards.mbzazad.workers.dev/dip-buy/",
+      "uses": [
+        "binance/BTCUSDT/"
+      ]
     }
   ]
 }
