@@ -420,6 +420,46 @@
    "frozen": true,
    "note": "History only (loaded once on 13 Nov 2026; Jan-Aug 2024 added from the TradingView answer of the same day). New BTC candles come from binance/BTCUSDT; the daily TradingView task does not fetch this series."
   },
+  "tv/GATE_RENDERUSDT/1D": {
+   "source": "tv",
+   "symbol": "GATE:RENDERUSDT",
+   "tf": "1D",
+   "seed_count": 5000,
+   "frozen": true,
+   "note": "History only (loaded once on 23 Dec 2026) for the days before Binance: RNDR until Jul 2024; Binance RENDERUSDT starts 26 Jul 2024; no candles 16-25 Jul 2024, the rename. Used for the lowest / highest prices on the Fear & Greed Structure tab; new candles come from binance/RENDERUSDT."
+  },
+  "tv/KUCOIN_HYPEUSDT/1D": {
+   "source": "tv",
+   "symbol": "KUCOIN:HYPEUSDT",
+   "tf": "1D",
+   "seed_count": 5000,
+   "frozen": true,
+   "note": "History only (loaded once on 23 Dec 2026) for the days before Binance: Binance HYPEUSDT starts 24 Sep 2026. Used for the lowest / highest prices on the Fear & Greed Structure tab; new candles come from binance/HYPEUSDT."
+  },
+  "tv/KUCOIN_ONDOUSDT/1D": {
+   "source": "tv",
+   "symbol": "KUCOIN:ONDOUSDT",
+   "tf": "1D",
+   "seed_count": 5000,
+   "frozen": true,
+   "note": "History only (loaded once on 23 Dec 2026) for the days before Binance: Binance ONDOUSDT starts 11 Apr 2025. Used for the lowest / highest prices on the Fear & Greed Structure tab; new candles come from binance/ONDOUSDT."
+  },
+  "tv/KUCOIN_TAOUSDT/1D": {
+   "source": "tv",
+   "symbol": "KUCOIN:TAOUSDT",
+   "tf": "1D",
+   "seed_count": 5000,
+   "frozen": true,
+   "note": "History only (loaded once on 23 Dec 2026) for the days before Binance: Binance TAOUSDT starts 11 Apr 2024. Used for the lowest / highest prices on the Fear & Greed Structure tab; new candles come from binance/TAOUSDT."
+  },
+  "tv/OKX_GRAMUSDT/1D": {
+   "source": "tv",
+   "symbol": "OKX:GRAMUSDT",
+   "tf": "1D",
+   "seed_count": 5000,
+   "frozen": true,
+   "note": "History only (loaded once on 23 Dec 2026) for the days before Binance: Toncoin (TON) until it was renamed; Binance GRAMUSDT starts 2 Jul 2026. Used for the lowest / highest prices on the Fear & Greed Structure tab; new candles come from binance/GRAMUSDT."
+  },
   "tv/CRYPTOCAP_BTC.D/4H": {
    "source": "tv",
    "symbol": "CRYPTOCAP:BTC.D",

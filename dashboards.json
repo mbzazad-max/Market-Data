@@ -220,6 +220,11 @@
         "tv/CRYPTOCAP_USDC.D/",
         "tv/CRYPTOCAP_STABLE.C/",
         "tv/CRYPTOCAP_MEME.C/",
+        "tv/GATE_RENDERUSDT/",
+        "tv/KUCOIN_HYPEUSDT/",
+        "tv/KUCOIN_ONDOUSDT/",
+        "tv/KUCOIN_TAOUSDT/",
+        "tv/OKX_GRAMUSDT/",
         "tv/SP_SPX/"
       ]
     },
