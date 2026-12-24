@@ -1,19 +1,19 @@
 {
- "fetched_at": 1798091651,
+ "fetched_at": 1798092214,
  "id": "snap/cmc_global",
  "payload": {
   "dominance": {
    "btc": {
-    "current": "+54.90%",
+    "current": "+55.02%",
     "history": {
-     "last_month": "+58.54%",
+     "last_month": "+58.52%",
      "last_week": "+54.53%",
-     "yesterday": "+54.96%"
+     "yesterday": "+54.94%"
     },
     "yearly": {
      "max": {
       "timestamp": "5 May 2026 12:00 AM UTC+0",
-      "value": "+60.67%"
+      "value": "+60.66%"
      },
      "min": {
       "timestamp": "6 December 2026 12:00 AM UTC+0",
@@ -22,11 +22,11 @@
     }
    },
    "eth": {
-    "current": "+10.81%",
+    "current": "+10.82%",
     "history": {
-     "last_month": "+10.02%",
-     "last_week": "+10.32%",
-     "yesterday": "+10.80%"
+     "last_month": "+10.01%",
+     "last_week": "+10.33%",
+     "yesterday": "+10.79%"
     },
     "yearly": {
      "max": {
@@ -35,25 +35,25 @@
      },
      "min": {
       "timestamp": "6 June 2026 12:00 AM UTC+0",
-      "value": "+9.02%"
+      "value": "+9.04%"
      }
     }
    },
    "others": {
-    "current": "+34.28%",
+    "current": "+34.17%",
     "history": {
-     "last_month": "+31.44%",
+     "last_month": "+31.47%",
      "last_week": "+35.15%",
-     "yesterday": "+34.25%"
+     "yesterday": "+34.27%"
     },
     "yearly": {
      "max": {
       "timestamp": "6 December 2026 12:00 AM UTC+0",
-      "value": "+35.51%"
+      "value": "+35.49%"
      },
      "min": {
       "timestamp": "16 January 2026 12:00 AM UTC+0",
-      "value": "+28.55%"
+      "value": "+28.54%"
      }
     }
    }
@@ -63,27 +63,27 @@
    "volume24h": {
     "derivatives": {
      "total": {
-      "current": "537.26 B",
+      "current": "541.87 B",
       "percent_change": {
-       "24h": "-30.64%"
+       "24h": "-29.90%"
       }
      }
     },
     "total": {
-     "current": "49.88 B",
+     "current": "49.68 B",
      "percent_change": {
-      "24h": "-29.91%"
+      "24h": "-30.32%"
      }
     }
    }
   },
   "market_size": {
    "total_crypto_market_cap_usd": {
-    "current": "1.74 T",
+    "current": "1.75 T",
     "percent_change": {
-     "24h": "+1.00%",
-     "30d": "-16.35%",
-     "7d": "+4.82%"
+     "24h": "+1.43%",
+     "30d": "-15.80%",
+     "7d": "+5.15%"
     },
     "yearly": {
      "max": {
@@ -139,7 +139,7 @@
   "sentiment": {
    "fear_greed": {
     "current": {
-     "index": 9,
+     "index": 10,
      "value": "Extreme fear"
     },
     "history": {
