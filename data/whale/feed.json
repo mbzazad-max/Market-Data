@@ -11968,32 +11968,5 @@
 "from": "Exchange (unnamed)",
 "to": "Crypto.com",
 "old": false
-},
-{
-"h": "3d6f94b70806302daa5a71cdd4e9300fbe93a023c44697dd4e607cf0cf343d5d",
-"t": 1797663376,
-"btc": 106.99,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0ab2cd3da4dbd419bedd6e38636a4412fe787d797805c6bdcc8e59ef0638ffb6",
-"t": 1797661764,
-"btc": 100.55,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "5a1a1cd7fba88a5a20e7b3a588f53eda57f2313345cf2f535c0b57e81f1da01e",
-"t": 1797660466,
-"btc": 121.01,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": true
 }
 ]
