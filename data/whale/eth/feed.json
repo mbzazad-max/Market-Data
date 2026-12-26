@@ -11023,32 +11023,5 @@
 "from": "Unknown wallet",
 "to": "Unknown wallet",
 "old": false
-},
-{
-"h": "0xe1a62594f46af1fde79251c658e682062ab5ffb6da145b2422e35b56ec4588f1",
-"t": 1797687899,
-"btc": 2490.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0xe876fbe470c01dedefd572c86cc12bb19963e9b31904b4373cee9737b64f4d4d",
-"t": 1797687155,
-"btc": 1472.86,
-"kind": "internal",
-"from": "OKX",
-"to": "OKX",
-"old": false
-},
-{
-"h": "0xc98b1e12630821d71548e59db7a077e5af62470a022f8ae5dae490b533781b08",
-"t": 1797687023,
-"btc": 8002.74,
-"kind": "internal",
-"from": "OKX",
-"to": "OKX",
-"old": false
 }
 ]
