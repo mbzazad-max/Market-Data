@@ -1,5 +1,14 @@
 [
 {
+"h": "0x76c2200e2bd24bb5f406ac493e5ca32be926451d493eac740edbc5f25c3cfd6b",
+"t": 1798319099,
+"btc": 1222.83,
+"kind": "outflow",
+"from": "OKX",
+"to": "Unknown wallet",
+"old": false
+},
+{
 "h": "0xe026c4c4ff771865542b33e083e75664bbd4a85bb0839d1a4e1f131b11720a0e",
 "t": 1798313843,
 "btc": 1513.51,
@@ -10941,33 +10950,6 @@
 "kind": "inflow",
 "from": "Unknown wallet",
 "to": "Gate",
-"old": false
-},
-{
-"h": "0xe22ed8236b0ce884e0a8e7744a247d2502f9fd793edb38bd8fcb248316528093",
-"t": 1797714743,
-"btc": 4272.36,
-"kind": "internal",
-"from": "OKX",
-"to": "OKX",
-"old": false
-},
-{
-"h": "0xde9792d8a8095e9896239eb734aaf719806ebb1067e134f2771823802baf80db",
-"t": 1797714311,
-"btc": 1222.83,
-"kind": "outflow",
-"from": "OKX",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0xc4b04f87ff516746abc377fe3a9ad2caa230c69a40b8766137a00a71d828215f",
-"t": 1797712691,
-"btc": 1922.87,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
 "old": false
 }
 ]
