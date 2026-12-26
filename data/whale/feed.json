@@ -11968,41 +11968,5 @@
 "from": "Exchange (unnamed)",
 "to": "Exchange (unnamed)",
 "old": false
-},
-{
-"h": "3c576c22b40c801d16a41291464cad8f2b7b3f739b828c33a17dfdbfb2e074f5",
-"t": 1797686486,
-"btc": 107.85,
-"kind": "outflow",
-"from": "Exchange (unnamed)",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "cf2c0a3f0c78b09a804c3080022e134566413d8d4d8315f330da85bef70c673e",
-"t": 1797686065,
-"btc": 120.0,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "081734f4351d9de8aa3f042ffd1b685d7b649d1c09a3b9be9c0c9cde9a1cdf57",
-"t": 1797685490,
-"btc": 101.4,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "7260efdfe69ef07d5127e0b557978ee4c4cc0e497ad987c1116312e58e52585d",
-"t": 1797684045,
-"btc": 200.0,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "okx",
-"old": false
 }
 ]
