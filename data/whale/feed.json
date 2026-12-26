@@ -12031,23 +12031,5 @@
 "from": "Exchange (unnamed)",
 "to": "Exchange (unnamed)",
 "old": false
-},
-{
-"h": "98b53df850a946cb76954b5c22175d1fd0ffe50f46e9b1541ecf6baa89421869",
-"t": 1797721069,
-"btc": 102.64,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "9b25b5fd145af7ae701a416bafaa4d4b32edbebecebe90481df25e278b6c540e",
-"t": 1797721069,
-"btc": 300.0,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
 }
 ]
