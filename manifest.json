@@ -1,6 +1,6 @@
 {
  "errors_last_import": [],
- "generated_at": 1798244330,
+ "generated_at": 1798246202,
  "series": {
   "binance/AAVEUSDT/1D": {
    "added_last_import": 1,
@@ -2469,12 +2469,12 @@
   },
   "tv/FRED_DFII10/1D": {
    "added_last_import": 0,
-   "checked_at": 1798159767,
+   "checked_at": 1798246158,
    "fetched_at": 1798073359,
    "first_open": 1165276800,
    "forming_dropped_last_import": 0,
    "gaps": null,
-   "imported_at": 1798159810,
+   "imported_at": 1798246202,
    "last_close": 1797984000,
    "last_open": 1797897600,
    "period_s": 86400,
@@ -2621,13 +2621,13 @@
    "tf": "4H"
   },
   "tv/TVC_DXY/1D": {
-   "added_last_import": 1,
-   "checked_at": 1798159767,
+   "added_last_import": 0,
+   "checked_at": 1798246158,
    "fetched_at": 1798159767,
    "first_open": 1173312000,
    "forming_dropped_last_import": 0,
    "gaps": null,
-   "imported_at": 1798159810,
+   "imported_at": 1798246202,
    "last_close": 1798156800,
    "last_open": 1798070400,
    "period_s": 86400,
@@ -2672,13 +2672,13 @@
    "tf": "1D"
   },
   "tv/TVC_US02Y/1D": {
-   "added_last_import": 1,
-   "checked_at": 1798159767,
+   "added_last_import": 0,
+   "checked_at": 1798246158,
    "fetched_at": 1798159767,
    "first_open": 1159228800,
    "forming_dropped_last_import": 0,
    "gaps": null,
-   "imported_at": 1798159810,
+   "imported_at": 1798246202,
    "last_close": 1798156800,
    "last_open": 1798070400,
    "period_s": 86400,
@@ -2689,13 +2689,13 @@
    "tf": "1D"
   },
   "tv/TVC_US10Y/1D": {
-   "added_last_import": 1,
-   "checked_at": 1798159767,
+   "added_last_import": 0,
+   "checked_at": 1798246158,
    "fetched_at": 1798159767,
    "first_open": 1128556800,
    "forming_dropped_last_import": 0,
    "gaps": null,
-   "imported_at": 1798159810,
+   "imported_at": 1798246202,
    "last_close": 1798156800,
    "last_open": 1798070400,
    "period_s": 86400,
