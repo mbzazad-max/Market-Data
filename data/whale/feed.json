@@ -11815,59 +11815,5 @@
 "from": "Unknown wallet",
 "to": "Exchange (unnamed)",
 "old": true
-},
-{
-"h": "7cf95a0274e467bbaf4c8acce03dd71f2ca35e58005c69bfd1bb91e8ec157f53",
-"t": 1797742987,
-"btc": 1000.0,
-"kind": "outflow",
-"from": "Exchange (unnamed)",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "ab9a894546c2884e5cd79ccd629921d2963744fda7b6ba08253dc6f143aeec57",
-"t": 1797742532,
-"btc": 1000.0,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "Exchange (unnamed)",
-"old": true
-},
-{
-"h": "3bd8996d41827793d8df903a22d65b24af12544cd6a8f897e1dbe2601fdfcebd",
-"t": 1797741324,
-"btc": 1000.0,
-"kind": "outflow",
-"from": "Exchange (unnamed)",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "655a84eff00912e6f064ff9afb1d003f71182f9424190885ebbefeb37c837d57",
-"t": 1797741186,
-"btc": 1000.0,
-"kind": "outflow",
-"from": "Exchange (unnamed)",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "b3331796fd501cdffde787b354a402b9f0196ea84ac68e0e7c1af9f235cb907f",
-"t": 1797741186,
-"btc": 1000.0,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "Exchange (unnamed)",
-"old": true
-},
-{
-"h": "4836e458099bd6e1f40e9f07f4ffb618501ba916d8871ff75e36b57a0837fb64",
-"t": 1797741186,
-"btc": 133.19,
-"kind": "exchange",
-"from": "Exchange (unnamed)",
-"to": "gate.io",
-"old": false
 }
 ]
