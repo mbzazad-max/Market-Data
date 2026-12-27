@@ -1,5 +1,41 @@
 [
 {
+"h": "2f9916eeb7fe0ce7bca96d453f03a8fe33bd5b4d2224e31ca7f6ec053cdd67ce",
+"t": 1798374038,
+"btc": 122.0,
+"kind": "outflow",
+"from": "Exchange (unnamed)",
+"to": "Unknown wallet",
+"old": false
+},
+{
+"h": "58ee1b4ad6997964ae4691d12a8992f51490aef15813f5c319d4842432730c03",
+"t": 1798374038,
+"btc": 125.0,
+"kind": "exchange",
+"from": "Exchange (unnamed)",
+"to": "linked by shared spending: Exchange",
+"old": false
+},
+{
+"h": "abcfe790bbc67a4616af65132d0285840bf6981277fa440e4245e01287306985",
+"t": 1798374038,
+"btc": 125.0,
+"kind": "exchange",
+"from": "Exchange (unnamed)",
+"to": "linked by shared spending: Exchange",
+"old": false
+},
+{
+"h": "d2b78d60310539e53d3ff326e440c32960e86b2e6af5b005ba4f3fb0d8adf167",
+"t": 1798372836,
+"btc": 229.4,
+"kind": "internal",
+"from": "Exchange (unnamed)",
+"to": "Exchange (unnamed)",
+"old": false
+},
+{
 "h": "7b566592c777bb235afb3d625025b48fd7522f147b49c5aec0a229d1168d37dd",
 "t": 1798369436,
 "btc": 200.0,
