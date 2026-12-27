@@ -10843,32 +10843,5 @@
 "from": "Gate",
 "to": "Gate",
 "old": false
-},
-{
-"h": "0x96119ecba985fae33dc4512d61cc07c6aa77b3103f4100fb10b07e44d8909912",
-"t": 1797736343,
-"btc": 10000.0,
-"kind": "outflow",
-"from": "Binance",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x23c384cef3b45c91bf102465f63d53d9591150c602816226eca4f7c414d9952c",
-"t": 1797734627,
-"btc": 5705.85,
-"kind": "internal",
-"from": "OKX",
-"to": "OKX",
-"old": false
-},
-{
-"h": "0xf622ddf2b4fc53674fd70bee7a593f7785b1e6ad0a7973e2d1a45a3910516f65",
-"t": 1797734483,
-"btc": 18958.89,
-"kind": "internal",
-"from": "OKX",
-"to": "OKX",
-"old": false
 }
 ]
