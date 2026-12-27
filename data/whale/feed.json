@@ -1,5 +1,23 @@
 [
 {
+"h": "37bb6c42e719a52830e12051834d43db949bca0f58efbb7b7f20d50d43f6c82c",
+"t": 1798337247,
+"btc": 100.0,
+"kind": "internal",
+"from": "Exchange (unnamed), linked by shared spending: Exchange",
+"to": "Exchange (unnamed)",
+"old": false
+},
+{
+"h": "bd49fb10aac292e7c254ff07563b155c80f9e1a940a3c805a07be5920620380c",
+"t": 1798336191,
+"btc": 101.0,
+"kind": "inflow",
+"from": "Unknown wallet",
+"to": "Exchange (unnamed)",
+"old": false
+},
+{
 "h": "b58b51394e62d0066c583056d9b298331af6e3e955e5bc837f8bf4b4167d648f",
 "t": 1798328974,
 "btc": 110.52,
@@ -12004,23 +12022,5 @@
 "from": "Unknown wallet",
 "to": "Exchange (unnamed)",
 "old": true
-},
-{
-"h": "c337aa35b5eec7d550f34795e5960ae8b049b2bdb81959e763c0a781d768e009",
-"t": 1797732629,
-"btc": 102.15,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": true
-},
-{
-"h": "741f45442c710e5cef33e4842e0fd6169dde631a7738152e666f0544b7276180",
-"t": 1797732018,
-"btc": 209.52,
-"kind": "exchange",
-"from": "Exchange (unnamed)",
-"to": "Crypto.com",
-"old": false
 }
 ]
