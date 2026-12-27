@@ -10870,14 +10870,5 @@
 "from": "OKX",
 "to": "OKX",
 "old": false
-},
-{
-"h": "0x1fcdafa9af93c292092a57d15515a637447d286cfe2a4692121def6f636995ff",
-"t": 1797733679,
-"btc": 1222.83,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "Gate",
-"old": false
 }
 ]
