@@ -1,5 +1,14 @@
 [
 {
+"h": "8db51877c3079442319888752784b97702ef8d8d97f06d06e19e124f53edce1b",
+"t": 1798344695,
+"btc": 110.99,
+"kind": "whale",
+"from": "Unknown wallet",
+"to": "Unknown wallet",
+"old": false
+},
+{
 "h": "9a881514b9147825b5ebe25bfcadeabee8a4c31509e9c198755cfaeb6cd9cf1f",
 "t": 1798341312,
 "btc": 449.0,
@@ -11859,87 +11868,6 @@
 "kind": "exchange",
 "from": "Exchange (unnamed)",
 "to": "gate.io",
-"old": false
-},
-{
-"h": "7fb811b366f1d04603056afe19ba2cb575c0896b9c36cf9be8bee6b0a6b0a813",
-"t": 1797740275,
-"btc": 1000.0,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "Exchange (unnamed)",
-"old": true
-},
-{
-"h": "be73b96eb434a6a3e963df30e0abdd9e042e0db2848ebabaaf231b7567279713",
-"t": 1797740275,
-"btc": 1000.0,
-"kind": "outflow",
-"from": "Exchange (unnamed)",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "67494fb3fdb6647bfd50f4d211b7bc4528304ebb8e83ffc0c36ec6641a6ede8d",
-"t": 1797739262,
-"btc": 1000.0,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "Exchange (unnamed)",
-"old": true
-},
-{
-"h": "e21b31ce5ee539022390fc058eec5f6e64a8eca2f65b15a6adc4b9b2418bff1b",
-"t": 1797739262,
-"btc": 1000.0,
-"kind": "outflow",
-"from": "Exchange (unnamed)",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "ae76356857b7881782d4d2d728c91616ed8fc390ab9b5c557a0ea074e03923e1",
-"t": 1797739058,
-"btc": 1000.0,
-"kind": "outflow",
-"from": "Exchange (unnamed)",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "919a9c20a2cb46868b2d74695e8e77ee48efe28cbcd935ada7ca3dde7b4a2d9f",
-"t": 1797739058,
-"btc": 154.5,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "8631f938a56175d2817d993c71f2983c9534b4b4a3663c64a5a0000cc0a51fdc",
-"t": 1797739058,
-"btc": 1000.0,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "Exchange (unnamed)",
-"old": true
-},
-{
-"h": "1da132775bffe5014f1d0c29ab4fbaa20ebc462dd3c50cdc3f358b410c8a0daa",
-"t": 1797737121,
-"btc": 1000.0,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "Exchange (unnamed)",
-"old": true
-},
-{
-"h": "e82cb599e17ed3eab1408b6384622a6ef73d099fed63a0db596752c14a0e43b7",
-"t": 1797737121,
-"btc": 1000.0,
-"kind": "outflow",
-"from": "Exchange (unnamed)",
-"to": "Unknown wallet",
 "old": false
 }
 ]
