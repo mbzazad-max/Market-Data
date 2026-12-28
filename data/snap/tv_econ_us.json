@@ -1,5 +1,5 @@
 {
- "fetched_at": 1798330245,
+ "fetched_at": 1798416645,
  "id": "snap/tv_econ_us",
  "payload": {
   "result": [
@@ -136,6 +136,29 @@
     "source_url": "http://www.sca.isr.umich.edu/",
     "ticker": "ECONOMICS:USCCI",
     "title": "Michigan Consumer Sentiment Prel"
+   },
+   {
+    "actual": null,
+    "actualRaw": null,
+    "category": "hse",
+    "country": "US",
+    "currency": "USD",
+    "date": "2027-01-12T15:00:00.000Z",
+    "forecast": null,
+    "forecastRaw": null,
+    "id": "1001700296301",
+    "importance": 1,
+    "indicator": "Existing Home Sales",
+    "period": "Dec. 2026",
+    "previous": 3.49,
+    "previousRaw": 3490000,
+    "referenceDate": "2026-12-31T00:00:00Z",
+    "referencePeriod": "Dec 2026",
+    "scale": "M",
+    "source": "National Association of Realtors",
+    "source_url": "https://www.nar.realtor",
+    "ticker": "ECONOMICS:USEHS",
+    "title": "Existing Home Sales"
    }
   ],
   "status": "ok"
