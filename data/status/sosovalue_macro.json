@@ -1,17 +1,14 @@
 {
- "fetched_at": 1798514483,
- "time_utc": "2026-12-29 03:21",
+ "fetched_at": 1798518293,
+ "time_utc": "2026-12-29 04:24",
  "fomc": {
   "ok": true,
-  "ranges": 10,
+  "ranges": 7,
   "meetings": 7,
   "current_range": "400-425",
   "next": {
    "meeting_date": "2027-01-27",
    "probabilities": [
-    0.0,
-    0.0,
-    0.0,
     0.0,
     17.3,
     82.7,
