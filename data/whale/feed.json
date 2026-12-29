@@ -12409,32 +12409,5 @@
 "from": "Unknown wallet",
 "to": "Unknown wallet",
 "old": false
-},
-{
-"h": "85abef23bdd650857d3c0b77068b38154b93b63dfca81e5db44d1496162a9e80",
-"t": 1797945704,
-"btc": 141.07,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "645d90546c24f71e4aeee22273597f009aae4c78030214c924dfa1f4bb574d5b",
-"t": 1797945704,
-"btc": 100.59,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "382fcb016f20e0970541ab9c6ae64a85913a8978acfb31b42b059bd44693a39c",
-"t": 1797945704,
-"btc": 108.53,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
 }
 ]
