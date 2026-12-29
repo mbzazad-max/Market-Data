@@ -1,14 +1,14 @@
 {
- "fetched_at": 1798416362,
+ "fetched_at": 1798502763,
  "id": "snap/cmc_global",
  "payload": {
   "dominance": {
    "btc": {
-    "current": "+55.50%",
+    "current": "+55.52%",
     "history": {
-     "last_month": "+58.54%",
-     "last_week": "+54.35%",
-     "yesterday": "+55.46%"
+     "last_month": "+58.52%",
+     "last_week": "+54.10%",
+     "yesterday": "+55.51%"
     },
     "yearly": {
      "max": {
@@ -22,11 +22,11 @@
     }
    },
    "eth": {
-    "current": "+10.81%",
+    "current": "+10.84%",
     "history": {
-     "last_month": "+9.88%",
-     "last_week": "+10.97%",
-     "yesterday": "+10.79%"
+     "last_month": "+9.87%",
+     "last_week": "+10.85%",
+     "yesterday": "+10.82%"
     },
     "yearly": {
      "max": {
@@ -40,11 +40,11 @@
     }
    },
    "others": {
-    "current": "+33.69%",
+    "current": "+33.64%",
     "history": {
-     "last_month": "+31.58%",
-     "last_week": "+34.68%",
-     "yesterday": "+33.75%"
+     "last_month": "+31.61%",
+     "last_week": "+35.04%",
+     "yesterday": "+33.68%"
     },
     "yearly": {
      "max": {
@@ -58,21 +58,21 @@
     }
    }
   },
-  "last_updated": "27 December 2026 12:00 AM UTC+0",
+  "last_updated": "28 December 2026 12:00 AM UTC+0",
   "liquidity": {
    "volume24h": {
     "derivatives": {
      "total": {
-      "current": "379.97 B",
+      "current": "543.43 B",
       "percent_change": {
-       "24h": "+17.67%"
+       "24h": "+43.55%"
       }
      }
     },
     "total": {
-     "current": "36.08 B",
+     "current": "48.60 B",
      "percent_change": {
-      "24h": "+2.20%"
+      "24h": "+34.30%"
      }
     }
    }
@@ -81,9 +81,9 @@
    "total_crypto_market_cap_usd": {
     "current": "1.78 T",
     "percent_change": {
-     "24h": "-0.34%",
-     "30d": "-13.44%",
-     "7d": "+3.83%"
+     "24h": "-0.20%",
+     "30d": "-12.71%",
+     "7d": "+6.42%"
     },
     "yearly": {
      "max": {
@@ -105,22 +105,22 @@
     },
     "history": {
      "last_month": {
-      "index": 60,
+      "index": 58,
       "value": ""
      },
      "last_week": {
-      "index": 53,
+      "index": 55,
       "value": ""
      },
      "yesterday": {
-      "index": 38,
+      "index": 35,
       "value": ""
      }
     },
     "percent_change": {
-     "24h": "-2.63%",
-     "30d": "-38.33%",
-     "7d": "-30.19%"
+     "24h": "+5.71%",
+     "30d": "-36.21%",
+     "7d": "-32.73%"
     },
     "yearly": {
      "max": {
@@ -148,7 +148,7 @@
       "value": "Extreme fear"
      },
      "last_week": {
-      "index": 7,
+      "index": 9,
       "value": "Extreme fear"
      },
      "yesterday": {
