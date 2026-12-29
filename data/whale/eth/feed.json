@@ -10438,14 +10438,5 @@
 "from": "Unknown wallet",
 "to": "Unknown wallet",
 "old": false
-},
-{
-"h": "0x86f4bf56a516a278f37f162cefbd556da95c32d2cb5bdb64bf754bd96b86771e",
-"t": 1797915275,
-"btc": 1110.51,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
 }
 ]
