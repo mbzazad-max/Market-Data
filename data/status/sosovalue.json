@@ -1,6 +1,6 @@
 {
- "fetched_at": 1798538248,
- "time_utc": "2026-12-29 09:57",
+ "fetched_at": 1798586476,
+ "time_utc": "2026-12-29 23:21",
  "symbols": {
   "BTC": {
    "ok": true,
@@ -46,14 +46,14 @@
   },
   "LTC": {
    "ok": true,
-   "days": 19,
+   "days": 20,
    "first": "2026-11-30",
    "last": "2026-12-28",
    "last_musd": 0.1913
   },
   "HBAR": {
    "ok": true,
-   "days": 19,
+   "days": 20,
    "first": "2026-11-30",
    "last": "2026-12-28",
    "last_musd": 0.0
