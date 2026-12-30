@@ -9457,32 +9457,5 @@
 "from": "Unknown wallet",
 "to": "Unknown wallet",
 "old": false
-},
-{
-"h": "0x10ced4998dd6fdc37a03de9fa115a67f29836acf14896c29aeed31001defaea9",
-"t": 1797991595,
-"btc": 1285.49,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x10c349db758d19f230835bd89da2c4878204e07510bc691b8ed1fc88ebfc622a",
-"t": 1797991331,
-"btc": 3000.0,
-"kind": "outflow",
-"from": "Upbit",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0xaecd9e7007042fdcab4218cb203722195a720ad0ad8365126162d97d0cb620bf",
-"t": 1797991247,
-"btc": 1285.49,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
 }
 ]
