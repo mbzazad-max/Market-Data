@@ -404,6 +404,14 @@
    "frozen": true,
    "note": "History only (TradingView answer of 13 Nov 2026, from Dec 2018). Newer days are made from tv/CRYPTOCAP_USDC.D/4H (the day's 20:00 UTC candle close); the daily TradingView task does not fetch this series."
   },
+  "tv/COINBASE_BTC-USD/1D": {
+   "source": "tv",
+   "symbol": "COINBASE:BTCUSD",
+   "tf": "1D",
+   "seed_count": 5000,
+   "tv_task": "coinbase",
+   "note": "Coinbase BTCUSD days from 13 Nov 2026 on, after the frozen tv/COINBASE_BTCUSD/1D (loaded from TradingView on 31 Dec 2026, then topped up daily from Coinbase by coinbase.yml; no TradingView task fetches it). Used by SMA Movement conditions 5 and 6 (sma-status)."
+  },
   "tv/COINBASE_BTCUSD/1D": {
    "source": "tv",
    "symbol": "COINBASE:BTCUSD",
