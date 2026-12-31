@@ -11068,14 +11068,5 @@
 "from": "Exchange (unnamed)",
 "to": "Exchange (unnamed)",
 "old": false
-},
-{
-"h": "23a7eebfb5ca4009d6c16c5bf7b8eebaea1e2fd4931b2cb7ae150c9afcea3038",
-"t": 1798094738,
-"btc": 250.0,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
 }
 ]
