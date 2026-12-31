@@ -1,6 +1,6 @@
 {
  "errors_last_import": [],
- "generated_at": 1798700910,
+ "generated_at": 1798704088,
  "series": {
   "binance/AAVEUSDT/1D": {
    "added_last_import": 1,
@@ -1887,6 +1887,23 @@
    "rows": 1714,
    "source": "tv",
    "symbol": "BITSTAMP:XRPUSD",
+   "tf": "1D"
+  },
+  "tv/COINBASE_BTC-USD/1D": {
+   "added_last_import": 48,
+   "checked_at": 1798703441,
+   "fetched_at": 1798703441,
+   "first_open": 1794528000,
+   "forming_dropped_last_import": 0,
+   "gaps": null,
+   "imported_at": 1798704088,
+   "last_close": 1798675200,
+   "last_open": 1798588800,
+   "period_s": 86400,
+   "revised_last_import": 0,
+   "rows": 48,
+   "source": "tv",
+   "symbol": "COINBASE:BTCUSD",
    "tf": "1D"
   },
   "tv/COINBASE_BTCUSD/1D": {
