@@ -28,9 +28,9 @@ columns `time,open,high,low,close,volume`, time = candle open in unix seconds UT
 - **Before Binance** (frozen, loaded once on 23 Dec 2026): `tv/OKX_GRAMUSDT/1D` (GRAM, Toncoin before the rename), `tv/KUCOIN_HYPEUSDT/1D`,
   `tv/KUCOIN_TAOUSDT/1D`, `tv/KUCOIN_ONDOUSDT/1D` and `tv/GATE_RENDERUSDT/1D`. Daily candles for the days before Binance listed the coin, used by the
   lowest / highest prices on the Fear & Greed Structure tab. Daily closes are within 0.5% of Binance on every shared day.
-- **Coinbase BTCUSD** (`tv/COINBASE_BTC-USD/1D`, from 13 Nov 2026; added 31 Dec 2026): the days after the frozen `tv/COINBASE_BTCUSD/1D`, loaded from
-  TradingView once and then topped up daily by `coinbase.yml` (`tools/coinbase_fetch.py`, Coinbase Exchange candles API). A separate id, so dashboards that
-  read the frozen history and then Binance keep their numbers. Used by SMA Movement conditions 5 and 6 (`sma-status`).
+- **Coinbase BTCUSD, 13 Nov to 30 Dec 2026** (`tv/COINBASE_BTC-USD/1D`, frozen, loaded once from TradingView on 31 Dec 2026): the days after the frozen
+  `tv/COINBASE_BTCUSD/1D`, for SMA Movement conditions 5 and 6 (`sma-status`). A separate id, so dashboards that read the frozen history and then Binance
+  keep their numbers. Newer days come from `binance/BTCUSDT`.
 - `.github/workflows/import.yml` merges `incoming/` into `data/`, updates the manifest and asks the dashboards in
   `dashboards.json` that use a changed series to rebuild. Other workflows: `binance.yml` (above), `check.yml` (Check dashboards), `fng.yml`.
 
