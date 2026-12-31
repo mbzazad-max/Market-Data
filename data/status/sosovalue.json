@@ -1,34 +1,34 @@
 {
- "fetched_at": 1798686002,
- "time_utc": "2026-12-31 03:00",
+ "fetched_at": 1798710521,
+ "time_utc": "2026-12-31 09:48",
  "symbols": {
   "BTC": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-12-01",
-   "last": "2026-12-29",
-   "last_musd": -12.6166
+   "last": "2026-12-30",
+   "last_musd": 53.1451
   },
   "ETH": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-12-01",
-   "last": "2026-12-29",
-   "last_musd": -20.0343
+   "last": "2026-12-30",
+   "last_musd": 21.9871
   },
   "SOL": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-12-01",
-   "last": "2026-12-29",
-   "last_musd": 0.0
+   "last": "2026-12-30",
+   "last_musd": 5.41
   },
   "XRP": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-12-01",
-   "last": "2026-12-29",
-   "last_musd": 0.0
+   "last": "2026-12-30",
+   "last_musd": 3.5154
   },
   "DOGE": {
    "ok": true,
@@ -46,16 +46,16 @@
   },
   "LTC": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-12-01",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "last_musd": 0.0
   },
   "HBAR": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-12-01",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "last_musd": 0.0
   },
   "AVAX": {
