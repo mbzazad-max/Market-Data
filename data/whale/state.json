@@ -20,7 +20,7 @@
  "eth_hourly_gb": 0.0377,
  "eth_newest_block": "2026-12-31T06:41:47Z",
  "eth_exchange_wallets": 84,
- "eth_cutoff": "2026-12-31T01:22:32Z",
+ "eth_cutoff": "2026-12-31T06:58:01Z",
  "covered_to": "2026-12-31T06:30:18Z",
  "hourly_from": "2026-12-31T04:41:05Z"
 }
