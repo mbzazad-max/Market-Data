@@ -1,5 +1,23 @@
 [
 {
+"h": "083b480d5cdab61f202d89f4952d0505ad86a98fde2a36e2e9d41347e39d0654",
+"t": 1798834597,
+"btc": 276.0,
+"kind": "internal",
+"from": "Exchange (unnamed)",
+"to": "Exchange (unnamed)",
+"old": false
+},
+{
+"h": "4883faea8128465888bfa28bf1a9dbfb57fd9e43df34d03056f6edb8b000ac02",
+"t": 1798832126,
+"btc": 127.89,
+"kind": "exchange",
+"from": "Exchange (unnamed)",
+"to": "Binance",
+"old": false
+},
+{
 "h": "858770ca840561f202baca55b05e9b7d5684b0241d2d6c62059c9b9f661fcb31",
 "t": 1798831107,
 "btc": 147.55,
@@ -12138,51 +12156,6 @@
 "kind": "inflow",
 "from": "Unknown wallet",
 "to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "7d016cb48a05ef3098819dba0bad89a67fb96a925d021aae156e875354374200",
-"t": 1798229938,
-"btc": 257.36,
-"kind": "outflow",
-"from": "Exchange (unnamed)",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "844d827d9308893bab294bc754b55aacc70a91b135862eff4fdc69f4a7fc96f5",
-"t": 1798228870,
-"btc": 100.0,
-"kind": "exchange",
-"from": "Bitfinex",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "30fbe7b188af1a6c1c8ccf5b07eed4a92c7526b0821642566e0a87cb2940397c",
-"t": 1798228081,
-"btc": 414.79,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0a267a1e7600fc797f90bd77be5a3c08cab64d5d6df038d7290b0fa345085e67",
-"t": 1798227491,
-"btc": 183.39,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "ae9cf7a0ae9d53b24856598d1161ec07d8f42012e18c0dbb4aa943cad8cf3e13",
-"t": 1798227491,
-"btc": 200.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
 "old": false
 }
 ]
