@@ -1,5 +1,14 @@
 [
 {
+"h": "8a1527a735f09c790258c0ba532b0a933a0578d2b5d8555538526f1b6db36d68",
+"t": 1798835975,
+"btc": 138.0,
+"kind": "internal",
+"from": "Exchange (unnamed)",
+"to": "Exchange (unnamed)",
+"old": false
+},
+{
 "h": "083b480d5cdab61f202d89f4952d0505ad86a98fde2a36e2e9d41347e39d0654",
 "t": 1798834597,
 "btc": 276.0,
@@ -12137,24 +12146,6 @@
 "btc": 138.03,
 "kind": "internal",
 "from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "fe3c8b657c707a235dae9ca91802ddf3c7f2dcbecd9f617c11c4e3d980671579",
-"t": 1798233194,
-"btc": 169.98,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "983e76c053f35a4d025a40c70a6eaa908b43b36df7bb92a7f32344d420ad70b1",
-"t": 1798233194,
-"btc": 104.71,
-"kind": "inflow",
-"from": "Unknown wallet",
 "to": "Exchange (unnamed)",
 "old": false
 }
