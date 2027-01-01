@@ -1,6 +1,6 @@
 {
- "fetched_at": 1798772987,
- "time_utc": "2027-01-01 03:09",
+ "fetched_at": 1798798132,
+ "time_utc": "2027-01-01 10:08",
  "symbols": {
   "BTC": {
    "ok": true,
@@ -32,17 +32,17 @@
   },
   "DOGE": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-12-02",
-   "last": "2026-12-30",
-   "last_musd": 0.1069
+   "last": "2026-12-31",
+   "last_musd": 0.0
   },
   "LINK": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-12-02",
-   "last": "2026-12-30",
-   "last_musd": 0.2609
+   "last": "2026-12-31",
+   "last_musd": -0.6546
   },
   "LTC": {
    "ok": true,
@@ -67,9 +67,9 @@
   },
   "DOT": {
    "ok": true,
-   "days": 20,
+   "days": 21,
    "first": "2026-12-02",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "last_musd": 0.0
   }
  },
