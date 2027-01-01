@@ -1,8 +1,8 @@
 {
- "fetched_at": 1798772987,
+ "fetched_at": 1798798132,
  "id": "snap/etf_flows",
  "payload": {
-  "as_of": "2027-01-01T03:09:47Z",
+  "as_of": "2027-01-01T10:08:52Z",
   "assets": {
    "AVAX": {
     "days": [
@@ -3405,9 +3405,13 @@
      [
       "2026-12-30",
       0.1069
+     ],
+     [
+      "2026-12-31",
+      0.0
      ]
     ],
-    "net_assets_musd": 7.11,
+    "net_assets_musd": 7.16,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "DOT": {
@@ -3583,9 +3587,13 @@
      [
       "2026-12-30",
       0.0
+     ],
+     [
+      "2026-12-31",
+      0.0
      ]
     ],
-    "net_assets_musd": 5.18,
+    "net_assets_musd": 5.17,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "ETH": {
@@ -4327,9 +4335,13 @@
      [
       "2026-12-30",
       0.2609
+     ],
+     [
+      "2026-12-31",
+      -0.6546
      ]
     ],
-    "net_assets_musd": 126.85,
+    "net_assets_musd": 126.53,
     "source": "SoSoValue API (etfs/summary-history, US)"
    },
    "LTC": {
