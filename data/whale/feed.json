@@ -1,5 +1,23 @@
 [
 {
+"h": "2b66beb48cb737c4ce2422d84cd19c55e30b86397af61de7e38b8b96f05e19e6",
+"t": 1798839464,
+"btc": 247.5,
+"kind": "internal",
+"from": "Exchange (unnamed)",
+"to": "Exchange (unnamed)",
+"old": false
+},
+{
+"h": "a93ddd418f9fc6b838060c8ffaee5c027fa3496f78345383368143f355e2173e",
+"t": 1798838598,
+"btc": 149.1,
+"kind": "exchange",
+"from": "Exchange (unnamed)",
+"to": "Binance",
+"old": false
+},
+{
 "h": "8a1527a735f09c790258c0ba532b0a933a0578d2b5d8555538526f1b6db36d68",
 "t": 1798835975,
 "btc": 138.0,
@@ -12129,24 +12147,6 @@
 "kind": "outflow",
 "from": "Exchange (unnamed)",
 "to": "Unknown wallet",
-"old": false
-},
-{
-"h": "00b894cc89c70f2a2a2dea4f368e73a7bbe9b9232e59ec307bee343bc55a6f3b",
-"t": 1798235328,
-"btc": 121.0,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "075f0b89689cc39c6d82427ad2fe4a28a372a96a586d8812a06069e40d699d36",
-"t": 1798235328,
-"btc": 138.03,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
 "old": false
 }
 ]
