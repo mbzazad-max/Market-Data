@@ -1,29 +1,39 @@
 {
- "fetched_at": 1798759320,
- "time_utc": "2026-12-31 23:22",
+ "fetched_at": 1798773019,
+ "time_utc": "2027-01-01 03:10",
  "fomc": {
   "ok": true,
-  "ranges": 8,
-  "meetings": 7,
+  "ranges": 7,
+  "meetings": 6,
   "current_range": "400-425",
   "next": {
-   "meeting_date": "2027-01-27",
+   "meeting_date": "2027-03-17",
    "probabilities": [
-    0.0,
-    12.7,
-    87.3,
-    0.0,
-    0.0,
+    2.0,
+    25.7,
+    72.3,
     0.0,
     0.0,
-    null
+    0.0,
+    0.0
    ],
-   "p_cut": 0.0,
-   "p_hold": 12.7,
-   "p_hike": 87.3
+   "p_cut": 0,
+   "p_hold": 2.0,
+   "p_hike": 98.0
+  },
+  "skipped_meetings": {
+   "2027-01-27": "6 odds for 7 ranges"
   }
  },
+ "treasuries": {
+  "ok": true,
+  "companies_listed": 54,
+  "loaded": 54,
+  "purchases": 554,
+  "failed": {}
+ },
  "staged": [
+  "btc_treasuries",
   "fomc_odds"
  ]
 }
