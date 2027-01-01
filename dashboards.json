@@ -332,7 +332,9 @@
       "workflow": "build.yml",
       "site": "https://dashboards.mbzazad.workers.dev/dip-buy/",
       "uses": [
-        "binance/BTCUSDT/"
+        "binance/BTCUSDT/",
+        "tv/TVC_GOLD/",
+        "tv/TVC_SILVER/"
       ]
     }
   ]
