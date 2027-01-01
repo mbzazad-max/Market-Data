@@ -1,6 +1,6 @@
 {
- "fetched_at": 1798798164,
- "time_utc": "2027-01-01 10:09",
+ "fetched_at": 1798845702,
+ "time_utc": "2027-01-01 23:21",
  "fomc": {
   "ok": true,
   "ranges": 7,
@@ -25,15 +25,7 @@
    "2027-01-27": "6 odds for 7 ranges"
   }
  },
- "treasuries": {
-  "ok": true,
-  "companies_listed": 54,
-  "loaded": 54,
-  "purchases": 554,
-  "failed": {}
- },
  "staged": [
-  "btc_treasuries",
   "fomc_odds"
  ]
 }
