@@ -13,6 +13,9 @@ name: Whale pipeline
 # mode=usage:  this month's BigQuery usage (free limit 1 TB) -> data/whale/usage.json
 # mode=retier: no BigQuery; rebuild tiers from balances_weekly.csv + labels (after editing labels.csv)
 # mode=full:   rebuild all balances >= 10 BTC + 156 weeks (3 years) of tier history, ~440 GB of the 1 TB/month free
+# mode=hist:   older weeks only (from 2021-01-04 up to the first week held) + labels of exchange-like wallets then.
+#              Large one-off scan: run hist_dry first and check it fits this month's allowance.
+# mode=hist_dry: free dry run of hist. The two dry modes check out the branch they are started on and never commit.
 # mode=full_dry: free dry run of the full query (checks it and prints the GB it would scan)
 #              allowance. Run by hand at most once a month.
 on:
@@ -24,7 +27,7 @@ on:
       mode:
         description: 'What to run'
         type: choice
-        options: [hourly, daily, weekly, dailyback, recent, full, full_dry, retier, usage, probe, probe_eth, eth_balances]
+        options: [hourly, daily, weekly, dailyback, recent, full, full_dry, hist, hist_dry, retier, usage, probe, probe_eth, eth_balances]
         default: weekly
       since:
         description: 'hourly only: backfill from this UTC time (e.g. 2026-12-11T15:00:00Z, max 26 h back). Empty = from the last run'
@@ -42,7 +45,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main   # latest main, not the commit this run was queued on (a queued run built on old whale files and its save conflicted)
+          ref: ${{ endsWith(inputs.mode, '_dry') && github.ref || 'main' }}   # latest main, not the commit this run was queued on (a queued run built on old whale files and its save conflicted)
           fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
@@ -82,6 +85,7 @@ jobs:
             data/whale/eth/seen.json
           key: whale-state-${{ github.run_id }}
       - name: Commit results
+        if: ${{ !endsWith(env.MODE, '_dry') }}
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
@@ -108,7 +112,7 @@ jobs:
           done
           exit 1
       - name: Tell the Whale Watch board to rebuild
-        if: env.MODE != 'probe' && env.MODE != 'usage' && env.MODE != 'full_dry'
+        if: env.MODE != 'probe' && env.MODE != 'usage' && !endsWith(env.MODE, '_dry')
         env:
           GH_TOKEN: ${{ secrets.DASHBOARD_TOKEN }}
         run: |
