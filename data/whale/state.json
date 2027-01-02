@@ -6,7 +6,7 @@
  "recent_run": "2026-12-05T12:35:54Z",
  "recent_gb": 13.05,
  "month": "2027-01",
- "month_gb": 450.217,
+ "month_gb": 741.636,
  "hourly_run": "2027-01-02T09:21:16Z",
  "hourly_gb": 0.0283,
  "newest_block": "2027-01-02T09:20:40Z",
@@ -24,5 +24,8 @@
  "covered_to": "2027-01-02T09:20:40Z",
  "hourly_from": "2027-01-02T07:21:06Z",
  "full_weeks": 157,
- "full_from": "2024-01-01"
+ "full_from": "2024-01-01",
+ "hist_run": "2027-01-02T10:52:09Z",
+ "hist_gb": 291.42,
+ "hist_from": "2021-01-04"
 }
