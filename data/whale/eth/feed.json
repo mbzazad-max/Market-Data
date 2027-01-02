@@ -1,5 +1,23 @@
 [
 {
+"h": "0x36c9497ae2053ee7c6ee5f689f64f2462ab3a6d4aaf6a5599f7877f707095989",
+"t": 1798903619,
+"btc": 7000.0,
+"kind": "outflow",
+"from": "Binance",
+"to": "Unknown wallet",
+"old": false
+},
+{
+"h": "0x5632d3228f71c4a4fd2cde84ebd261db988369e0b1bdebc296ee065208957cb4",
+"t": 1798903547,
+"btc": 40000.0,
+"kind": "internal",
+"from": "Bitfinex",
+"to": "Bitfinex",
+"old": false
+},
+{
 "h": "0x8651cc158e79839970995092f760407c7899c91538ecd396be537be4a848b65d",
 "t": 1798902731,
 "btc": 1000.0,
