@@ -1,7 +1,7 @@
 """Whale tier snapshot from Google BigQuery (bigquery-public-data.crypto_bitcoin).
 
 python3 snapshot.py full    -> rebuild every address balance >= 10 BTC (about 440 GB, run at most monthly),
-                               plus balances at each of the last 12 Mondays 00:00 UTC (tier history)
+                               plus balances at each of the last 156 Mondays 00:00 UTC (3-year tier history, WEEKS_BACK)
 python3 snapshot.py daily   -> bring balances forward to today 00:00 UTC, one day at a time (~0.15 GB a day);
                                every day adds tiers_daily.csv rows, Mondays also balances_weekly/tiers_weekly
 python3 snapshot.py weekly  -> the same, up to the latest Monday only
@@ -15,7 +15,8 @@ Files in data/whale/:
   balances.csv         address, btc, first_seen, last_active, approx, n_in_90, days_90
                        approx 1 = entered from below 10 BTC (balance +-10); n_in_90 = received outputs of 0.1+ BTC
                        in the 90 days to the cutoff (dust ignored), days_90 = days with activity in those 90 days
-  balances_weekly.csv  week, address, btc   (every address holding 100+ BTC at that Monday 00:00 UTC)
+  balances_weekly.csv  week, address, btc   (every address holding 100+ BTC at that Monday 00:00 UTC, recent weeks)
+  history/balances_weekly_YYYY.csv.gz   the same for older weeks (written by full; retier reads both)
   tiers_weekly.csv     week, group, btc, addresses
   tiers_daily.csv      day, group, btc, addresses   (each day 00:00 UTC; from 30 Oct 2026, rebuilt backwards before 6 Dec)
   dormant.csv          week, address, btc_before, spent_btc, idle_days
@@ -27,7 +28,7 @@ Behaviour rule (auto): an address with 100+ BTC that in the last 90 days receive
 0.1+ BTC, or was active on AUTO_DAYS+ separate days, is treated as an exchange/custody wallet.
 Only single-address outputs are counted (bare multisig skipped), so a coin is never counted twice.
 """
-import csv, datetime as dt, json, os, sys
+import csv, datetime as dt, gzip, json, os, sys
 
 MODE = sys.argv[1] if len(sys.argv) > 1 else "weekly"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "whale")
@@ -116,10 +117,28 @@ def tier_rows(week, bal, lab):
     return [[week, g, round(agg[g][0], 2), agg[g][1]] for g in GROUPS if g in agg]
 
 
+HIST = os.path.join(OUT, "history")        # balances_weekly_YYYY.csv.gz: weeks older than the ones in balances_weekly.csv
+
+
+def read_hist():
+    rows = []
+    if os.path.isdir(HIST):
+        for n in sorted(os.listdir(HIST)):
+            if n.startswith("balances_weekly_") and n.endswith(".csv.gz"):
+                with gzip.open(os.path.join(HIST, n), "rt", newline="") as f:
+                    rows += list(csv.DictReader(f))
+    return rows
+
+
 def retier():
     lab = labels()
     by_week = {}
-    for r in read_csv("balances_weekly.csv"):
+    recent = read_csv("balances_weekly.csv")
+    have = {r["week"] for r in recent}
+    for r in read_hist():                                              # long history (full run), recent file wins
+        if r["week"] not in have:
+            by_week.setdefault(r["week"], {})[r["address"]] = float(r["btc"])
+    for r in recent:
         by_week.setdefault(r["week"], {})[r["address"]] = float(r["btc"])
     rows = []
     for w in sorted(by_week):
@@ -164,40 +183,84 @@ def flows(where):
 
 HDR = ["address", "btc", "first_seen", "last_active", "approx", "n_in_90", "days_90"]
 
-if MODE == "full":
-    cut = monday(now)
-    weeks = [cut - dt.timedelta(weeks=k) for k in range(12, -1, -1)]
-    cols = ",\n".join(f"  SUM(IF(ts < TIMESTAMP '{iso(w)}', v, 0)) / 1e8 AS b{k}" for k, w in enumerate(weeks))
-    big = " OR ".join(f"SUM(IF(ts < TIMESTAMP '{iso(w)}', v, 0)) >= {MIN_BTC}e8" for w in weeks)
+if MODE in ("full", "full_dry"):
+    # Exact balances at the current cutoff (so the daily job carries on from it) and at every Monday 00:00 UTC
+    # for the last WEEKS_BACK weeks (default 156 = 3 years of whale-tier history). Same scan as before (~440 GB):
+    # the extra weeks only add aggregate columns. Weeks stay in BigQuery as an array of 100+ BTC points only.
+    WEEKS_BACK = int(os.environ.get("WEEKS_BACK", "156"))
+    KEEP_RECENT = 13                                                   # Mondays kept in balances_weekly.csv
+    cut = dt.datetime.fromisoformat(state["cutoff"].replace("Z", "+00:00")) if state.get("cutoff") else monday(now)
+    mon = [monday(cut) - dt.timedelta(weeks=k) for k in range(WEEKS_BACK, -1, -1)]
     c = f"TIMESTAMP '{iso(cut)}'"
-    sql = f"""WITH f AS ({flows("TRUE")})
+    bcols = ",\n".join(f"  SUM(IF(ts < TIMESTAMP '{iso(w)}', v, 0)) AS w{k}" for k, w in enumerate(mon))
+    big = " OR ".join([f"SUM(IF(ts < {c}, v, 0)) >= {MIN_BTC}e8"] +
+                      [f"SUM(IF(ts < TIMESTAMP '{iso(w)}', v, 0)) >= 100e8" for w in mon])
+    arr = ",\n    ".join(f"STRUCT({k} AS k, w{k} AS b)" for k in range(len(mon)))
+    sql = f"""WITH f AS ({flows("TRUE")}),
+g AS (
 SELECT a,
-{cols},
+  SUM(IF(ts < {c}, v, 0)) AS bcut,
+{bcols},
   MIN(ts) AS first_seen,
   MAX(IF(ts < {c}, ts, NULL)) AS last_active,
   COUNTIF(v >= 1e7 AND ts < {c} AND ts >= TIMESTAMP_SUB({c}, INTERVAL 90 DAY)) AS n_in_90,
   COUNT(DISTINCT IF(ts < {c} AND ts >= TIMESTAMP_SUB({c}, INTERVAL 90 DAY), DATE(ts), NULL)) AS days_90
-FROM f GROUP BY a HAVING {big}"""
+FROM f GROUP BY a HAVING {big})
+SELECT a, bcut / 1e8 AS bcut, first_seen, last_active, n_in_90, days_90,
+  ARRAY(SELECT AS STRUCT x.k, x.b / 1e8 AS b FROM UNNEST([
+    {arr}
+  ]) x WHERE x.b >= 100e8) AS wk
+FROM g"""
+    if os.environ.get("DRY_ONLY") or MODE == "full_dry":
+        dry = bq.query(sql, job_config=bigquery.QueryJobConfig(dry_run=True, use_query_cache=False))
+        gb = dry.total_bytes_processed / 1e9
+        print(f"full_dry: {len(mon)} Mondays from {mon[0].date()} to cutoff {iso(cut)}; query would scan {gb:.2f} GB "
+              f"(guard {LIMIT_GB['full']}); this month so far {state.get('month_gb')} GB")
+        sys.exit(0)
     rows, gb = run(sql, "full")
-    last = len(weeks) - 1
     bal = {}
     for r in rows:
-        b = float(r[f"b{last}"])
+        b = float(r.bcut)
         if b >= MIN_BTC:
             bal[r.a] = {"btc": f"{b:.8f}".rstrip("0").rstrip("."), "first_seen": iso(r.first_seen),
                         "last_active": iso(r.last_active), "approx": 0,
                         "n_in_90": r.n_in_90 or 0, "days_90": r.days_90 or 0}
     write_csv("balances.csv", HDR, [[a] + [bal[a][k] for k in HDR[1:]] for a in sorted(bal)])
     auto_labels(bal)
-    wk = []
-    for k, w in enumerate(weeks):
-        wk += [[w.date().isoformat(), r.a, round(float(r[f"b{k}"]), 4)] for r in rows if float(r[f"b{k}"]) >= 100]
+    by_k = {}
+    for r in rows:
+        for p in r.wk:
+            by_k.setdefault(p["k"], []).append([r.a, round(float(p["b"]), 4)])
+    recent_k = set(range(len(mon) - KEEP_RECENT, len(mon)))
+    wk, hist = [], {}
+    for k, w in enumerate(mon):
+        day = w.date().isoformat()
+        pts = [[day] + x for x in sorted(by_k.get(k, []))]
+        if k in recent_k:
+            wk += pts
+        else:
+            hist.setdefault(w.year, []).extend(pts)
     write_csv("balances_weekly.csv", ["week", "address", "btc"], wk)
+    os.makedirs(HIST, exist_ok=True)
+    for n in os.listdir(HIST):
+        if n.startswith("balances_weekly_"):
+            os.remove(os.path.join(HIST, n))
+    for y, pts in hist.items():
+        with gzip.open(os.path.join(HIST, f"balances_weekly_{y}.csv.gz"), "wt", newline="") as f:
+            wr = csv.writer(f); wr.writerow(["week", "address", "btc"]); wr.writerows(pts)
+    # the cutoff day's daily tier row now comes from the exact balances
+    lab = labels()
+    cday = cut.date().isoformat()
+    td = [[r["day"], r["group"], r["btc"], r["addresses"]] for r in read_csv("tiers_daily.csv") if r["day"] != cday]
+    td += tier_rows(cday, {a: float(v["btc"]) for a, v in bal.items()}, lab)
+    write_csv("tiers_daily.csv", ["day", "group", "btc", "addresses"], sorted(td, key=lambda r: (r[0], GROUPS.index(r[1]))))
     if not os.path.exists(P("dormant.csv")):
         write_csv("dormant.csv", ["week", "address", "btc_before", "spent_btc", "idle_days"], [])
     retier()
-    state.update(cutoff=iso(cut), full_run=iso(now), full_gb=gb, addresses=len(bal))
-    print(f"full: {len(rows)} rows, {len(bal)} addresses >= {MIN_BTC} BTC at {iso(cut)}, {gb} GB")
+    state.update(cutoff=iso(cut), full_run=iso(now), full_gb=gb, addresses=len(bal),
+                 full_weeks=len(mon), full_from=mon[0].date().isoformat())
+    print(f"full: {len(rows)} rows, {len(bal)} addresses >= {MIN_BTC} BTC at {iso(cut)}, "
+          f"{len(mon)} Mondays from {mon[0].date()}, {gb} GB")
 
 elif MODE == "recent":
     cut = dt.datetime.fromisoformat(state["cutoff"].replace("Z", "+00:00"))
