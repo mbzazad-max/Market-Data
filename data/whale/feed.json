@@ -1,5 +1,14 @@
 [
 {
+"h": "673f3579bb7275870ca2a6da94a6306c0fd528b34fda6e2f49dade64f390f8dd",
+"t": 1798900052,
+"btc": 184.14,
+"kind": "internal",
+"from": "Exchange (unnamed)",
+"to": "Exchange (unnamed)",
+"old": false
+},
+{
 "h": "51f3550c715fc58002cd56c6a912dd2a69b1ce7c1aca87dd7ae33f187d47d6ce",
 "t": 1798897874,
 "btc": 115.47,
@@ -12228,60 +12237,6 @@
 "kind": "exchange",
 "from": "Exchange (unnamed)",
 "to": "linked by shared spending: Exchange",
-"old": false
-},
-{
-"h": "b539c8c65d352959fcb0c17630f1f444c5f86e451c4aea9539b66d4338de5516",
-"t": 1798297843,
-"btc": 115.0,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "49efe415b1830e791fc2e45c4a30909a9b8bb5fdf87e0515a3b746d1e44b3b44",
-"t": 1798297580,
-"btc": 184.9,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": true
-},
-{
-"h": "872620f1ee380a882c07bbb038dbe79e14aaf9839da7908f8eeba053a5c5349b",
-"t": 1798296520,
-"btc": 114.85,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "17939e612cae194112566ea2a7c85d31fa10df309f99080e5773187e61b96b7d",
-"t": 1798296520,
-"btc": 412.52,
-"kind": "internal",
-"from": "Exchange (unnamed)",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "77ed6d26eb7b4f94d3a407aac70375ff57e472976604b2cb54f3dc769dd34f1b",
-"t": 1798296520,
-"btc": 302.31,
-"kind": "exchange",
-"from": "okx",
-"to": "Exchange (unnamed)",
-"old": false
-},
-{
-"h": "d3ee797ef670f5cd26a9f567d39057cb489515114128c459677b877196e95fdd",
-"t": 1798296098,
-"btc": 110.0,
-"kind": "inflow",
-"from": "Unknown wallet",
-"to": "Exchange (unnamed)",
 "old": false
 }
 ]
