@@ -10168,23 +10168,5 @@
 "from": "Unknown wallet",
 "to": "Unknown wallet",
 "old": false
-},
-{
-"h": "0xcc3873664a8b6f38645d54db1aad73fc13a4db7e7a1a9537880ec48359de40d3",
-"t": 1798271171,
-"btc": 2881.06,
-"kind": "outflow",
-"from": "Binance",
-"to": "Unknown wallet",
-"old": false
-},
-{
-"h": "0x793d8ee9aa7a9e3d90969df89a6e28f2a9f5fe9ed2f023a7b7db29dcfa0315de",
-"t": 1798270799,
-"btc": 4201.75,
-"kind": "internal",
-"from": "OKX",
-"to": "OKX",
-"old": false
 }
 ]
