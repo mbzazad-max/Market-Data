@@ -1,12 +1,12 @@
 {
  "cutoff": "2027-01-02T00:00:00Z",
- "full_run": "2026-12-05T12:32:11Z",
- "full_gb": 437.69,
- "addresses": 150272,
+ "full_run": "2027-01-02T10:13:12Z",
+ "full_gb": 441.66,
+ "addresses": 150968,
  "recent_run": "2026-12-05T12:35:54Z",
  "recent_gb": 13.05,
  "month": "2027-01",
- "month_gb": 3.023,
+ "month_gb": 444.683,
  "hourly_run": "2027-01-02T09:21:16Z",
  "hourly_gb": 0.0283,
  "newest_block": "2027-01-02T09:20:40Z",
@@ -22,5 +22,7 @@
  "eth_exchange_wallets": 84,
  "eth_cutoff": "2027-01-02T06:52:26Z",
  "covered_to": "2027-01-02T09:20:40Z",
- "hourly_from": "2027-01-02T07:21:06Z"
+ "hourly_from": "2027-01-02T07:21:06Z",
+ "full_weeks": 157,
+ "full_from": "2024-01-01"
 }
