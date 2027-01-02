@@ -12220,14 +12220,5 @@
 "from": "Exchange (unnamed)",
 "to": "Exchange (unnamed)",
 "old": false
-},
-{
-"h": "f91ab5cdf30d536cd5b6d606f0e85ac06acce5e1688065461deaf3bc83b280ff",
-"t": 1798316750,
-"btc": 1972.0,
-"kind": "outflow",
-"from": "Exchange (unnamed)",
-"to": "Unknown wallet",
-"old": false
 }
 ]
