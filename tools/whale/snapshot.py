@@ -8,6 +8,9 @@ python3 snapshot.py weekly  -> the same, up to the latest Monday only
 python3 snapshot.py dailyback -> one-off: tier totals for the last DAYS_BACK (37) days, rebuilt backwards
 python3 snapshot.py recent  -> last 13 weeks only (~15 GB): 90-day activity per address (for the behaviour
                                labels) and balances_weekly.csv rebuilt backwards from balances.csv
+python3 snapshot.py hist    -> older weeks only: exact 100+ BTC balances at every Monday from HIST_FROM (2021-01-04) up to the
+                               first week already held, plus labels_hist.csv (exchange-like wallets of those years).
+                               Reads only the months before that week. hist_dry prints the scan size (free).
 python3 snapshot.py retier  -> no BigQuery: rebuild tiers_weekly.csv from balances_weekly.csv + labels
                                (run after editing labels.csv)
 
@@ -23,6 +26,7 @@ Files in data/whale/:
   labels.csv           address, entity, kind   (by hand: exchange / etf / custody / gov / other / holder) - wins over auto;
                        holder = known individual, kept in the whale tiers
   labels_auto.csv      address, entity, kind   (behaviour rule, rebuilt every run)
+  labels_hist.csv      address, entity, kind   (same behaviour rule, run on each quarter of the hist years; weakest label)
   state.json           cutoff of balances.csv, last run info
 Behaviour rule (auto): an address with 100+ BTC that in the last 90 days received AUTO_N_IN+ outputs of
 0.1+ BTC, or was active on AUTO_DAYS+ separate days, is treated as an exchange/custody wallet.
@@ -35,7 +39,7 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data
 DS = "bigquery-public-data.crypto_bitcoin.transactions"
 MIN_BTC = 10
 AUTO_N_IN, AUTO_DAYS = 50, 20
-LIMIT_GB = {"full": 480, "weekly": 20, "recent": 40}
+LIMIT_GB = {"full": 480, "hist": 480, "weekly": 20, "recent": 40}
 TIERS = [("large", 100, 1000), ("whale", 1000, 5000), ("mega", 5000, 10000), ("super", 10000, 10**12)]
 LABEL_GROUP = {"exchange": "exchanges", "etf": "exchanges", "custody": "exchanges", "gov": "government"}
 GROUPS = [t[0] for t in TIERS] + ["exchanges", "government", "other_labelled"]
@@ -92,7 +96,8 @@ def auto_labels(bal):
 
 
 def labels():
-    lab = {r["address"]: r for r in read_csv("labels_auto.csv")}
+    lab = {r["address"]: r for r in read_csv("labels_hist.csv")}
+    lab.update({r["address"]: r for r in read_csv("labels_auto.csv")})
     lab.update({r["address"]: r for r in read_csv("labels.csv")})      # hand labels win
     return lab
 
@@ -128,6 +133,14 @@ def read_hist():
                 with gzip.open(os.path.join(HIST, n), "rt", newline="") as f:
                     rows += list(csv.DictReader(f))
     return rows
+
+
+def write_hist(by_year):
+    os.makedirs(HIST, exist_ok=True)
+    for y, pts in by_year.items():
+        with gzip.open(os.path.join(HIST, f"balances_weekly_{y}.csv.gz"), "wt", newline="") as f:
+            wr = csv.writer(f, lineterminator="\n"); wr.writerow(["week", "address", "btc"])
+            wr.writerows(sorted(pts, key=lambda p: (p[0], p[1])))
 
 
 def retier():
@@ -242,12 +255,11 @@ FROM g"""
             hist.setdefault(w.year, []).extend(pts)
     write_csv("balances_weekly.csv", ["week", "address", "btc"], wk)
     os.makedirs(HIST, exist_ok=True)
-    for n in os.listdir(HIST):
-        if n.startswith("balances_weekly_"):
-            os.remove(os.path.join(HIST, n))
-    for y, pts in hist.items():
-        with gzip.open(os.path.join(HIST, f"balances_weekly_{y}.csv.gz"), "wt", newline="") as f:
-            wr = csv.writer(f); wr.writerow(["week", "address", "btc"]); wr.writerows(pts)
+    first = mon[0].date().isoformat()                                  # weeks before this run's window are kept
+    for r in read_hist():
+        if r["week"] < first:
+            hist.setdefault(int(r["week"][:4]), []).append([r["week"], r["address"], r["btc"]])
+    write_hist(hist)
     # the cutoff day's daily tier row now comes from the exact balances
     lab = labels()
     cday = cut.date().isoformat()
@@ -261,6 +273,56 @@ FROM g"""
                  full_weeks=len(mon), full_from=mon[0].date().isoformat())
     print(f"full: {len(rows)} rows, {len(bal)} addresses >= {MIN_BTC} BTC at {iso(cut)}, "
           f"{len(mon)} Mondays from {mon[0].date()}, {gb} GB")
+
+elif MODE in ("hist", "hist_dry"):
+    # Weeks before the ones already held. Coins move only forward in time, so a balance at a Monday needs every
+    # transaction before it and none after: months from the first held week onwards are not read (not billed).
+    start = dt.datetime.fromisoformat(os.environ.get("HIST_FROM") or "2021-01-04").replace(tzinfo=UTC)
+    held = min(r["week"] for r in read_csv("tiers_weekly.csv"))
+    end = dt.datetime.fromisoformat(held).replace(tzinfo=UTC)
+    if start.weekday() or start >= end:
+        sys.exit(f"HIST_FROM must be a Monday before {held}")
+    mon = []
+    while start < end:
+        mon.append(start); start += dt.timedelta(weeks=1)
+    qs = sorted({dt.datetime(w.year, 3 * ((w.month - 1) // 3) + 1, 1, tzinfo=UTC) for w in mon})
+    qe = qs[1:] + [end]
+    where = f"t.block_timestamp_month <= DATE '{end.date().replace(day=1)}' AND t.block_timestamp < TIMESTAMP '{iso(end)}'"
+    bcols = ",\n".join(f"  SUM(IF(ts < TIMESTAMP '{iso(w)}', v, 0)) AS w{k}" for k, w in enumerate(mon))
+    # behaviour rule per quarter: deposits of 0.1+ BTC, and active days (a 60-slot day mask, so 61+ can only undercount)
+    inq = [f"ts >= TIMESTAMP '{iso(a)}' AND ts < TIMESTAMP '{iso(b)}'" for a, b in zip(qs, qe)]
+    qcols = ",\n".join(f"  COUNTIF(v >= 1e7 AND {c}) AS n{k},\n"
+                       f"  BIT_COUNT(BIT_OR(IF({c}, 1 << MOD(UNIX_DATE(DATE(ts)), 60), 0))) AS d{k}" for k, c in enumerate(inq))
+    big = " OR ".join(f"SUM(IF(ts < TIMESTAMP '{iso(w)}', v, 0)) >= 100e8" for w in mon)
+    arr = ", ".join(f"STRUCT({k} AS k, w{k} AS b)" for k in range(len(mon)))
+    sql = f"""WITH f AS ({flows(where)}),
+g AS (SELECT a,
+{bcols},
+{qcols}
+FROM f GROUP BY a HAVING {big})
+SELECT a, GREATEST({", ".join(f"n{k}" for k in range(len(qs)))}) AS n_max,
+  GREATEST({", ".join(f"d{k}" for k in range(len(qs)))}) AS d_max,
+  ARRAY(SELECT AS STRUCT x.k, x.b / 1e8 AS b FROM UNNEST([{arr}]) x WHERE x.b >= 100e8) AS wk
+FROM g"""
+    if MODE == "hist_dry":
+        dry = bq.query(sql, job_config=bigquery.QueryJobConfig(dry_run=True, use_query_cache=False))
+        gb = dry.total_bytes_processed / 1e9
+        print(f"hist_dry: {len(mon)} Mondays {mon[0].date()} to {mon[-1].date()}; query would scan {gb:.2f} GB "
+              f"(guard {LIMIT_GB['hist']}); this month so far {state.get('month_gb')} GB")
+        sys.exit(0)
+    rows, gb = run(sql, "hist")
+    by_year, lh = {}, []
+    for r in rows:
+        if r.n_max >= AUTO_N_IN or r.d_max >= AUTO_DAYS:
+            lh.append([r.a, f"auto: up to {r.n_max} deposits, {r.d_max} active days in a quarter, {mon[0].year}-{mon[-1].year}", "exchange"])
+        for p in r.wk:
+            w = mon[p["k"]]
+            by_year.setdefault(w.year, []).append([w.date().isoformat(), r.a, round(float(p["b"]), 4)])
+    write_hist(by_year)
+    write_csv("labels_hist.csv", ["address", "entity", "kind"], sorted(lh))
+    retier()
+    state.update(hist_run=iso(now), hist_gb=gb, hist_from=mon[0].date().isoformat())
+    print(f"hist: {len(rows)} addresses, {len(lh)} exchange-like, {len(mon)} Mondays from {mon[0].date()}, {gb} GB")
 
 elif MODE == "recent":
     cut = dt.datetime.fromisoformat(state["cutoff"].replace("Z", "+00:00"))
