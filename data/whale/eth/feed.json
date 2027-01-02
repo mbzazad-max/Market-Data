@@ -10384,14 +10384,5 @@
 "from": "OKX",
 "to": "Unknown wallet",
 "old": false
-},
-{
-"h": "0xe026c4c4ff771865542b33e083e75664bbd4a85bb0839d1a4e1f131b11720a0e",
-"t": 1798313843,
-"btc": 1513.51,
-"kind": "whale",
-"from": "Unknown wallet",
-"to": "Unknown wallet",
-"old": false
 }
 ]
